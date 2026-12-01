@@ -58,6 +58,23 @@ un día sin pedir es cupo perdido. Lo que se mide (si salen de "sin indexar" las
 cambia por pedir otras. **Pedidas el 11/11:** las once primeras (de PS Plus a Aeruta); quedan
 Silver Palace, Dark Heresy, Hard West 2 y Hozy.
 
+## 01/12
+
+Primero lo nuevo de hoy; después, las del 26/11 que siguen sin pedir.
+
+- [ ] https://lanzamientos.lat/game-pass-diciembre-2026 (página nueva)
+- [ ] https://lanzamientos.lat/juegos/kirby-and-the-world-beyond (pasó al 4/3)
+- [ ] https://lanzamientos.lat/recomendados (pasó a diciembre: cambió entera)
+- [ ] https://lanzamientos.lat/juegos/stardust-wish-of-witch
+- [ ] https://lanzamientos.lat/juegos/hark-the-ghoul
+- [ ] https://lanzamientos.lat/juegos/demon-tides
+- [ ] https://lanzamientos.lat/juegos/nioh-3-xbox
+- [ ] https://lanzamientos.lat/juegos/voivod-the-nuclear-warrior (nueva)
+- [ ] https://lanzamientos.lat/juegos/lufia-i-ii-the-sinistrals-saga (pasó al 22/4)
+- [ ] https://lanzamientos.lat/juegos/hela-of-mice-and-magic (sale hoy, con 76 y crítica)
+
+Si sobra cupo: /mejores-juegos-noviembre-2026 (URL nueva), /juegos/lost-and-found-co (pasó a 2027), /juegos/origament-a-paper-adventure y /juegos/station-to-station.
+
 ## 27/11
 
 - [x] https://lanzamientos.lat/juegos/rayman-origins-enhanced-edition (27/11)

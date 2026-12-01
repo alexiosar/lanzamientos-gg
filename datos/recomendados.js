@@ -38,59 +38,113 @@
 // URLs con el mismo contenido, que es justo lo que le hace mal a la indexación.
 
 const RECOMENDADOS = {
-  mes: "2026-11",
-  intro: "GTA VI el 19, el remake de Ocarina of Time para Switch 2 el 5 y lo nuevo de los herederos de Disco Elysium el 3. Noviembre trae unos cincuenta lanzamientos al calendario, con varios grandes que llegan por primera vez a Switch 2, y estos doce son los que vale la pena mirar.",
+  mes: "2026-12",
+  intro: "Rayman Legends Retold, Dragon Quest Monsters, Xenoblade Chronicles 3 en Switch 2 y el Thief remasterizado salen todos el 3, Monster Hunter Wilds llega a Switch 2 el 4 y el profesor Layton vuelve el 10. Diciembre trae casi cincuenta lanzamientos al calendario, y estos doce son los que vale la pena mirar.",
   juegos: [
     {
-      id: "zero-parades-for-dead-spies",
-      texto: "El RPG de espionaje de ZA/UM, el estudio que hizo Disco Elysium: todo se resuelve con diálogos y tiradas de habilidad, por engaño, violencia o deducción. En PS5 y Xbox llega como Director's Cut, con unas 40.000 palabras de historia nueva y voces completas."
+      id: "hela-of-mice-and-magic",
+      texto: "Una aventura cooperativa en mundo abierto con un ratón de protagonista, en paisajes inspirados en el norte de Suecia: pociones, puzles y ayuda a quien se cruza. Es del estudio que viene de Unravel, debutó con 76 en Metacritic y entra a Game Pass el día que sale."
     },
     {
-      id: "godzilla-destroy-all-monsters-melee-remastered",
-      texto: "El juego de peleas de monstruos gigantes de GameCube, remasterizado por el mismo estudio que lo hizo en 2002. Se revolean rascacielos, se pelea de día y de noche en ciudades reales y, por primera vez, se puede jugar online."
+      id: "rayman-legends-retold",
+      texto: "El remake de Rayman Legends, con gráficos nuevos, un reino que no estaba y niveles musicales nuevos, para jugar de a cuatro en la misma consola. Trae de regalo Rayman Origins: Enhanced Edition: son dos plataformas por el precio de uno."
     },
     {
-      id: "the-legend-of-zelda-ocarina-of-time-switch-2",
-      texto: "No es un port: es el remake del Zelda de Nintendo 64 para Switch 2, con gráficos y música nuevos, cinemáticas dobladas al español y diálogos que antes no estaban. Si nunca lo jugaste, es la mejor forma de entender por qué todas las aventuras en 3D le deben algo."
+      id: "xenoblade-chronicles-3-switch-2",
+      texto: "La edición de Switch 2 del tercer Xenoblade sube a 4K y hasta 60 cuadros, y no es sólo una mejora técnica: suma un héroe con su propia misión, escenas que ahora tienen voces y un modo roguelike. Quien tiene la de Switch puede comprar sólo el pack de mejora."
     },
     {
-      id: "stellar-blade-switch-2",
-      texto: "El juego de acción de SHIFT UP llega a Switch 2 en la edición Complete, con todo lo que se le sumó desde 2024. Lo que más se elogió en PS5 fue el combate de parry y contraataque, y en la eShop ya hay demo para probar cómo corre."
+      id: "dragon-quest-monsters-the-withered-world",
+      texto: "La rama de monstruos de Dragon Quest: se reclutan criaturas de toda la saga, se las entrena y se combinan de a dos para sacar otras más fuertes, a veces nunca vistas. Sale el mismo día en Switch 2, Switch, PS5 y Xbox."
     },
     {
-      id: "escape-academy-2-back-2-school",
-      texto: "Las salas de escape del primero, ahora dentro de una academia que se recorre libremente, con una campaña nueva del mismo equipo de puzles. Como las salas no son reales, pueden tener techos con pinchos y caídas de treinta metros."
+      id: "thief-the-dark-project-remastered",
+      texto: "Nightdive, especialistas en devolverles la vida a clásicos de PC, remasteriza el Thief de 1998, el juego que hizo de la luz y el sonido la base del sigilo. Incluye las misiones de Thief Gold."
     },
     {
-      id: "football-manager-27",
-      texto: "La entrega anual del simulador de gestión de fútbol, esta vez con la interfaz rediseñada para hacer menos clics y más ambientación en los días de partido. Para quien juega un FM por año, es la cita de siempre."
+      id: "aeterna-lucis",
+      texto: "La secuela de Aeterna Noctis, del estudio español Aeternum: un metroidvania de combate rápido con un mapa enorme e interconectado, esta vez con la Reina de la Luz de protagonista."
     },
     {
-      id: "warhammer-survivors",
-      texto: "Un survivors-like al estilo de Vampire Survivors, hecho entre Auroch Digital, el estudio de Boltgun, y poncle, los creadores de Vampire Survivors. Se juega con personajes de Warhammer 40,000 y Age of Sigmar contra oleadas interminables."
+      id: "monster-hunter-wilds-switch-2",
+      texto: "El Monster Hunter de 2025 llega a Switch 2, con el mundo que cambia solo —tormentas y estaciones que alteran el terreno y a los monstruos— y cooperativo de hasta cuatro. La demo del prólogo ya está en la eShop."
     },
     {
-      id: "tanuki-pons-summer",
-      texto: "El más tranquilo de la lista: Pon, un tanuki algo vago que trabaja en el correo, tiene un mes para arreglar el santuario antes del festival. Sale el mismo día en todas las consolas."
+      id: "coral-island-switch-2",
+      texto: "Uno de los simuladores de granja mejor puntuados, con 82 en Metacritic: una isla tropical, más de setenta vecinos, arrecifes para limpiar y buceo. Llega a Switch 2 junto con la actualización en la que los hijos crecen."
     },
     {
-      id: "metaphor-refantazio",
-      texto: "El RPG de fantasía del equipo de Persona llega a Switch 2: un torneo por el trono después del asesinato del rey, combates que mezclan turnos y tiempo real, y días repartidos entre mazmorras y vínculos. Hay una demo del prólogo en la eShop."
+      id: "guns-of-eschaton",
+      texto: "Un shooter con estructura de soulslike en un western con terror ocultista, con dirección de arte de Viktor Antonov, el de Half-Life 2 y Dishonored. El protagonista es frágil y cada bala cuenta."
     },
     {
-      id: "pikmin-4-switch-2",
-      texto: "La edición de Switch 2 del cuarto Pikmin suma órdenes por voz para Oatchi, el perro del grupo, y la Academia Dandori, un modo aparte para practicar la organización de tareas que es el corazón de la saga."
+      id: "professor-layton-nuevo-mundo-a-vapor",
+      texto: "El regreso del profesor Layton después de más de diez años, con puzles, misterio y un mundo movido a vapor. Es la primera vez que la saga sale en una consola de PlayStation."
     },
     {
-      id: "spirit-crossing",
-      texto: "Un simulador de vida multijugador de los creadores de Cozy Grove, por encima de las nubes: se planea, se ayuda a espíritus perdidos y se arma comunidad con otros jugadores. Entre las consolas, sólo sale en Switch y Switch 2."
+      id: "attack-on-titan-3",
+      texto: "Cuenta la historia de Attack on Titan de principio a fin, con escenas rehechas, partes nuevas de la trama y, por primera vez, peleas contra los Nueve Titanes. El equipo de maniobras tridimensionales da más libertad en el aire."
     },
     {
-      id: "grand-theft-auto-vi",
-      texto: "No necesita presentación: Rockstar vuelve a Vice City, en el estado de Leonida, con Lucia como protagonista. Después de dos retrasos, el 19 de noviembre es la fecha definitiva, en PS5 y Xbox Series."
+      id: "stardust-wish-of-witch",
+      texto: "Un RPG táctico en pixel art con un sistema de cartas y contraataques encadenados, para quien extraña los clásicos del género. Iba a salir en 2027 y se adelantó a diciembre."
     }
   ],
   anteriores: [
+    {
+    mes: "2026-11",
+    intro: "GTA VI el 19, el remake de Ocarina of Time para Switch 2 el 5 y lo nuevo de los herederos de Disco Elysium el 3. Noviembre trae unos cincuenta lanzamientos al calendario, con varios grandes que llegan por primera vez a Switch 2, y estos doce son los que vale la pena mirar.",
+    juegos: [
+      {
+        id: "zero-parades-for-dead-spies",
+        texto: "El RPG de espionaje de ZA/UM, el estudio que hizo Disco Elysium: todo se resuelve con diálogos y tiradas de habilidad, por engaño, violencia o deducción. En PS5 y Xbox llega como Director's Cut, con unas 40.000 palabras de historia nueva y voces completas."
+      },
+      {
+        id: "godzilla-destroy-all-monsters-melee-remastered",
+        texto: "El juego de peleas de monstruos gigantes de GameCube, remasterizado por el mismo estudio que lo hizo en 2002. Se revolean rascacielos, se pelea de día y de noche en ciudades reales y, por primera vez, se puede jugar online."
+      },
+      {
+        id: "the-legend-of-zelda-ocarina-of-time-switch-2",
+        texto: "No es un port: es el remake del Zelda de Nintendo 64 para Switch 2, con gráficos y música nuevos, cinemáticas dobladas al español y diálogos que antes no estaban. Si nunca lo jugaste, es la mejor forma de entender por qué todas las aventuras en 3D le deben algo."
+      },
+      {
+        id: "stellar-blade-switch-2",
+        texto: "El juego de acción de SHIFT UP llega a Switch 2 en la edición Complete, con todo lo que se le sumó desde 2024. Lo que más se elogió en PS5 fue el combate de parry y contraataque, y en la eShop ya hay demo para probar cómo corre."
+      },
+      {
+        id: "escape-academy-2-back-2-school",
+        texto: "Las salas de escape del primero, ahora dentro de una academia que se recorre libremente, con una campaña nueva del mismo equipo de puzles. Como las salas no son reales, pueden tener techos con pinchos y caídas de treinta metros."
+      },
+      {
+        id: "football-manager-27",
+        texto: "La entrega anual del simulador de gestión de fútbol, esta vez con la interfaz rediseñada para hacer menos clics y más ambientación en los días de partido. Para quien juega un FM por año, es la cita de siempre."
+      },
+      {
+        id: "warhammer-survivors",
+        texto: "Un survivors-like al estilo de Vampire Survivors, hecho entre Auroch Digital, el estudio de Boltgun, y poncle, los creadores de Vampire Survivors. Se juega con personajes de Warhammer 40,000 y Age of Sigmar contra oleadas interminables."
+      },
+      {
+        id: "tanuki-pons-summer",
+        texto: "El más tranquilo de la lista: Pon, un tanuki algo vago que trabaja en el correo, tiene un mes para arreglar el santuario antes del festival. Sale el mismo día en todas las consolas."
+      },
+      {
+        id: "metaphor-refantazio",
+        texto: "El RPG de fantasía del equipo de Persona llega a Switch 2: un torneo por el trono después del asesinato del rey, combates que mezclan turnos y tiempo real, y días repartidos entre mazmorras y vínculos. Hay una demo del prólogo en la eShop."
+      },
+      {
+        id: "pikmin-4-switch-2",
+        texto: "La edición de Switch 2 del cuarto Pikmin suma órdenes por voz para Oatchi, el perro del grupo, y la Academia Dandori, un modo aparte para practicar la organización de tareas que es el corazón de la saga."
+      },
+      {
+        id: "spirit-crossing",
+        texto: "Un simulador de vida multijugador de los creadores de Cozy Grove, por encima de las nubes: se planea, se ayuda a espíritus perdidos y se arma comunidad con otros jugadores. Entre las consolas, sólo sale en Switch y Switch 2."
+      },
+      {
+        id: "grand-theft-auto-vi",
+        texto: "No necesita presentación: Rockstar vuelve a Vice City, en el estado de Leonida, con Lucia como protagonista. Después de dos retrasos, el 19 de noviembre es la fecha definitiva, en PS5 y Xbox Series."
+      }
+    ]
+    },
     {
     mes: "2026-10",
     intro: "Gears of War: E-Day el 6, un Castlevania nuevo con los de Dead Cells el 15, Call of Duty el 23 y Phantom Blade Zero cerrando el mes. Octubre trae más de noventa lanzamientos al calendario, y estos once son los que valen el tiempo.",

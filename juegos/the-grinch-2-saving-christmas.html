@@ -44,6 +44,15 @@
     /* CRÍTICA / USUARIOS adentro de cada badge: sin la aclaración, un 86 y un 8.0
        uno al lado del otro no se entienden (uno va sobre 100 y el otro sobre 10). */
     .badge-quien       { font-size: 0.5625rem; letter-spacing: 1px; opacity: 0.7; }
+    .noticia-cat       { font-size: 0.5625rem; letter-spacing: 2px; border: 1px solid; padding: 1px 6px; margin-left: 0.5rem; color: var(--gris-6); border-color: var(--gris-4); white-space: nowrap; }
+    .cat-suscripciones { color: var(--xbox); border-color: var(--xbox); }
+    .cat-retrasos      { color: var(--switch); border-color: var(--switch); }
+    .cat-anuncios      { color: var(--ps5); border-color: var(--ps5); }
+    .cat-eventos       { color: var(--amarillo); border-color: var(--amarillo); }
+    /* El borde punteado dice "esto no está confirmado" sin tener que leer nada. */
+    .cat-rumores       { color: var(--gris-6); border-color: var(--gris-5); border-style: dashed; }
+    .noticia-fuente    { display: inline-block; margin-top: 0.4rem; font-size: 0.6875rem; letter-spacing: 1px; color: var(--gris-5); }
+    .noticia-fuente:hover { color: var(--acento); }
     .juego-hero        { display: flex; gap: 2rem; align-items: flex-start; flex-wrap: wrap; }
     .juego-hero-info   { flex: 1; min-width: 260px; }
     /* Caja de tamaño fijo: el alto tiene que estar reservado ANTES de que la imagen
@@ -134,7 +143,7 @@
               </div>
               <div>
                 <span class="ficha-campo-label">INCLUIDO EN</span>
-                <span class="ficha-campo-valor">—</span>
+                <span class="ficha-campo-valor badge-gamepass">GAME PASS ✓</span>
               </div>
             </div>
             <div style="margin-top:1rem; display:flex; gap:1rem; flex-wrap:wrap;">
@@ -164,13 +173,32 @@
       </div>
 
       <div class="seccion">
+        <div class="seccion-titulo">ÚLTIMAS NOVEDADES</div>
+        <div class="noticia">
+          <div class="noticia-linea">
+            <span class="noticia-fecha">2026-12-01</span>
+            <span class="noticia-titulo">▸ ENTRA A GAME PASS EL 8 DE DICIEMBRE</span>
+          </div>
+          <p class="noticia-texto">Xbox lo sumó a la primera tanda de diciembre: entra a Game Pass Ultimate, Premium y PC el 8 de diciembre.</p>
+        </div>
+        <div class="noticia">
+          <div class="noticia-linea">
+            <span class="noticia-fecha">2026-12-01</span>
+            <span class="noticia-titulo">▸ GAME PASS CIERRA EL AÑO CON HELA EL DÍA QUE SALE, THE OUTER WORLDS 2 EN PREMIUM Y SCHEDULE I</span><span class="noticia-cat cat-suscripciones">SUSCRIPCIONES</span>
+          </div>
+          <p class="noticia-texto">Xbox anunció la primera tanda de diciembre, que también es la última del año. Hoy entran The Outlast Trials y Hela: of Mice &amp; Magic, de estreno; el 2, Crashout Crew, inKonbini y The Outer Worlds 2, que suma Premium; el 3 y el 4, FreeStyle Football 2 y A Game About Digging A Hole Together, los dos el día que salen. El 8 llegan The Grinch 2 y The Precinct, el 10 Schedule I, por primera vez en Xbox, y el 15 Doki Doki Literature Club Plus! y Luna Abyss.
+
+El 17 se suma contenido descargable de Bethesda por sus 40 años, como Starfield: Shattered Space. El 15 se van For The King II, Lost Records: Bloom &amp; Rage y Monster Sanctuary, entre otros.</p><a class="noticia-fuente" href="https://news.xbox.com/en-us/2026/12/01/xbox-game-pass-december-2026-wave-1/" target="_blank" rel="noopener nofollow">FUENTE ↗</a>
+        </div>
+      </div>
+      <div class="seccion">
         <div class="seccion-titulo">DESCRIPCIÓN</div>
         <p class="descripcion-page">Un plataformas en 3D con el Grinch, que ahora tiene el corazón tres talles más grande y quiere demostrarles a los Quién que cambió. Se recorren mundos nevados a los saltos, juntando adornos para que el árbol de Navidad brille cada vez más, con artefactos ingeniosos para pasar los niveles y una lanzadora de bolas de nieve para congelar enemigos.</p>
       </div>
 
       <div class="seccion">
         <div class="seccion-titulo">TAGS</div>
-        <div class="ficha-tags"><span class="tag">AVENTURA</span><span class="tag">CASUAL</span><span class="plat plat-PS4" style="font-size:0.6875rem;padding:2px 7px;">PS4</span><span class="plat plat-SWITCH" style="font-size:0.6875rem;padding:2px 7px;">SWITCH</span><span class="plat plat-XBOX" style="font-size:0.6875rem;padding:2px 7px;">XBOX</span><span class="plat plat-PS5" style="font-size:0.6875rem;padding:2px 7px;">PS5</span></div>
+        <div class="ficha-tags"><span class="tag">AVENTURA</span><span class="tag">CASUAL</span><span class="plat plat-PS4" style="font-size:0.6875rem;padding:2px 7px;">PS4</span><span class="plat plat-SWITCH" style="font-size:0.6875rem;padding:2px 7px;">SWITCH</span><span class="plat plat-XBOX" style="font-size:0.6875rem;padding:2px 7px;">XBOX</span><span class="plat plat-PS5" style="font-size:0.6875rem;padding:2px 7px;">PS5</span><span class="tag tag-gamepass">GAME PASS</span></div>
       </div>
 
       <div class="seccion">

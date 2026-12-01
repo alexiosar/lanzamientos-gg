@@ -321,6 +321,129 @@ const SUSCRIPCIONES = [
   },
   {
     servicio: "gamepass",
+    mes: "2026-12",
+    intro: "Game Pass cierra el año con estrenos del primer día: Hela: of Mice & Magic el 1, FreeStyle Football 2 el 3 y A Game About Digging A Hole Together el 4. Además, The Outer Worlds 2 suma Premium el 2, The Grinch 2 y The Precinct entran el 8, Schedule I llega por primera vez a Xbox el 10 y Doki Doki Literature Club Plus! entra el 15.",
+    tandas: [
+      {
+        nombre: "PRIMERA TANDA DE DICIEMBRE",
+        detalle: "Anunciada el 1 de diciembre; Xbox avisó que es la última tanda del año. Salvo que se aclare otra cosa, cada juego entra a Ultimate y PC Game Pass. El 17 se suma contenido descargable de Bethesda por sus 40 años, como Starfield: Shattered Space, las expansiones de DOOM Eternal y Prey: Mooncrash. El 15 se van A Game About Digging A Hole, Clone Drone in the Danger Zone, For The King II, Lost Records: Bloom & Rage y Monster Sanctuary, entre otros.",
+        anunciado: "2026-12-01",
+        fuente: "https://news.xbox.com/en-us/2026/12/01/xbox-game-pass-december-2026-wave-1/",
+        juegos: [
+          {
+            titulo: "The Outlast Trials",
+            id: null,
+            plataformas: ["XBOX"],
+            entra: "2026-12-01",
+            texto: "Terror cooperativo de Red Barrels, los creadores de Outlast: conejillos de indias de la corporación Murkoff en pruebas de lavado de cerebro, solo o con amigos. Entra a Ultimate, Premium y PC Game Pass.",
+            imagen: "https://store-images.s-microsoft.com/image/apps.39196.13759164993259851.afe3e81c-3f73-456d-8531-4dcf681989bc.32da26ec-0ccb-4a9d-a041-1eb79584da9c?w=600&h=900&format=jpg"
+          },
+          {
+            titulo: "Hela: of Mice & Magic",
+            id: "hela-of-mice-and-magic",
+            plataformas: ["XBOX"],
+            entra: "2026-12-01",
+            texto: "Entra el día que sale. Una aventura cooperativa en mundo abierto con un ratón de protagonista, en paisajes inspirados en el norte de Suecia."
+          },
+          {
+            titulo: "Crashout Crew",
+            id: null,
+            plataformas: ["XBOX"],
+            entra: "2026-12-02",
+            texto: "Cooperativo online para cuatro en un depósito donde la seguridad no importa: hay que despachar pedidos de cajas cada vez más caóticas, con física. Entra a Ultimate, Premium y PC Game Pass.",
+            imagen: "https://store-images.s-microsoft.com/image/apps.44590.13675289401486045.76eb52e5-997e-40b6-9329-c737ead64f75.f1f47ff6-ada0-49c4-8caa-9cf78895952d?w=600&h=900&format=jpg"
+          },
+          {
+            titulo: "inKonbini: One Store. Many Stories",
+            id: null,
+            plataformas: ["XBOX"],
+            entra: "2026-12-02",
+            texto: "Una historia tranquila en un almacén de un pueblo japonés: los turnos de noche de Makoto, las tareas de todos los días y clientes cuyas historias cambian según lo que elijas. Entra a Ultimate, Premium y PC Game Pass.",
+            imagen: "https://store-images.s-microsoft.com/image/apps.15013.14457562359158030.573775a5-069b-462f-a925-9d2863488866.9b4a3009-5baf-4a88-8c0d-bea2ac05b52c?w=600&h=900&format=jpg"
+          },
+          {
+            titulo: "The Outer Worlds 2",
+            id: null,
+            plataformas: ["XBOX"],
+            entra: "2026-12-02",
+            texto: "El RPG de ciencia ficción en primera persona de Obsidian, de 2025, con tripulación, armas y colonia nuevas. Ya estaba en Ultimate y PC Game Pass; desde el 2 también se juega con Premium.",
+            imagen: "https://store-images.s-microsoft.com/image/apps.1625.14086924108488409.5098cc78-dcb3-4bc1-858f-48fa36bb7026.82fc166e-9b79-4523-90d9-560ddb388864?w=600&h=900&format=jpg"
+          },
+          {
+            titulo: "FreeStyle Football 2",
+            id: "freestyle-football-2",
+            plataformas: ["XBOX"],
+            entra: "2026-12-03",
+            texto: "Entra el día que sale. Fútbol online de cinco contra cinco, con personajes que tienen roles y habilidades propias."
+          },
+          {
+            titulo: "A Game About Digging A Hole Together",
+            id: "a-game-about-digging-a-hole-together",
+            plataformas: ["XBOX"],
+            entra: "2026-12-04",
+            texto: "Entra el día que sale. La versión cooperativa para cuatro: se cava en la arena, se vende lo que aparece y se mejora el equipo para llegar al tesoro."
+          },
+          {
+            titulo: "The Grinch 2: Saving Christmas",
+            id: "the-grinch-2-saving-christmas",
+            plataformas: ["XBOX"],
+            entra: "2026-12-08",
+            texto: "Plataformas navideño en 3D: el Grinch y Max arman el árbol más espectacular de Villa Quién, solo o en cooperativo local. Entra a Ultimate, Premium y PC Game Pass."
+          },
+          {
+            titulo: "The Precinct",
+            id: null,
+            plataformas: ["XBOX"],
+            entra: "2026-12-08",
+            texto: "Policial de acción en mundo abierto en la Averno City de 1983, con persecuciones por escenarios destructibles y un pasado familiar por resolver. Entra a Ultimate, Premium y PC Game Pass.",
+            imagen: "https://store-images.s-microsoft.com/image/apps.39581.13862545416472195.f9ea3a7d-9298-4be1-a93a-ff6bb4f323f3.92ae24fd-d51f-4006-8fc5-014b53253345?w=600&h=900&format=jpg"
+          },
+          {
+            titulo: "There Are No Ghosts at the Grand",
+            id: null,
+            plataformas: ["PC"],
+            entra: "2026-12-09",
+            texto: "Sólo PC, en Game Preview: entra el día que sale. De día se restaura un hotel inglés y de noche aparecen criaturas lovecraftianas, con humor y números musicales.",
+            imagen: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3725190/a718b8f8b054de357721a04617f9847f865db72c/library_600x900_2x.jpg"
+          },
+          {
+            titulo: "Schedule I",
+            id: null,
+            plataformas: ["XBOX"],
+            entra: "2026-12-10",
+            texto: "El éxito de PC llega a Xbox Series: un vendedor de poca monta arma su imperio de drogas desde cero en Hyland Point, entre la policía y los carteles. Entra a Ultimate, Premium y PC Game Pass.",
+            imagen: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3164500/library_600x900_2x.jpg"
+          },
+          {
+            titulo: "Doki Doki Literature Club Plus!",
+            id: null,
+            plataformas: ["XBOX"],
+            entra: "2026-12-15",
+            texto: "Parece una novela visual romántica en un club de literatura y se convierte en terror psicológico. Entra a Ultimate, Premium y PC Game Pass.",
+            imagen: "https://store-images.s-microsoft.com/image/apps.12718.13839137676655214.0b01fff9-297b-4f4c-a938-ca189d72cc5b.1ae6041b-7258-4b4c-89e5-66fc134224d7?w=600&h=900&format=jpg"
+          },
+          {
+            titulo: "Luna Abyss",
+            id: null,
+            plataformas: ["XBOX"],
+            entra: "2026-12-15",
+            texto: "Acción en primera persona con plataformas y combate de bullet hell, en una megaestructura en ruinas bajo la superficie de una luna. Entra a Ultimate, Premium y PC Game Pass.",
+            imagen: "https://store-images.s-microsoft.com/image/apps.179.14316223285043893.d7cf4143-4c42-4a15-aa79-8500ca19ac53.0248caaa-2e86-4e57-ba0a-006efa0da885?w=600&h=900&format=jpg"
+          },
+          {
+            titulo: "Echo Generation 2",
+            id: null,
+            plataformas: ["XBOX"],
+            entra: "2026-12-17",
+            texto: "RPG de ciencia ficción con mazos de cartas: se arma la tripulación y se descubre qué hay detrás de una amenaza cósmica. Entra a Ultimate, Premium y PC Game Pass.",
+            imagen: "https://store-images.s-microsoft.com/image/apps.24767.13910585715840872.59f91350-304f-4d12-aec0-2cd70d8a7740.dc46ad09-f936-43ba-9eef-416ba2ae9f42?w=600&h=900&format=jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    servicio: "gamepass",
     mes: "2026-11",
     intro: "Lo más fuerte de Game Pass en noviembre son los estrenos del primer día: Football Manager 27 el 3 en PC y el 10 en consolas, Escape Academy 2: Back 2 School el 5, Warhammer Survivors y Tanuki: Pon's Summer el 10, y Hope in the City el 11. Void/Breaker deja el Game Preview el 4, Thronefall llega a Xbox el 11 y Aphelion, de Don't Nod, suma Premium el 17. El 15 entran a Essential ocho clásicos, de Banjo-Kazooie y Perfect Dark a Viva Piñata, y se van 1000xResist, GoldenEye 007, Dragon Ball Xenoverse 2 y Wreckfest, entre otros. La segunda tanda suma Paw Patrol: Dino World, Sniper Ghost Warrior Contracts 2 el 24, Arkheron el 27 y, el 1 de diciembre, The Outlast Trials y Hela: of Mice & Magic, que entra el día que sale.",
     tandas: [

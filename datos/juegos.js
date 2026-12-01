@@ -1430,7 +1430,7 @@ const JUEGOS = [
     },
     metacritic: 89,
     metacriticUsuarios: 8.5,
-    metacriticVotos: 246,
+    metacriticVotos: 255,
     critica: "De las mejores recepciones del mes. Las reseñas lo ponen entre los metroidvanias más pulidos de los últimos años: ritmo muy fluido, un combate fácil de agarrar, enemigos con mucho diseño y una exploración que siempre tiene algo para descubrir, además de una historia contada con personajes muy queribles. Lo recomiendan en especial a quien jugó Crypt Custodian, el juego anterior del mismo estudio. El único reparo es que es más lineal y directo que otros del género, y a los veteranos puede quedarles corto de profundidad.",
     imagen: "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/coa8qh.jpg",
     noticias: [
@@ -1566,7 +1566,7 @@ const JUEGOS = [
     },
     metacritic: 70,
     metacriticUsuarios: 7.2,
-    metacriticVotos: 122,
+    metacriticVotos: 125,
     critica: "La prensa lo recibió como una de las sorpresas del año en el terror: mezcla survival horror y metroidvania con la escuela de Little Nightmares, y lo más elogiado es la atmósfera opresiva, el diseño inquietante de los enemigos y un mapa interconectado lleno de secretos. Los reparos aparecen en las notas más bajas: un mapa confuso y con errores, bugs, bastante ida y vuelta por zonas ya recorridas y un estilo que no explica casi nada, gratificante para unos y frustrante para otros.",
     imagen: "https://image.api.playstation.com/vulcan/ap/rnd/202606/1019/d3ddabf72e33c008f15051439de67eb4d99032c0aedf8bb1.jpg?w=600&thumb=false",
     noticias: [
@@ -1590,8 +1590,8 @@ const JUEGOS = [
     descripcion: "La secuela del shooter retro de Warhammer 40,000, con la estética de los FPS de los noventa. Esta vez hay dos personajes para elegir, cada uno con sus armas y su forma de jugar: Malum Caedo, el marine de la primera parte, o Nyra Veyrath, una hermana de batalla más ágil. La campaña tiene caminos que se ramifican.",
     trailer: "https://youtube.com/embed/Qkg4CpTRugE",
     metacritic: 82,
-    metacriticUsuarios: 6.7,
-    metacriticVotos: 22,
+    metacriticUsuarios: 6.6,
+    metacriticVotos: 25,
     critica: "Las reseñas son de la versión de PC. La ven como una secuela que corrige casi todo lo que fallaba en el primero: niveles mejor diseñados y con más altura, una campaña que se ramifica, más enemigos y armas, mejores jefes y una segunda protagonista, la hermana de batalla Nyra Veyrath, más ágil que Malum Caedo. Sigue siendo un homenaje muy logrado a los FPS de los noventa. Los reparos van a la inteligencia de los enemigos, a algunos problemas técnicos y a que, con batallas más grandes, la fórmula cambia poco.",
     imagen: "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/co9uam.jpg",
     noticias: [
@@ -1622,8 +1622,8 @@ const JUEGOS = [
     descripcion: "Un roguelike de desplazamiento lateral donde todo se hace al ritmo de la música: se avanza, se pega y se esquiva en el tiempo, y perder el pulso se paga. En pantalla llegan a moverse más de cien personajes a la vez, y se puede jugar de a cuatro por internet. Lo hace el equipo detrás de Patapon, y esta es su salida del acceso anticipado.",
     trailer: "https://youtube.com/embed/fUUb7-0DWe8",
     metacritic: 75,
-    metacriticUsuarios: 7.3,
-    metacriticVotos: 14,
+    metacriticUsuarios: 7.0,
+    metacriticVotos: 12,
     critica: "Las reseñas son de la versión de Switch 2. Lo reciben como un heredero de Patapon que no se limita a copiarlo: el ritmo de siempre, ahora dentro de un roguelike, funciona y engancha, y se destacan el color de los personajes y la cantidad de opciones para armar el ejército. Los reparos van a que se vuelve demasiado caótico, a que hay que repetir bastante para mejorar y a la falta de pulido, con algunos problemas de rendimiento en Switch 2 que no todas las reseñas notaron.",
     imagen: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2949320/library_600x900.jpg",
     noticias: [
@@ -3031,8 +3031,8 @@ const JUEGOS = [
     descripcion: "Rivage es un juego de aventuras y puzles que transcurre en ARES, una estación espacial atrapada en un extraño fenómeno. Cuando Miranda despierta y se da cuenta de que su tripulación ha desaparecido, trata de averiguar su paradero explorando los alrededores y resolviendo intrincados puzles.",
     trailer: "https://youtube.com/embed/6_2nregu6xg",
     metacritic: 66,
-    metacriticUsuarios: 6.7,
-    metacriticVotos: 10,
+    metacriticUsuarios: 6.4,
+    metacriticVotos: 11,
     critica: "Reseñas muy repartidas. Es un juego de puzles de ciencia ficción con bucles temporales, hecho por un estudio de dos personas en su primer proyecto. Todas coinciden en que se ve muy bien, en las voces y en la atmósfera, calma pero inquietante, de una estación espacial vacía. Lo que las divide son los puzles: para algunas es de lo mejor en su tipo, para otras son desparejos, algunos se estiran de más, y ciertas decisiones de diseño lo vuelven más frustrante que entretenido.",
     imagen: "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/coay6k.jpg",
     noticias: [
@@ -3646,7 +3646,7 @@ const JUEGOS = [
     },
     metacritic: 83,
     metacriticUsuarios: 8.3,
-    metacriticVotos: 1968,
+    metacriticVotos: 1976,
     imagen: "https://cdn2.steamgriddb.com/grid/e74a8a198685e8ec579be9ea2952c32f.png",
     critica: "Más de treinta reseñas y un acuerdo raro de ver en un debut: Rebel Wolves —armado por gente que hizo The Witcher 3— salió bien parado. Lo que más se elogia es lo que lo hace distinto: el reloj de treinta días que corre mientras jugás, la doble condición de humano de día y vampiro de noche, y decisiones que tienen consecuencias de verdad. También la escritura y los personajes. El reparo que más se repite es de dónde viene: toma mucho de The Witcher 3 y el mundo abierto se siente de fórmula, con misiones secundarias que se parecen entre sí. Se le marcan además animaciones faciales duras y un combate que a la larga se vuelve repetitivo.",
     noticias: [
@@ -3676,7 +3676,7 @@ const JUEGOS = [
     },
     metacritic: 81,
     metacriticUsuarios: 8.4,
-    metacriticVotos: 223,
+    metacriticVotos: 219,
     imagen: "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/coc9r6.jpg",
     critica: "Se sabía poco y salió con 82. Es un juego cooperativo para DOS y sólo para dos: no tiene modo de un jugador, que es el dato a mirar antes de comprarlo. El elogio es parejo para el diseño de niveles —cada uno propone algo nuevo— y para la estética de anime ochentoso, que las reseñas destacan como impecable. La comparación que aparece en casi todas es con It Takes Two y Split Fiction, de Hazelight, y también el matiz: no llega a esa altura de diseño. Los reparos concretos son que la campaña es corta y que la historia no siempre emociona como pretende.",
     noticias: [
@@ -3762,8 +3762,8 @@ const JUEGOS = [
       canalUrl: "https://www.youtube.com/@l0k0hgaming"
     },
     metacritic: 85,
-    metacriticUsuarios: 8.5,
-    metacriticVotos: 1582,
+    metacriticUsuarios: 8.4,
+    metacriticVotos: 1580,
     imagen: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2638890/library_600x900.jpg",
     critica: "Más de cincuenta reseñas y un acuerdo casi unánime: es el mejor regreso posible después de veinte años sin la saga, y varias lo ponen entre los mejores juegos de acción del año. El elogio se concentra en una sola cosa, el combate — parries que exigen tiempo exacto, el Issen, y capas de mecánicas que se van sumando hasta el final. Se destaca también que Capcom NO lo convirtió en un soulslike, que era el camino fácil. Los reparos son tres y se repiten: los jefes se reutilizan y se notan, el Kioto abierto que hace de eje se siente repetitivo y fuera de tono con las misiones lineales, y la historia es lo más flojo del conjunto. Varias reseñas recomiendan arrancar en dificultad Historia para agarrarle la mano.",
     noticias: [
@@ -3817,8 +3817,8 @@ const JUEGOS = [
     descripcion: "El juego asimétrico de IllFonic (Friday the 13th, Predator: Hunting Grounds) basado en la saga de terror: un jugador encarna a Michael Myers y el resto intenta sobrevivir a la noche de Halloween en Haddonfield.",
     trailer: "https://youtube.com/embed/ek1ePFp-nBI",
     metacritic: 65,
-    metacriticUsuarios: 7.0,
-    metacriticVotos: 101,
+    metacriticUsuarios: 7.1,
+    metacriticVotos: 100,
     imagen: "https://cdn2.steamgriddb.com/grid/69613a8c895590b9d87b5bf7945d9191.png",
     critica: "Un 72 con reseñas partidas, y las dos mitades hablan de lo mismo. A favor: Haddonfield está muy bien recreado, la tensión de la espera funciona y ser Michael Myers es exactamente lo que uno espera. En contra: se nota que casi todo el trabajo fue para el asesino y no para el resto del reparto, la inteligencia artificial de los vecinos falla, las partidas se hacen largas y la progresión no convence. La duda de fondo que plantean varias es si IllFonic va a sostenerlo con actualizaciones, que es donde se le cayeron los anteriores. La reseña más dura le apunta al precio y al estado técnico.",
     gamepass: false,
@@ -4034,7 +4034,7 @@ const JUEGOS = [
     },
     metacritic: 75,
     metacriticUsuarios: 6.5,
-    metacriticVotos: 6847,
+    metacriticVotos: 6788,
     critica: "Casi todas las reseñas lo reciben como un juego de acción de los de antes: lineal, con una campaña cerrada y sin mundo abierto, bastante más acotado que los Spider-Man del mismo estudio. Lo que nadie discute es el combate, rápido y muy sangriento, ni la puesta en escena, y la mayoría también elogia la actuación y una historia de Logan que se anima a salirse de lo conocido. Los reparos se repiten en las notas más bajas: se vuelve repetitivo, le falta variedad hacia el final, el ritmo se estira y para varios el combate es más vistoso que profundo. Más de uno lo termina poniendo entre lo más flojo de Insomniac, aunque sin dejar de recomendarlo.",
     imagen: "https://image.api.playstation.com/vulcan/ap/rnd/202510/0721/ab0526f97f49e5e810c13b4f7367970f95346b2440baf18b.jpg?w=600&thumb=false",
     noticias: [
@@ -4075,8 +4075,8 @@ const JUEGOS = [
     descripcion: "Un juego cooperativo de supervivencia en Ashenfall, un continente olvidado del mundo de RuneScape donde despertaron los dragones. Se junta material, se construye y se fabrica, y descubriendo secretos antiguos se llega hasta la Reina Dragona.",
     trailer: "https://youtube.com/embed/a46MLlfMt2Y",
     metacritic: 75,
-    metacriticUsuarios: 8.0,
-    metacriticVotos: 89,
+    metacriticUsuarios: 7.9,
+    metacriticVotos: 90,
     critica: "Pocas reseñas, todas a favor. Lo ven como un juego de supervivencia que mezcla bien la exploración, el crafteo, el combate y la construcción de bases con elementos de rol del MMO del que sale, y que logra que hasta las tareas chicas se sientan importantes: más de una reseña cuenta noches enteras jugándolo. El reparo es que es enorme, cargado de sistemas y a veces demasiado exigente.",
     imagen: "https://cdn2.steamgriddb.com/grid/54036554a9858230db7403a506421829.jpg",
     gamepass: true,
@@ -4129,8 +4129,8 @@ const JUEGOS = [
     descripcion: "Un misterio con bucle temporal en el Río de Janeiro de 1937, basado en la obra de Machado de Assis: hay que resolver el asesinato de Brás Cubas en un solo día que se repite. Se aprenden las rutinas de catorce personajes, se buscan sus contradicciones y se conectan pruebas en un tablero, sin que el juego diga cuál es la respuesta.",
     trailer: "https://youtube.com/embed/X_HB--abl7Q",
     metacritic: 77,
-    metacriticUsuarios: 9.0,
-    metacriticVotos: 12,
+    metacriticUsuarios: 9.1,
+    metacriticVotos: 13,
     critica: "El puntaje es el de la versión de PC, de marzo. Las reseñas elogian cómo adapta la obra de Machado de Assis en un policial noir, con un bucle temporal que avanza rápido y sin frustrar, y varias lo celebran como un hito del videojuego brasileño. El reparo que más se repite es que el trabajo de detective es más superficial de lo que promete y la parte de apuntar y clic se vuelve repetitiva.",
     imagen: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2466900/library_600x900.jpg",
     noticias: [
@@ -4187,7 +4187,7 @@ const JUEGOS = [
     },
     metacritic: 89,
     metacriticUsuarios: 8.5,
-    metacriticVotos: 1318,
+    metacriticVotos: 1292,
     critica: "Casi unánime: de 60 reseñas, 55 son positivas y ninguna negativa. Lo que más se repite es la escala, que varias comparan con tener cuatro juegos en uno: las campañas de los cuatro señores de la llama, Dietrich, Theodora, Cai y Leda, desembocan en una quinta, y así y todo el ritmo no se cae gracias a las mazmorras y la exploración entre batallas. El combate por turnos se lleva los mayores elogios, igual que la escritura. Los reparos son chicos: algún detalle flojo de presentación, el sistema Overblaze algo desbalanceado y un tamaño que a más de uno le puede resultar demasiado.",
     imagen: "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/coc7ma.jpg",
     noticias: [
@@ -4222,7 +4222,7 @@ const JUEGOS = [
     },
     metacritic: 90,
     metacriticUsuarios: 8.9,
-    metacriticVotos: 367,
+    metacriticVotos: 362,
     critica: "Las doce reseñas publicadas son positivas, y varias lo ponen como la entrega que define a toda la saga Trails. Coinciden en que la remake mejora lo que ya había hecho bien la del primer capítulo: combate por turnos más profundo, ritmo más ágil, escenas nuevas y actuación de voces, con una historia que cierra el arco de Estelle y Joshua con mucho peso. Lo que le marcan es poco: los primeros capítulos se hacen lentos, lo visual es modesto y juega a lo seguro.",
     noticias: [
       {
@@ -4278,8 +4278,8 @@ const JUEGOS = [
       canalUrl: "https://www.youtube.com/@l0k0hgaming"
     },
     metacritic: 84,
-    metacriticUsuarios: 6.7,
-    metacriticVotos: 123,
+    metacriticUsuarios: 6.8,
+    metacriticVotos: 125,
     critica: "Muchas reseñas, de la versión de PC, y varias con nota perfecta. La mayoría lo recibe como un sucesor digno de Disco Elysium que se gana su propia identidad: un RPG de mucho texto y tiradas de dados, un thriller de espías con política, filosofía y humor negro, muy bien escrito y con gran actuación de voces. Los reparos van a un ritmo lento que pide paciencia, a una segunda mitad caótica, a problemas técnicos y, en las notas más bajas, a que la prosa se vuelve recargada y el espionaje no termina de convencer.",
     imagen: "https://cdn2.steamgriddb.com/grid/26ba856ac2a18ce42499c6053aa678e4.png",
     noticias: [
@@ -4384,8 +4384,8 @@ const JUEGOS = [
     descripcion: "PICO PARK, la saga de puzles cooperativos en 2D, se cruza con Sonic. La regla es simple, llegar a la meta, pero ningún nivel se pasa sin coordinarse con los demás. Todos los personajes pueden hacer el giro de Sonic y aparecen mecánicas de sus juegos. Se juega de dos a ocho, en local u online.",
     trailer: "https://youtube.com/embed/RFg-S2seDqU",
     metacritic: 78,
-    metacriticUsuarios: 7.7,
-    metacriticVotos: 47,
+    metacriticUsuarios: 7.6,
+    metacriticVotos: 45,
     critica: "Las reseñas son de la versión de PS5. Lo describen como un cooperativo corto y encantador, con puzzles simples que obligan a hablar y coordinarse, ideal para jugar con amigos o en familia y con un buen homenaje por los 35 años de Sonic. Los reparos: no tiene modo para un jugador, es fácil y se termina rápido.",
     imagen: "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/cocowo.jpg",
     noticias: [
@@ -4544,8 +4544,8 @@ const JUEGOS = [
     },
     metacriticSlug: "the-legend-of-zelda-ocarina-of-time-2026",
     metacritic: 95,
-    metacriticUsuarios: 8.3,
-    metacriticVotos: 51387,
+    metacriticUsuarios: 9.0,
+    metacriticVotos: 38765,
     critica: "Las reseñas son casi unánimes: más de ochenta, y buena parte con 100. Lo reciben como la mejor forma de jugar uno de los juegos más importantes de la historia, con un salto visual enorme, la banda sonora reorquestada, controles más cómodos, mejoras inteligentes en el manejo del equipo y voces en algunas escenas, sin tocar el diseño de mazmorras y acertijos que lo hizo clásico. El único reparo que se repite es que es demasiado fiel: suma pocas cosas nuevas, y a algunos el estilo de los personajes les costó al principio.",
     imagen: "https://assets.nintendo.com/image/upload/c_crop,x_570,y_300,w_936,h_1404/w_600/f_auto,q_auto/ncom/My%20Nintendo%20Store/EN-US/Nintendo%20Switch%202/Software/The%20Legend%20of%20Zelda%20Ocarina%20of%20Time/125697-nintendo-the-legend-of-zelda-ocarina-of-time-2000x2000",
     gamepass: false,
@@ -4689,7 +4689,7 @@ const JUEGOS = [
     trailer: "https://youtube.com/embed/DfJaUpW_P00",
     metacritic: 83,
     metacriticUsuarios: 8.3,
-    metacriticVotos: 860,
+    metacriticVotos: 859,
     critica: "El puntaje es el de mayo en PS5, Xbox y PC, sobre 88 reseñas, y ninguna es negativa. La mayoría lo pone entre los mejores juegos LEGO, si no el mejor: una carta de amor a la historia de Batman llena de referencias a cómics, películas y series, con un combate que funciona como un Arkham simplificado y un equilibrio logrado entre chicos y fans grandes. Las reseñas más tibias dicen lo contrario de lo mismo: que por querer conformar a todos no termina de satisfacer a nadie, que juega a lo seguro y que algunos tramos de pelea se hacen aburridos.",
     noticias: [
       {
@@ -4715,8 +4715,8 @@ const JUEGOS = [
     descripcion: "Una aventura invernal con Mumintroll, basada en los libros de Tove Jansson, del mismo estudio que hizo Snufkin: La melodía del Valle de los Mumin. Mumintroll recorre un Valle de los Mumin nevado, un lado que las historias casi nunca muestran, ayudando a los vecinos, con un toque de exploración metroidvania.",
     trailer: "https://youtube.com/embed/Hu3PZTQ09yk",
     metacritic: 83,
-    metacriticUsuarios: 8.1,
-    metacriticVotos: 17,
+    metacriticUsuarios: 8.0,
+    metacriticVotos: 16,
     critica: "Muy bien recibido, con 22 reseñas. Las críticas destacan que es corto, dulce y precioso de ver, y que captura la doble cara de los Mumin: el encanto de ayudar a los vecinos y la melancolía de un invierno escandinavo solitario. Varias subrayan que el corazón del juego es la familia que Mumintroll va armando en el camino, y que los elementos de metroidvania están bien puestos. Es un juego tranquilo, sin mucho en juego, y así lo recomiendan.",
     noticias: [
       {
@@ -4768,7 +4768,14 @@ const JUEGOS = [
     trailer: "https://youtube.com/embed/a3DI5VfL3TA",
     metacritic: null,
     imagen: "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/cocjdn.jpg",
-    gamepass: false,
+    noticias: [
+      {
+        fecha: "2026-12-01",
+        titulo: "ENTRA A GAME PASS EL 8 DE DICIEMBRE",
+        texto: "Xbox lo sumó a la primera tanda de diciembre: entra a Game Pass Ultimate, Premium y PC el 8 de diciembre."
+      }
+    ],
+    gamepass: true,
     psplus: false,
     alta: "2026-07-16"
   },
@@ -4785,7 +4792,7 @@ const JUEGOS = [
     trailer: "https://youtube.com/embed/ztdVjiRpYfo",
     metacritic: 78,
     metacriticUsuarios: 6.2,
-    metacriticVotos: 293,
+    metacriticVotos: 292,
     critica: "El puntaje es el de la versión de PC, de 2025. Las reseñas lo ven como una adaptación muy fiel de Dune en forma de supervivencia en línea: un Arrakis enorme para explorar, construcción, crafteo, la amenaza constante de los gusanos y una capa política en la que Atreides y Harkonnen se disputan el control del servidor cada semana. Coinciden en que exige paciencia, porque arranca lento y castiga a quien no planifica. Los reparos son errores técnicos, problemas de conexión, controles algo torpes y un combate y un final de juego que todavía necesitan ajustes.",
     imagen: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172710/library_600x900.jpg",
     noticias: [
@@ -4809,8 +4816,8 @@ const JUEGOS = [
     descripcion: "Un RPG de acción en un Manhattan deformado por lo sobrenatural. Se juega con Dylan Faden y sus poderes, en una pelea por sobrevivir a una amenaza cósmica sin perder la humanidad.",
     trailer: "https://youtube.com/embed/WhQm-ExRz60",
     metacritic: 83,
-    metacriticUsuarios: 8.7,
-    metacriticVotos: 1783,
+    metacriticUsuarios: 8.6,
+    metacriticVotos: 1773,
     critica: "Una de las mejores recepciones del año. Las reseñas lo consideran lo mejor que hizo Remedy: un RPG de acción que se anima a cambiar de género respecto al primero sin perder la identidad del estudio, con un combate cuerpo a cuerpo nuevo que da para muchas combinaciones, una forma de moverse por Manhattan muy divertida y una dirección de arte de lo más fuerte del año. También elogian el elenco y la historia, tan rara como siempre. Los reparos son menores y casi no aparecen.",
     imagen: "https://cdn2.steamgriddb.com/grid/d7d5d27ed9b44f4646def6eccd765991.png",
     noticias: [
@@ -4860,7 +4867,7 @@ const JUEGOS = [
     },
     metacritic: 79,
     metacriticUsuarios: 7.1,
-    metacriticVotos: 913,
+    metacriticVotos: 926,
     critica: "Muy buena recepción. Para una reseña es el mejor Silent Hill desde la trilogía original, y para todas es un paso valiente: el cambio a primera persona y el pueblo escocés lo vuelven más angustiante que nunca, con una historia impredecible, puzles bien integrados y un mapa semiabierto lleno de rincones tensos. Hay quien lo compara con Alien: Isolation y con los Resident Evil en primera persona. Los reparos: el sigilo pesa más que el combate, algo que no a todos los fans les va a gustar, y el reparto de recursos es desparejo en algunos tramos.",
     imagen: "https://cdn2.steamgriddb.com/grid/49e830db0b18619b94d3c6e899096dc7.png",
     gamepass: false,
@@ -4889,8 +4896,8 @@ const JUEGOS = [
     descripcion: "Un juego de carreras de Hot Wheels repartido en cuatro islas llenas de eventos y desafíos. Se consiguen autos conocidos de la marca, se arma un equipo y se crean pistas propias.",
     trailer: "https://youtube.com/embed/JUZD3j1HY_4",
     metacritic: 73,
-    metacriticUsuarios: 6.5,
-    metacriticVotos: 22,
+    metacriticUsuarios: 6.2,
+    metacriticVotos: 23,
     imagen: "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/coc6me.jpg",
     gamepass: false,
     psplus: false,
@@ -4953,7 +4960,7 @@ const JUEGOS = [
     metacriticSlug: "dragon-quest-xi-s-echoes-of-an-elusive-age",
     metacritic: 91,
     metacriticUsuarios: 8.8,
-    metacriticVotos: 1258,
+    metacriticVotos: 1250,
     critica: "El puntaje es el de la edición definitiva en Switch, de 2019, que es la que llega a Switch 2. Las reseñas lo tratan como un JRPG ejemplar: un mundo rico, combates por turnos muy sólidos, un ritmo impecable para la cantidad de contenido que tiene, y una puerta de entrada ideal para quien nunca jugó la saga, con guiños para quien sí. La edición definitiva sumó escenarios, banda sonora orquestal y el modo 2D. El reparo es que no inventa nada: apuesta todo a la tradición.",
     imagen: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1295510/library_600x900.jpg",
     noticias: [
@@ -5183,7 +5190,7 @@ const JUEGOS = [
     trailer: "https://youtube.com/embed/x3VbMlmerXg",
     metacritic: 78,
     metacriticUsuarios: 2.8,
-    metacriticVotos: 120,
+    metacriticVotos: 122,
     imagen: "https://cdn2.steamgriddb.com/grid/41f111384c98a213f4b187cf3e952245.png",
     critica: "Nueve reseñas con un patrón que se repite hace años: la cancha bien, lo de afuera no. Se elogia parejo el salto en la defensa, las animaciones más dinámicas y la app NBA 2K HQ para manejar el MyPLAYER. El reproche es unánime y no es sobre básquet — las microtransacciones. Varias reseñas lo dicen sin vueltas: el juego en la cancha es de los mejores de los últimos años y todo lo que pasa cuando dejás de jugar lo empuja para abajo. También se le marca que los modelos no siempre distinguen los físicos de los jugadores.",
     noticias: [
@@ -5207,7 +5214,7 @@ const JUEGOS = [
     desarrollador: "CLAUDIATHEDEV",
     descripcion: "Un simulador de granja con colección de criaturas, en el campo de Pueblo Trébol. Se arranca de nuevo en una granja abandonada y se cría a los blobs, criaturas que ayudan a regar, dan leche y otros productos, salen a explorar y entrenan para la Copa Trébol; también se pueden cruzar para sacar blobs propios. Los vecinos tienen historias que cambian a medida que se los ayuda, y puede haber romance. Las estaciones transforman el pueblo, con fiestas y tradiciones a lo largo del año.",
     trailer: "https://youtube.com/embed/nPSI0okfs5E",
-    metacritic: 61,
+    metacritic: 64,
     metacriticUsuarios: null,
     critica: "Las reseñas son de la versión de Switch 2. Le reconocen encanto: los Blobs para criar, los festivales y los vecinos del pueblo le dan calidez a la rutina de granja. Los reparos pesan más: mezcla granja y entrenamiento de criaturas sin profundizar en ninguna, los combates y los romances se quedan cortos, se vuelve repetitivo y promete más de lo que da.",
     imagen: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1299170/library_600x900.jpg",
@@ -5345,8 +5352,8 @@ const JUEGOS = [
     descripcion: "Dirigís una orquesta sinfónica desde el podio de una ópera parisina: una mano lleva la batuta y marca el tempo, la otra da las entradas y maneja los matices. Más de treinta y cinco piezas entre clásicos del repertorio y bandas sonoras conocidas, sin necesidad de saber música.",
     trailer: "https://youtube.com/embed/SWgNeWbNkZ8",
     metacritic: 78,
-    metacriticUsuarios: 8.7,
-    metacriticVotos: 6,
+    metacriticUsuarios: 8.6,
+    metacriticVotos: 5,
     critica: "Las reseñas que existen son de la versión de realidad virtual de 2024, no de esta: hay que leerlas sabiendo eso. La prensa de VR lo trató como una rareza que salió bien, un juego de ritmo donde en vez de apretar botones se dirige una orquesta con las manos, y coincidió en dos cosas: que la detección de manos responde mejor de lo que el género acostumbra, y que es de los pocos juegos de ritmo accesibles para quien no sabe nada de música. Esta edición cambia las manos por el movimiento de los Joy-Con, así que lo que más se elogiaba es justo lo que habrá que ver.",
     imagen: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2701700/library_600x900.jpg",
     noticias: [
@@ -5397,8 +5404,8 @@ const JUEGOS = [
     descripcion: "Una aventura de secundaria a principios de los 2000. Sam es el nuevo del colegio de Agefield y le quedan tres meses de clases: hay horarios que cumplir, pero también amigos con los que armar lío, rateadas y una chica a la que conquistar, en un pueblo chico que se recorre libremente.",
     trailer: "https://youtube.com/embed/7OU1g4j-ap8",
     metacritic: 29,
-    metacriticUsuarios: 3.9,
-    metacriticVotos: 29,
+    metacriticUsuarios: 3.8,
+    metacriticVotos: 30,
     critica: "El puntaje es el de la versión de PC, de agosto. De los peores del año: las reseñas lo ven como un intento fallido de heredero de Bully. Algunas le reconocen la ambientación, un homenaje a las comedias adolescentes de los 2000, algo de humor y variedad de actividades, pero todas coinciden en que está plagado de problemas técnicos: misiones y mecánicas rotas, un combate torpe, un sigilo que no funciona y un diseño que en muchos tramos lo vuelve casi injugable.",
     imagen: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3562580/library_600x900.jpg",
     gamepass: false,
@@ -5415,8 +5422,8 @@ const JUEGOS = [
     descripcion: "La nueva edición del simulador de fútbol de EA suma The Grounds, un espacio donde la calle y el estadio se cruzan, y promete más control en todos los modos. Mbappé y Bellingham comparten la portada. Acceso anticipado desde el 18 de septiembre con las ediciones Ultimate.",
     trailer: "https://youtube.com/embed/MOclJJ7IpSY",
     metacritic: 74,
-    metacriticUsuarios: 2.3,
-    metacriticVotos: 612,
+    metacriticUsuarios: 2.2,
+    metacriticVotos: 625,
     critica: "Buena recepción. Las reseñas coinciden en que es la entrega en la que la serie reconoce los errores de las anteriores y los corrige: más control manual, una defensa con menos ayuda de la inteligencia artificial, mejores movimientos en ataque y un mercado de pases renovado. El modo Carrera es lo que más creció, y The Grounds, el modo nuevo, suma variedad. Los reparos: no es el salto visual que algunos esperaban, The Grounds no está a la altura de su ambición y quedan problemas de balance y técnicos.",
     imagen: "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/coclf3.jpg",
     noticias: [
@@ -5789,7 +5796,7 @@ const JUEGOS = [
     trailer: "https://youtube.com/embed/UTVVw9fsHVA",
     metacritic: 74,
     metacriticUsuarios: 8.9,
-    metacriticVotos: 33,
+    metacriticVotos: 34,
     critica: "Las reseñas lo ven como una remasterización bien hecha: los gráficos rehechos en Unreal Engine 5 y los agregados de comodidad modernizan el original sin traicionarlo, y conserva la pantalla dividida y el doblaje en inglés de la época. El reparo se repite en casi todas: el combate no cambió, y repetir los mismos combos en campos de batalla enormes y muchas veces vacíos se vuelve monótono hoy.",
     imagen: "https://cdn2.steamgriddb.com/grid/39e6aeae09daf02e5005b48a5ce309de.png",
     noticias: [
@@ -5837,8 +5844,8 @@ const JUEGOS = [
     trailer: "https://youtube.com/embed/7OU1g4j-ap8",
     metacriticSlug: "agefield-high-rock-the-school",
     metacritic: 29,
-    metacriticUsuarios: 3.9,
-    metacriticVotos: 29,
+    metacriticUsuarios: 3.8,
+    metacriticVotos: 30,
     critica: "Como en PS5, el puntaje es el de la versión de PC, de agosto, y es de los peores del año: un intento de heredero de Bully con buena ambientación de los 2000, hundido por misiones rotas, un combate torpe y un sigilo que no funciona.",
     imagen: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3562580/library_600x900.jpg",
     gamepass: false,
@@ -5861,7 +5868,7 @@ const JUEGOS = [
     },
     metacritic: 87,
     metacriticUsuarios: 8.9,
-    metacriticVotos: 371,
+    metacriticVotos: 376,
     critica: "La prensa lo recibe como lo mejor de la serie o muy cerca. El combate aéreo sigue siendo lo más adictivo, con controles muy precisos, y la campaña de treinta misiones suma variedad, con misiones en aviones de apoyo y una historia más personal sobre guerra, propaganda y heroísmo fabricado; la música y lo visual se elogian en casi todas las reseñas. Vuelven las órdenes al escuadrón y hay más aviones y armas especiales. Los reparos son menores: escenas que cortan el ritmo, algo de melodrama, cierta repetición, una apuesta conservadora después del éxito de Ace Combat 7 y problemas de resolución en consolas.",
     imagen: "https://cdn2.steamgriddb.com/grid/a5ac85c0f395122aad68367e649fd342.png",
     noticias: [
@@ -5905,8 +5912,8 @@ const JUEGOS = [
       canalUrl: "https://www.youtube.com/@l0k0hgaming"
     },
     metacritic: 87,
-    metacriticUsuarios: 8.1,
-    metacriticVotos: 2625,
+    metacriticUsuarios: 8.2,
+    metacriticVotos: 2554,
     critica: "La prensa lo recibe como la mejor campaña de la serie, o muy cerca: una precuela del Día de la Emergencia con Marcus y Dom, más oscura e íntima, con la caída de Kalona como escenario. Se elogian los personajes nuevos, la movilidad renovada con un botón de salto propio y el apartado visual. Los reparos aparecen en las reseñas más tibias: zonas abiertas y misiones secundarias sin peso, que a algunos les recuerdan lo más flojo de Gears 5, algún diálogo torpe y servidores del multijugador que no estaban listos para probarlo antes del estreno.",
     imagen: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3010850/library_600x900.jpg",
     noticias: [
@@ -5941,7 +5948,7 @@ const JUEGOS = [
     },
     metacritic: 88,
     metacriticUsuarios: 8.1,
-    metacriticVotos: 374,
+    metacriticVotos: 375,
     critica: "La prensa lo recibe como el juego de carreras de Star Wars que se esperaba desde Episode I: Racer, y varias reseñas lo comparan con Burnout. Se elogian la sensación de velocidad, un manejo distinto para cada vehículo, una campaña por partidas con estructura roguelite que siempre trae algo nuevo, un multijugador sólido y escenarios como Jakku o Crait. Los reparos se repiten en las notas más bajas: poca variedad de pistas, que con el tiempo se nota, pocas carreras de pods, algunos modos clásicos que se extrañan y segmentos a pie flojos.",
     imagen: "https://cdn2.steamgriddb.com/grid/a592d9fe5ade10553913fb1b94f1175c.png",
     noticias: [
@@ -6003,7 +6010,7 @@ const JUEGOS = [
     trailer: "https://youtube.com/embed/TfABHlPa-Bg",
     metacritic: 69,
     metacriticUsuarios: 8.2,
-    metacriticVotos: 555,
+    metacriticVotos: 545,
     critica: "La prensa está partida al medio. Los que lo defienden lo ven como una adaptación fiel del universo de Clive Barker, con los cenobitas y el Laberinto como lo mejor, una atmósfera opresiva y una estructura de survival horror que mira mucho a Resident Evil 4 Remake. Los que lo bajan dicen que funciona mientras el protagonista es vulnerable y se cae cuando la acción le gana al terror: combate desbalanceado, puzles irritantes, mecánicas viejas y un tramo final apurado. Casi todos avisan que no es para estómagos sensibles.",
     imagen: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551980/library_600x900.jpg",
     gamepass: false,
@@ -6070,7 +6077,7 @@ const JUEGOS = [
     trailer: "https://youtube.com/embed/ha5N-iV1DZY",
     metacritic: 77,
     metacriticUsuarios: 7.6,
-    metacriticVotos: 585,
+    metacriticVotos: 584,
     critica: "Las reseñas son de la versión de PS5 de 2025. Lo que separa a la crítica es su apuesta central: no hay mapa ni marcadores de misión, y hay que orientarse mirando el mundo. Para muchos es lo mejor del juego, junto con una guerra civil de aire noventoso mezclada con horror sobrenatural, un mundo muy trabajado, puzles a lo Resident Evil y mazmorras a lo Zelda. Para otros esa falta de guía vuelve tediosa la exploración, y le reclaman un combate simple y repetitivo, poca variedad de enemigos, ritmo lento y una historia que no llega a ningún lado.",
     imagen: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1620730/library_600x900.jpg",
     noticias: [
@@ -6114,7 +6121,7 @@ const JUEGOS = [
     trailer: "https://youtube.com/embed/2S-A3z866YI",
     metacritic: 76,
     metacriticUsuarios: 7.2,
-    metacriticVotos: 794,
+    metacriticVotos: 793,
     critica: "Las reseñas son de la versión de PS5 de 2023. Se lo reconoce como el mejor The Crew: una Oahu linda y variada, listas de eventos temáticas que guían sin dejar perdido a nadie y una enorme cantidad de autos y disciplinas, del barro a la Fórmula 1. El reparo constante es que se parece demasiado a Forza Horizon sin igualarlo, y varias notas suman un manejo que no convence, una inteligencia artificial rara, poca interacción con otros jugadores y la obligación de estar siempre conectado.",
     imagen: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2698940/library_600x900.jpg",
     noticias: [
@@ -6140,8 +6147,8 @@ const JUEGOS = [
     descripcion: "Un Katamari que viaja en el tiempo. El Rey aplastó sin querer la Tierra, la Luna y varios planetas jugando con un pergamino, y hay que rodar la bola por el Jurásico, la edad de hielo, el Japón histórico y otras épocas, pegándole todo lo que aparezca, para rearmar las estrellas del cielo. Trae herramientas nuevas, como un imán que atrae los objetos cercanos, y se puede jugar con el Príncipe o con cualquiera de sus 68 primos, que se personalizan.",
     trailer: "https://youtube.com/embed/JQpojKTAvPY",
     metacritic: 79,
-    metacriticUsuarios: 7.5,
-    metacriticVotos: 32,
+    metacriticUsuarios: 7.4,
+    metacriticVotos: 34,
     critica: "Las reseñas son de la versión de PS5 de octubre de 2025. La mayoría lo celebra como una vuelta segura de la saga después de los remasters: rodar la bola por distintas épocas, del antiguo Egipto a la Edad de Piedra, sigue siendo igual de divertido, con el humor y la música de siempre y algunas ideas nuevas, como la personalización y los modos online. Los reparos son que innova poco, que la cámara y los controles molestan, que la progresión bloqueada cansa y que algunos niveles se repiten.",
     imagen: "https://cdn2.steamgriddb.com/grid/d4ab910e81e69b831c517056f3731009.jpg",
     noticias: [
@@ -6188,7 +6195,7 @@ const JUEGOS = [
     },
     metacritic: 83,
     metacriticUsuarios: 8.8,
-    metacriticVotos: 145,
+    metacriticVotos: 148,
     critica: "La prensa lo recibe como una expansión grande que además mejora el juego base: una región nueva, Norgan, helada y hostil, con un clima que pesa, decenas de horas de contenido, una historia mejor que la del original, un sistema de botín nuevo, los desafíos de Lost Rites y mejoras de calidad de vida que limaron asperezas. Varias reseñas lo ponen entre lo mejor de Capcom en años. Los reparos: no trae vocaciones nuevas ni ideas de combate distintas, la dificultad es despareja, los encuentros no dan respiro y el botín llena el inventario.",
     imagen: "https://cdn2.steamgriddb.com/grid/df099083450295b1ead6bc471c031a88.png",
     noticias: [
@@ -6218,7 +6225,7 @@ const JUEGOS = [
     },
     metacritic: 77,
     metacriticUsuarios: 7.5,
-    metacriticVotos: 291,
+    metacriticVotos: 294,
     critica: "Las reseñas son de PC. La mayoría lo recibe como un soulslike que encuentra su lugar gracias a la primera persona: un combate de paradas rápido y satisfactorio que mezcla espadas, armas de fuego y magia, la movilidad heredada de Ghostrunner, buen diseño de niveles y una Europa napoleónica alternativa y oscura, con una historia sobre la brutalidad de la guerra y buenas actuaciones. Los reparos: jefes desbalanceados y muertes que se sienten injustas, pocos tipos de enemigos, armas y habilidades poco aprovechadas, problemas de rendimiento, una cámara incómoda por momentos y una campaña larga que pierde fuerza en la mitad.",
     imagen: "https://cdn2.steamgriddb.com/grid/c54a7dc5c4c4703eade452013234d53b.png",
     noticias: [
@@ -6252,8 +6259,8 @@ const JUEGOS = [
     descripcion: "La secuela del simulador de zoológicos. Se construyen parques por todo el mundo con animales terrestres, aves y especies acuáticas, y ahora también se los puede liberar en reservas naturales abiertas.",
     trailer: "https://youtube.com/embed/G6-yj80Guxg",
     metacritic: 84,
-    metacriticUsuarios: 6.0,
-    metacriticVotos: 45,
+    metacriticUsuarios: 6.1,
+    metacriticVotos: 46,
     critica: "Las reseñas son de la versión de PC. Para la mayoría es el mejor juego de Frontier y una mejora en todo respecto del primero: los acuarios y los aviarios, animales detallados que da gusto mirar y mucha libertad para construir. Los reparos van a la microgestión, que para algunos se vuelve tediosa, a una curva de aprendizaje empinada, a errores técnicos de salida y a reservas naturales que podrían dar más.",
     imagen: "https://cdn2.steamgriddb.com/grid/f14b6444d23c8a8b2aeab52d54cf915e.png",
     noticias: [
@@ -6300,7 +6307,7 @@ const JUEGOS = [
     trailer: "https://youtube.com/embed/ZRgOG0Phue8",
     metacritic: 83,
     metacriticUsuarios: 7.7,
-    metacriticVotos: 715,
+    metacriticVotos: 692,
     critica: "Una de las vueltas más celebradas del año. Para la mayoría, Evil Empire acertó con un Castlevania en 2D que respeta la historia de la saga y tiene identidad propia: Rose Belmont como protagonista, un combate ágil, las cartas de tarot de Sypha para absorber habilidades, un mundo interconectado lleno de secretos y una banda sonora muy elogiada. Varias lo comparan con Symphony of the Night. Los reparos son menores: poca variedad de armas, saltos que castigan mucho, un equilibrio que puede frustrar y, para unas pocas reseñas, que no aporta nada nuevo en un género lleno de metroidvanias.",
     imagen: "https://cdn2.steamgriddb.com/grid/36368348f3b5677aacd95ca9c51a0c4b.png",
     noticias: [
@@ -6337,7 +6344,7 @@ const JUEGOS = [
     },
     metacritic: 87,
     metacriticUsuarios: 7.6,
-    metacriticVotos: 136,
+    metacriticVotos: 131,
     critica: "Las reseñas son de la versión de PC. Lo ponen entre los mejores juegos de supervivencia y construcción: un mundo abierto con mucha atmósfera, una construcción con vóxeles a la altura de Minecraft y una progresión de RPG de acción que funciona solo o en grupo. Destacan que los dos años de acceso anticipado le sentaron bien y que deja la supervivencia en segundo plano para darle lugar a la exploración. Los reparos van a un combate con poca profundidad y a que el mundo de vóxeles muestra sus límites.",
     imagen: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1203620/library_600x900.jpg",
     noticias: [
@@ -6493,8 +6500,8 @@ const JUEGOS = [
       canalUrl: "https://www.youtube.com/@l0k0hgaming"
     },
     metacritic: 85,
-    metacriticUsuarios: 8.9,
-    metacriticVotos: 689,
+    metacriticUsuarios: 8.8,
+    metacriticVotos: 639,
     critica: "De los mejor recibidos del año, sobre casi cincuenta reseñas de la versión de PS5. Lo celebran como un Final Fantasy clásico hecho con todo lo aprendido: combate por turnos rápido y con mucho para experimentar, el sistema de Visiones, que suma personajes de toda la saga al grupo, una historia con buenos personajes, el mejor uso del estilo HD-2D hasta ahora y una banda sonora muy elogiada. Rescata a Brave Exvius, el juego de celulares que se apagó, y lo convierte en un RPG completo. Los reparos van a una trama reciclada, a que vive de la nostalgia y a que, con tantas remasterizaciones de los clásicos, aporta menos de lo que promete.",
     imagen: "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/coc7q4.jpg",
     noticias: [
@@ -6533,8 +6540,8 @@ const JUEGOS = [
       canalUrl: "https://www.youtube.com/@DSimphony"
     },
     metacritic: 79,
-    metacriticUsuarios: 8.2,
-    metacriticVotos: 363,
+    metacriticUsuarios: 8.3,
+    metacriticVotos: 332,
     critica: "Más de sesenta reseñas, de la versión de Switch 2. La mayoría ve la vuelta en forma de la serie después de un Switch Sports flojo: el mejor control por movimiento que tuvo la saga, los deportes clásicos más pulidos que nunca y novedades que sorprenden, ideal para jugar en familia o con amigos en la misma habitación. Los reparos van a que algunos de los doce deportes son demasiado seguros, a que no todos funcionan, a que hay poco para jugar solo y a que, sin el impacto de Wii Sports, arriesga poco.",
     imagen: "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/coc7mb.jpg",
     noticias: [
@@ -6606,8 +6613,8 @@ const JUEGOS = [
     descripcion: "Un simulador de restaurante en el mundo de One Piece: con los Sombrero de Paja hay que convertir el segundo local del Baratie, el restaurante flotante, en el mejor de los mares. Se eligen ingredientes y se cocina con Sanji, se arman menús con platos de la serie y recetas que aprovechan los poderes de las frutas del Diablo, y el local se decora con más de 200 muebles y objetos.",
     trailer: "https://youtube.com/embed/gaQqFfKj-SA",
     metacritic: 70,
-    metacriticUsuarios: 6.1,
-    metacriticVotos: 14,
+    metacriticUsuarios: 5.9,
+    metacriticVotos: 13,
     critica: "Las reseñas son de la versión de Switch 2. Lo reciben como un simulador de restaurante de Kairosoft bien adaptado al mundo de One Piece: personajes queribles, recetas, mucha personalización y la satisfacción de ver crecer el local. Funciona mejor en modo portátil que en el televisor. Los reparos van a que es de nicho, para fans de One Piece y de los juegos de gestión, a algunos problemas de rendimiento en Switch 2, a errores de traducción y a que se juega más solo de lo que se espera de un simulador.",
     imagen: "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/coc7mu.jpg",
     noticias: [
@@ -6637,7 +6644,7 @@ const JUEGOS = [
     },
     metacritic: 88,
     metacriticUsuarios: 8.7,
-    metacriticVotos: 3008,
+    metacriticVotos: 2925,
     critica: "Muchas reseñas, de la versión de PC, y varias con nota perfecta. Lo celebran como uno de los mejores juegos de acción de los últimos años: un combate de artes marciales fluido, cinematográfico y exigente, con una enorme variedad de armas, jefes espectaculares y un mundo wuxia muy cuidado, de estructura metroidvania. Algunas lo ponen a la altura de los grandes del género. Los reparos van a una historia que tarda en arrancar, a problemas de balance y técnicos, y a que por momentos le falta variedad.",
     imagen: "https://cdn2.steamgriddb.com/grid/c2ca23c951caaa036189141224933bb8.png",
     noticias: [
@@ -6847,7 +6854,8 @@ const JUEGOS = [
     descripcion: "Un survivors-like de zombis en el que no se maneja un personaje sino un escuadrón de tres, cada uno con su clase y su rama de mejoras. Las oleadas no paran y todo se juega en elegir bien qué potenciar entre nivel y nivel, buscando la combinación que aguante un minuto más. Se puede jugar de a varios.",
     trailer: "https://youtube.com/embed/foG7tODmFks",
     metacritic: 79,
-    metacriticUsuarios: null,
+    metacriticUsuarios: 6.5,
+    metacriticVotos: 4,
     critica: "Las reseñas arrancan todas por el mismo lado: es otro survivors-like y no pretende ser otra cosa. Lo que rescatan es la cantidad de contenido, los personajes que se van desbloqueando y un sistema de mejoras permanentes que engancha, pero sobre todo el escuadrón de tres, que abre sinergias entre clases que el resto del género no tiene. El reparo también se repite: el escenario es convencional, la progresión se vuelve previsible y en pocas horas ya viste casi todo. En cooperativo aguanta bastante más.",
     imagen: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2163330/library_600x900.jpg",
     noticias: [
@@ -7012,8 +7020,8 @@ const JUEGOS = [
     descripcion: "La secuela de TOEM: otra vez se es un fotógrafo curioso que recorre el mundo encontrando detalles escondidos, ayudando a la gente y retratando las cosas chicas que lo hacen lindo.",
     trailer: "https://youtube.com/embed/jVGUdY0eht0",
     metacritic: 81,
-    metacriticUsuarios: 7.5,
-    metacriticVotos: 14,
+    metacriticUsuarios: 7.4,
+    metacriticVotos: 15,
     critica: "Muy buena recepción. Las reseñas lo ven como una secuela que respeta lo que hizo querible al primero y lo amplía: una aventura tranquila en la que se explora sacando fotos, con mundos más grandes, herramientas nuevas, puzles bien pensados y una música que atrapa. Lo describen como unas vacaciones del mundo real. El reparo que se repite es que es corto, y para alguna reseña no se anima a innovar mucho.",
     imagen: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2900640/library_600x900.jpg",
     gamepass: false,
@@ -7220,8 +7228,8 @@ const JUEGOS = [
     descripcion: "El regreso de Rockstar a Vice City: Lucia y su compañero protagonizan la nueva entrega de la saga más influyente del mundo abierto, en un estado de Leonida inspirado en la Florida moderna. Tras dos retrasos, Rockstar confirmó el 19 de noviembre como fecha definitiva, exclusivo de PS5 y Xbox Series X|S en su estreno (la versión de PC todavía no fue anunciada).",
     trailer: "https://youtube.com/embed/rz1B4B2yBZY",
     metacritic: 99,
-    metacriticUsuarios: 5.7,
-    metacriticVotos: 127318,
+    metacriticUsuarios: 6.0,
+    metacriticVotos: 118872,
     critica: "Las reseñas son de la versión de PS5, y son 153. Lo llaman la obra maestra de Rockstar y la cima de esta generación de consolas: un mundo abierto en Leonida con un nivel de detalle y de vida nunca visto, una historia de amor entre Jason y Lucia que emociona, misiones memorables, mucho humor y sistemas de policía y combate renovados. Los pocos reparos que aparecen: el arranque tarda en abrirse, hay tramos más lentos y no reinventa la fórmula, la perfecciona.",
     imagen: "https://cdn2.steamgriddb.com/grid/a55e72542860596de2ef8c0d847b6f03.png",
     noticias: [
@@ -7321,7 +7329,7 @@ const JUEGOS = [
     },
     metacritic: 84,
     metacriticUsuarios: 7.4,
-    metacriticVotos: 1509,
+    metacriticVotos: 1482,
     critica: "Las reseñas son de la versión de PC y casi todas muy favorables. Lo ven como uno de los Call of Duty más completos: una campaña cinematográfica y dura que cierra casi una década de historia con buenas actuaciones y dilemas morales, un multijugador equilibrado y un modo DMZ de extracción que varias señalan como lo mejor del paquete. Destacan que Infinity Ward tuvo un ciclo de desarrollo completo y se nota. Los reparos van a una trama que trastabilla en algunos tramos y a que podría haber arriesgado más.",
     imagen: "https://cdn2.steamgriddb.com/grid/64b2cff442cb6bc7403d5bf5722f8273.png",
     gamepass: false,
@@ -7386,7 +7394,7 @@ const JUEGOS = [
     desarrollador: "SANRIO",
     descripcion: "Un juego de fiesta con los personajes de Sanrio: más de 45 minijuegos para jugar con amigos, en la misma consola u online, y un modo tablero con juegos cortos para cuando se espera el turno. Hay 16 personajes jugables, más de 145 para coleccionar en figuritas y un avatar propio que se personaliza, del peinado a la ropa.",
     trailer: "https://youtube.com/embed/IUhxPbhtDEU",
-    metacritic: 70,
+    metacritic: 69,
     metacriticUsuarios: 8.1,
     metacriticVotos: 7,
     critica: "Pocas reseñas, de la versión de Switch 2, y tibias. Coinciden en que es encantador y se ve muy bien, con muchos personajes de Sanrio y bastante contenido, ideal para los fans más chicos. Los reparos van a que como juego de fiesta hay mejores opciones, a partidas de tablero cortas y a un precio alto para lo que ofrece.",
@@ -7506,7 +7514,7 @@ const JUEGOS = [
     trailer: "https://youtube.com/embed/SjbgJaYi4NE",
     metacritic: 94,
     metacriticUsuarios: 8.5,
-    metacriticVotos: 3189,
+    metacriticVotos: 3188,
     critica: "El puntaje y las reseñas son de la versión original de 2024 para PS5, Xbox y PC; la edición de Switch 2 todavía no tiene las suyas. Lo consagran como uno de los mejores RPG en años: el combate por turnos de Atlus con el sistema de Arquetipos, una historia de fantasía política con un elenco que se quiere y un viaje de casi cien horas con menos tiempos muertos que Persona. El único reparo que aparece es que le falta sutileza.",
     imagen: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2679460/library_600x900.jpg",
     noticias: [
@@ -7542,8 +7550,8 @@ const JUEGOS = [
       canalUrl: "https://www.youtube.com/@SpiderBlackyt"
     },
     metacritic: 74,
-    metacriticUsuarios: 8.6,
-    metacriticVotos: 73,
+    metacriticUsuarios: 8.5,
+    metacriticVotos: 70,
     critica: "Reseñas de la versión de PS5, positivas sin entusiasmo. Celebran que el juego de peleas de kaijus de GameCube vuelva con gráficos hechos de nuevo, escenarios para destruir y un multijugador caótico y divertido. Los reparos van a un plantel corto, a que hay que repetir mucho para desbloquear personajes, a controles algo toscos y a que, más allá de lo visual, suma poco.",
     imagen: "https://cdn2.steamgriddb.com/grid/49a971f590a2340c314be8d59a676c7f.png",
     noticias: [
@@ -7581,9 +7589,9 @@ const JUEGOS = [
     desarrollador: "DIGITAL ECLIPSE",
     descripcion: "Un juego tranquilo de decorar la DreamHouse de Barbie con objetos de los más de 65 años de historia de la muñeca, en pixel art de estilo retro. Se elige entre tres diseños para la fachada, las paredes y los pisos, que se pueden mezclar habitación por habitación, y además trae una colección de juegos clásicos de Barbie para volver a jugar.",
     trailer: "https://youtube.com/embed/zBymaS2mCaI",
-    metacritic: 68,
-    metacriticUsuarios: 7.2,
-    metacriticVotos: 111,
+    metacritic: 69,
+    metacriticUsuarios: 7.9,
+    metacriticVotos: 93,
     critica: "Las reseñas son de la versión de PS5. Lo valoran como otra colección cuidada de Digital Eclipse: catorce juegos de Barbie de los noventa y los dos mil, con material de historia y una Casa de los Sueños para decorar que la hace distinta. El reparo: varios de los juegos envejecieron mal y valen más como curiosidad que para jugarlos hoy.",
     imagen: "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/coc771.jpg",
     noticias: [
@@ -7695,8 +7703,8 @@ const JUEGOS = [
       canalUrl: "https://www.youtube.com/@tetsuso1646"
     },
     metacritic: 82,
-    metacriticUsuarios: 8.0,
-    metacriticVotos: 69,
+    metacriticUsuarios: 8.1,
+    metacriticVotos: 72,
     critica: "Reseñas de la versión de PS5, todas favorables. Lo ven como un remaster ejemplar de una de las mejores aventuras de Telltale: el policial de Bigby en Fabletown sigue atrapando como en 2013, ahora con mejores gráficos, mejor rendimiento y bastante contenido extra. Los reparos son menores: algunos detalles de iluminación y que no suma historia nueva antes de The Wolf Among Us 2.",
     imagen: "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/coc6r3.jpg",
     noticias: [
@@ -7734,9 +7742,16 @@ const JUEGOS = [
     desarrollador: "WINDUP",
     descripcion: "Una aventura en 3D de mundo abierto sobre el cuidado y el coraje. La bruja que siempre protegió el bosque está enferma y el mundo empieza a perder la armonía, así que sus familiares más chicos tienen que salir a hacer su trabajo. Se juega como un ratón valiente por paisajes inspirados en la naturaleza del norte de Suecia: se juntan ingredientes, se preparan pociones, se ayuda a quien se cruza y se resuelven puzles, con la magia de la bruja siempre cerca para levantar al ratón cuando se cae. Se puede jugar en cooperativo, en pantalla dividida u online.",
     trailer: "https://youtube.com/embed/kqbuJw2J8lQ",
-    metacritic: null,
+    metacritic: 76,
+    metacriticUsuarios: null,
+    critica: "Lo celebran como una aventura cooperativa tranquila y preciosa, de los herederos de Unravel: da gusto recorrer los bosques nórdicos, el movimiento es entretenido y la música, muy linda; varios lo ponen entre lo mejor del cierre de año. Los reparos: algunas asperezas, cosas que se repiten, falta de dirección y una experiencia en solitario que no está a la altura del cooperativo.",
     imagen: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3161310/library_600x900.jpg",
     noticias: [
+      {
+        fecha: "2026-12-01",
+        titulo: "76 EN METACRITIC",
+        texto: "Las reseñas, todas de la versión de PS5, van de 63 a 85, y la mayoría le pone 80 o más. Destacan lo lindo que es, la calma con la que se juega y lo bien que funciona en cooperativo; COGconnected, la más dura, dice que la idea es mejor que el resultado y que en solitario se siente incómodo. Sale hoy, también en Game Pass."
+      },
       {
         fecha: "2026-11-17",
         titulo: "ENTRA A GAME PASS EL DÍA QUE SALE",
@@ -8028,8 +8043,8 @@ const JUEGOS = [
       canalUrl: "https://www.youtube.com/@DSimphony"
     },
     metacritic: 85,
-    metacriticUsuarios: 9.3,
-    metacriticVotos: 15,
+    metacriticUsuarios: 9.4,
+    metacriticVotos: 14,
     critica: "Pocas reseñas, de la versión de PC, y muy favorables. Lo reciben como una mezcla lograda de simulador de granja y terror: el trabajo del campo es satisfactorio y alrededor hay un misterio en un pueblo donde no se puede confiar en los vecinos, con mucha atmósfera, historia y temas oscuros. Los reparos son puntuales y no se repiten entre reseñas.",
     imagen: "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/cobtql.jpg",
     noticias: [
@@ -8310,8 +8325,8 @@ const JUEGOS = [
     descripcion: "El juego oficial de la NASCAR, ahora en manos de iRacing. Trae las cuatro series nacionales con modos carrera, carrera rápida, campeonato y multijugador, más un modo nuevo dedicado a The Chase. Con los escaneos láser de iRacing, las pistas cambian a lo largo de la carrera, la física mejoró en todos los chasis y hay un modo de entrenamiento nuevo. El multijugador tiene juego cruzado entre plataformas.",
     trailer: "https://youtube.com/embed/f_h_LPYH7iM",
     metacritic: 75,
-    metacriticUsuarios: 7.2,
-    metacriticVotos: 10,
+    metacriticUsuarios: 7.5,
+    metacriticVotos: 11,
     critica: "La prensa lo ve como un equilibrio logrado entre simulación y juego de consola: se siente serio en pista, pero automatiza ajustes y opciones para quien solo quiere correr, y la ayuda para principiantes suma. También coinciden en que mejora a NASCAR 25. Los reparos son de contenido: faltan modos, no hay campeonato online y le falta algo para dar el salto entre los simuladores.",
     imagen: "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/cocno9.jpg",
     noticias: [
@@ -8395,8 +8410,8 @@ const JUEGOS = [
       canalUrl: "https://www.youtube.com/@l0k0hgaming"
     },
     metacritic: 83,
-    metacriticUsuarios: 8.6,
-    metacriticVotos: 244,
+    metacriticUsuarios: 8.7,
+    metacriticVotos: 250,
     critica: "Las reseñas son de la versión de PC. Lo reciben como una vuelta lograda al survival horror de los noventa, con Silent Hill y Resident Evil a la vista, pero en dos dimensiones y con mucho de metroidvania. Se elogian la atmósfera, una historia que va de Twin Peaks a Expediente X, los puzles y un pueblo que premia recordar caminos y leer documentos, con recursos escasos e inventario limitado. Los reparos van al combate, torpe y demasiado frecuente, a la puntería sin mira y a que la mezcla de terror y metroidvania no convence a todos.",
     imagen: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2333000/library_600x900.jpg",
     noticias: [
@@ -8420,7 +8435,7 @@ const JUEGOS = [
     descripcion: "Después de un golpe del destino, Alfred sale a la ruta rumbo al norte en busca de redención. Es un viaje para un jugador por bosques y desiertos, con personajes que tienen sus propias historias y que se van conociendo en el camino, todos con voces de actores. Con la vieja cámara instantánea de Alfred se sacan fotos para guardar recuerdos, y la historia habla de sueños rotos, pérdida y arrepentimiento, pero también de amistad.",
     trailer: "https://youtube.com/embed/k2Mw71MmiUA",
     metacritic: 75,
-    metacriticUsuarios: 7.3,
+    metacriticUsuarios: 7.6,
     metacriticVotos: 42,
     critica: "La prensa coincide en lo emocional: es un viaje en ruta sobre la vejez, el duelo y el amor, bien escrito, con buenas actuaciones de voz y una banda sonora que acompaña. Donde se separa es en lo que queda cuando se le saca esa capa. Varias reseñas marcan que casi no hay jugabilidad ni decisiones, que el ritmo se apura hacia el final y que hay problemas técnicos, y las notas más bajas dicen que, sin la melancolía, los personajes son convencionales. Es el primer juego de Third Shift.",
     imagen: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1215940/library_600x900.jpg",
@@ -8487,8 +8502,8 @@ const JUEGOS = [
     trailer: "https://youtube.com/embed/2ccwZwR0pv0",
     metacriticSlug: "paw-patrol-dino-world",
     metacritic: 76,
-    metacriticUsuarios: 6.3,
-    metacriticVotos: 13,
+    metacriticUsuarios: 6.5,
+    metacriticVotos: 16,
     critica: "El puntaje es el de las versiones de PS5, Xbox y PS4, que salieron en julio: un juego sólido y fiel a la serie para los más chicos, que a los más grandes les queda simple.",
     imagen: "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/cobxhw.jpg",
     gamepass: false,
@@ -8786,7 +8801,7 @@ const JUEGOS = [
       canalUrl: "https://www.youtube.com/@AdayCanarioWTF"
     },
     metacritic: 66,
-    metacriticUsuarios: 6.9,
+    metacriticUsuarios: 6.8,
     metacriticVotos: 19,
     critica: "Las reseñas son de la versión de PS5 y están muy repartidas, de 85 a 30. Lo que gusta es la personalidad: el humor absurdo, la estética punk muy colorida y las transformaciones de Davy, que le dan ritmo y variedad a las peleas, en el primer juego de GPTRACK50. Lo que no convence es la estructura roguelite: corridas repetitivas, límites de tiempo que aprietan, sistemas de progresión que se enciman y una puntería sin fijación de blanco que frustra.",
     imagen: "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/coc8br.jpg",
@@ -8836,7 +8851,7 @@ const JUEGOS = [
     trailer: "https://youtube.com/embed/Yh5JH0Yz75E",
     metacritic: 78,
     metacriticUsuarios: 6.8,
-    metacriticVotos: 112,
+    metacriticVotos: 109,
     critica: "Pocas reseñas y bastante divididas en el tono. Las más entusiastas elogian el diseño de las criaturas, un mundo con mucha vida y un sistema de colección que es simple de entrada pero tan profundo como uno quiera. Los reparos apuntan a una estructura que se siente de escuela, con poco en juego, una interfaz que molesta y lo engorroso que es compartir la partida con amigos. El acuerdo general: para quien busque coleccionar y explorar tranquilo, es un gratuito generoso y muy pulido.",
     imagen: "https://cdn2.steamgriddb.com/grid/275ba20bb50f9c26e0d0f0aa69d0c7e4.png",
     noticias: [
@@ -9157,8 +9172,8 @@ const JUEGOS = [
       canalUrl: "https://www.youtube.com/@l0k0hgaming"
     },
     metacritic: 86,
-    metacriticUsuarios: 7.3,
-    metacriticVotos: 123,
+    metacriticUsuarios: 7.2,
+    metacriticVotos: 118,
     critica: "La prensa la ve como la mejor forma de jugar Ghost of Yōtei: Echoes of Sekigahara, la expansión de historia, profundiza en el pasado de Atsu y suma una región nueva, y Most Wanted agrega un modo de estilo roguelike, además del multijugador gratuito. Los reparos son de valor: la expansión no llega a la altura narrativa del juego base, Most Wanted convence menos de lo esperado y, para quien ya exprimió el original, no es una compra imprescindible.",
     imagen: "https://image.api.playstation.com/vulcan/ap/rnd/202607/2723/890df32c227f619c5bd80e9f34ba2be53d0fea4b1615adee.png?w=600&thumb=false",
     noticias: [
@@ -9439,7 +9454,7 @@ const JUEGOS = [
     descripcion: "Un survival horror en tercera persona a la manera de los clásicos, pero con controles modernos. La búsqueda de una hija secuestrada lleva a un convento siciliano donde nació el mito de la Monja Roja. Hay que esconderse, escapar y contraatacar en el momento justo frente a los acechadores, resolver acertijos para abrir zonas nuevas y usar poderes de hipnosis para leer recuerdos olvidados y revelar caminos ocultos.",
     trailer: "https://youtube.com/embed/PEBcT6E6u6c",
     metacritic: 76,
-    metacriticUsuarios: 7.7,
+    metacriticUsuarios: 7.2,
     metacriticVotos: 18,
     critica: "Pocas reseñas, de la versión de PC. Lo ven como un cierre digno de la trilogía: un terror de persecución sólido, con folk horror de raíz italiana, buenas actuaciones de voz y una campaña de unas seis horas que ata los misterios a través de la historia de Susan. Lo más elogiado es la música de Akira Yamaoka y Aram Shahbazians. Los reparos van a algunos aspectos imperfectos del juego y a que se disfruta más habiendo jugado los anteriores.",
     imagen: "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/cobrbr.jpg",
@@ -9489,8 +9504,8 @@ const JUEGOS = [
     descripcion: "Lo nuevo de Jonathan Blow, el de Braid y The Witness: una aventura de puzzles enorme, con más de mil hechos a mano. Se recorren cuatro mundos, cada uno con su propia mecánica, sus personajes y su historia, y a medida que se avanza se fusionan entre sí y sus reglas se combinan para formar puzzles nuevos. No hay un orden obligatorio: se puede dejar un desafío y volver más tarde, cuando se entienda algo más del mundo.",
     trailer: "https://youtube.com/embed/OIxuGF6CwnU",
     metacritic: 84,
-    metacriticUsuarios: 7.9,
-    metacriticVotos: 62,
+    metacriticUsuarios: 8.0,
+    metacriticVotos: 64,
     critica: "Las reseñas son de la versión de PC. Para buena parte de la prensa es de los mejores juegos de puzles en años, en la línea de los Sokoban, The Witness y Braid: cuatro mundos con mecánicas, estilo e historia propios que se van cruzando, un mapa interconectado y más de mil puzles, con contenido después de los créditos. Los reparos se repiten: no da pistas, la dificultad sube mucho, algunos puzles frustran, la historia no termina de funcionar y le habría venido bien un recorte. Una reseña lo baja a 40 por inflado.",
     imagen: "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/coc954.jpg",
     noticias: [
@@ -9703,7 +9718,7 @@ const JUEGOS = [
     },
     metacritic: 92,
     metacriticUsuarios: 8.9,
-    metacriticVotos: 1483,
+    metacriticVotos: 1455,
     critica: "La mejor recepción del mes. Las reseñas lo tratan como la edición definitiva de uno de los mejores RPG de la historia: mucho más que una mejora de resolución, con un apartado visual renovado, tecnologías nuevas y ajustes de comodidad, y con las dos expansiones, Hearts of Stone y Blood and Wine. Para varias, sigue a la altura de cualquier mundo abierto actual. El único reparo que se repite es que el combate y el movimiento muestran los años.",
     imagen: "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/cocrjd.jpg",
     gamepass: false,
@@ -9728,7 +9743,8 @@ const JUEGOS = [
     descripcion: "La entrega anual del simulador de trenes de Dovetail, para manejar tranquilo o tomarse en serio la carrera de maquinista. Las rutas nuevas son Florida Tri-Rail, entre Miami y Fort Lauderdale, con carga de CSX; la red de Airedale y Wharfedale en las colinas de Yorkshire, con trenes de Northern y LNER y una cantera; y la línea Núremberg–Wurzburgo, en Baviera, con trenes de la DB. La edición Deluxe suma locomotoras y trenes en cada ruta.",
     trailer: "https://youtube.com/embed/hXKOGV8h6J8",
     metacritic: 81,
-    metacriticUsuarios: null,
+    metacriticUsuarios: 6.3,
+    metacriticVotos: 4,
     critica: "Buena recepción, para el público de siempre. Las reseñas destacan el realismo, la sensación de manejar en cabina, los paisajes y las rutas, y dos cosas nuevas: un esquema de controles para principiantes que la vuelve la entrega más accesible, y el clima en tiempo real. Los reparos: los tutoriales son lentos, cuesta aprenderlo, trae pocas novedades para quien jugó las anteriores y las rutas extra se venden aparte, caras como siempre.",
     imagen: "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/cocrgl.jpg",
     noticias: [
@@ -9758,8 +9774,8 @@ const JUEGOS = [
     descripcion: "La secuela del simulador de cementerios medievales menos realista que hay. Se restaura la villa, se gestiona el cementerio, se automatiza la producción y se manda a los muertos vivientes al combate para sacarle provecho al brote de zombis.",
     trailer: "https://youtube.com/embed/XYNshQ27Wzs",
     metacritic: 73,
-    metacriticUsuarios: 6.8,
-    metacriticVotos: 44,
+    metacriticUsuarios: 6.7,
+    metacriticVotos: 41,
     critica: "Recepción buena, con reparos. Las reseñas destacan el humor negro, la historia y las mejoras sobre el primero, que escuchó a los jugadores: moverse es más rápido, hay viaje rápido, voces y hasta defensa de torres con los muertos vivos. El reparo que se repite es el mismo que tenía el original: todo lleva demasiados pasos y la rutina se vuelve pesada. Para la mayoría ese exceso de sistemas se perdona, y para la reseña más dura es justamente lo que lo arruina.",
     imagen: "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/cobwhy.jpg",
     noticias: [
@@ -9939,8 +9955,8 @@ const JUEGOS = [
     descripcion: "La entrega anual del hockey de EA. Como todos los años, lo que cambia está en los detalles del hielo: el motor de físicas, la presentación de la transmisión y los modos de franquicia y de cartas. Si venís de la edición anterior, conviene mirar qué trae de nuevo antes de dar el salto.",
     trailer: "https://youtube.com/embed/LUXlyCc5bfA",
     metacritic: 68,
-    metacriticUsuarios: 3.1,
-    metacriticVotos: 45,
+    metacriticUsuarios: 3.2,
+    metacriticVotos: 46,
     imagen: "https://store-images.s-microsoft.com/image/apps.52613.14544549240223014.0ee775ea-048e-4ed6-92c8-89fdb0c782cb.bee6cb63-e68f-4e90-a119-f674a6f9325c?w=600&h=900&format=jpg",
     critica: "Seis reseñas y un promedio bajo que se explica solo: las que lo aprueban dicen que mejora respecto de NHL 26 en el hielo y en la presentación de la transmisión, y las que no, que eso ya no alcanza. El reproche más duro y más repetido no es sobre el hockey sino sobre el Hockey Ultimate Team, el modo de cartas: aparece a los pocos minutos con ventanas emergentes y varias reseñas lo describen como el centro real del juego. También se le marca que el modo Franquicia Conectada quedó incompleto y que la serie sigue siendo difícil de empezar para el que no viene de la anterior.",
     noticias: [
@@ -9972,7 +9988,7 @@ const JUEGOS = [
     },
     metacritic: 88,
     metacriticUsuarios: 8.2,
-    metacriticVotos: 446,
+    metacriticVotos: 440,
     imagen: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/686060/library_600x900.jpg",
     critica: "Casi sesenta reseñas y un 88 que lo pone entre lo mejor del año en su género. Las notas son de la versión de PC de febrero, después de trece años de desarrollo. Lo que repiten todas: la cantidad de contenido es desmedida —más de doscientas horas, cien jefes, mil doscientas habilidades— y la cruza de gatos no es un chiste sino el sistema que sostiene todo, porque cada camada hereda de la anterior y ninguna partida se parece a la de antes. El combate táctico por turnos se compara con Final Fantasy Tactics, y varias reseñas lo señalan como la nueva vara del roguelite táctico. Los reparos son dos y menores al lado de eso: el humor es el de McMillen de principios de los dos mil y a algunos les resulta pesado, y el ritmo se hace largo en tramos.",
     gamepass: false,
@@ -10071,7 +10087,7 @@ const JUEGOS = [
     metacriticSlug: "resident-evil-2",
     metacritic: 91,
     metacriticUsuarios: 8.9,
-    metacriticVotos: 9788,
+    metacriticVotos: 9804,
     critica: "Las reseñas son de la versión de PS4 de 2019. La prensa lo considera uno de los mejores remakes que se hicieron: lleva el clásico de 1998 a la actualidad con un terror genuino, acertijos a la vieja usanza, mucha acción y un Mr. X que persigue por la comisaría. Los pocos reparos dicen que, al querer conformar a todos, a los veteranos les puede resultar menos fiel de lo esperado.",
     imagen: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/883710/library_600x900.jpg",
     noticias: [
@@ -10104,7 +10120,7 @@ const JUEGOS = [
     metacriticSlug: "resident-evil-3",
     metacritic: 79,
     metacriticUsuarios: 6.8,
-    metacriticVotos: 5829,
+    metacriticVotos: 5833,
     critica: "Las reseñas son de la versión de PS4 de 2020. Divide más que el de Resident Evil 2: unos lo ven como un sucesor digno, más volcado a la acción y con un Némesis intimidante, y otros como un paso atrás. Los reparos se repiten: dura unas seis horas, recorta partes del original de 1999 y el miedo pesa menos en el diseño.",
     imagen: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/952060/library_600x900.jpg",
     noticias: [
@@ -10137,7 +10153,7 @@ const JUEGOS = [
     metacriticSlug: "resident-evil-4",
     metacritic: 93,
     metacriticUsuarios: 9.0,
-    metacriticVotos: 11109,
+    metacriticVotos: 11100,
     critica: "Las reseñas son de la versión de PS5 de 2023. Para casi toda la prensa es la mejor versión de uno de los mejores juegos de la historia: fiel al original de 2005, más cohesivo, con contenido nuevo y una tensión que se maneja muy bien. Los reparos vienen de quienes extrañan el tono más ridículo del original y lo ven como un remake demasiado prolijo, con menos inventiva que el de Resident Evil 2.",
     imagen: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2050650/library_600x900.jpg",
     noticias: [
@@ -10165,7 +10181,7 @@ const JUEGOS = [
     metacriticSlug: "marvels-guardians-of-the-galaxy",
     metacritic: 80,
     metacriticUsuarios: 8.4,
-    metacriticVotos: 2811,
+    metacriticVotos: 2815,
     critica: "Las reseñas son de la versión de PS5 de 2021. Lo celebran por los personajes y la historia, de lo mejor que se escribió en un juego de superhéroes, con humor constante, un gran doblaje y mucho universo Marvel poco conocido. Los reparos van al juego en sí: el combate es simple y repetitivo, es bastante lineal y salió con errores; más de una reseña dice que es mejor mirarlo que jugarlo.",
     imagen: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1088850/library_600x900.jpg",
     noticias: [
@@ -10237,8 +10253,8 @@ const JUEGOS = [
     descripcion: "Un juego de sacar fotos para chicos con Bluey y Bingo, que encontraron la vieja cámara de su papá. Se recorren lugares conocidos de la serie y se retratan sus juegos y los animales que aparecen, y cada foto queda guardada en el álbum de recuerdos de Bluey. No se puede fallar ni perder: está pensado para jugarlo con los chicos al lado.",
     trailer: "https://youtube.com/embed/8uYZrfXjPfY",
     metacritic: 78,
-    metacriticUsuarios: 8.1,
-    metacriticVotos: 14,
+    metacriticUsuarios: 8.3,
+    metacriticVotos: 12,
     critica: "Las reseñas son de la versión de Switch 2. Coinciden en que captura el espíritu de la serie y está hecho con cuidado: fotos para sacar, secretos para encontrar, un álbum para completar y un menú con actividades para repetir con los chicos fuera de la pantalla. Es para fans de Bluey y para jugar con los más chicos. Los reparos van a que se siente como un juego de tableta agrandado y a que, para quien no conoce la serie, hay mejores opciones.",
     imagen: "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/cobtwy.jpg",
     noticias: [
@@ -10271,7 +10287,7 @@ const JUEGOS = [
     metacriticSlug: "lego-harry-potter-collection",
     metacritic: 73,
     metacriticUsuarios: 7.4,
-    metacriticVotos: 210,
+    metacriticVotos: 209,
     critica: "Las reseñas son de la versión de PS4 de 2016. La ven como una remasterización correcta de los dos LEGO Harry Potter, que recorren las ocho películas con humor y mucho para juntar, ideal para jugar con chicos. Los reparos: la estructura quedó vieja frente a los LEGO más nuevos, no trae nada nuevo y arrastra errores de las versiones originales.",
     imagen: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2950340/library_600x900.jpg",
     gamepass: false,
@@ -10297,7 +10313,7 @@ const JUEGOS = [
     metacriticSlug: "stellar-blade",
     metacritic: 81,
     metacriticUsuarios: 9.1,
-    metacriticVotos: 8805,
+    metacriticVotos: 8794,
     critica: "Las reseñas son de la versión de PS5 de 2024. Elogian sobre todo el combate, profundo y con jefes excelentes, además del apartado visual y una gran banda sonora. Las críticas van a una historia y unos personajes sin vida, y a que copia a los grandes del género sin llegar a su nivel; la protagonista y su vestuario fueron tema en varias reseñas.",
     imagen: "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/co9wcx.jpg",
     noticias: [
@@ -10665,9 +10681,7 @@ const JUEGOS = [
   {
     id: "kirby-and-the-world-beyond",
     titulo: "KIRBY AND THE WORLD BEYOND",
-    fecha: "2027-06-30",
-    estimado: true,
-    fechaEstimada: "SEGUNDO TRIMESTRE 2027",
+    fecha: "2027-03-04",
     plataformas: ["SWITCH2"],
     genero: ["ACCION", "AVENTURA", "PLATAFORMA"],
     desarrollador: "HAL LABORATORY",
@@ -10676,6 +10690,11 @@ const JUEGOS = [
     metacritic: null,
     imagen: "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/cocvba.jpg",
     noticias: [
+      {
+        fecha: "2026-12-01",
+        titulo: "SALE EL 4 DE MARZO DE 2027",
+        texto: "Nintendo le puso día: sale el 4 de marzo de 2027 en Switch 2, antes de lo que figuraba, que era el segundo trimestre. La eShop ya lo tiene en preventa a 69,99 dólares."
+      },
       {
         fecha: "2026-09-09",
         titulo: "FUE EL CIERRE DEL DIRECT DE SEPTIEMBRE",
@@ -11135,7 +11154,7 @@ const JUEGOS = [
     metacriticSlug: "fatal-fury-city-of-the-wolves",
     metacritic: 80,
     metacriticUsuarios: 6.5,
-    metacriticVotos: 112,
+    metacriticVotos: 109,
     critica: "Las reseñas son de la versión de PS5 de 2025. Celebran el regreso de la saga después de 26 años con un sistema de pelea profundo y muy bien pensado, que entretiene a veteranos y recién llegados, y un apartado técnico impecable. Los reparos: el plantel es chico, los modos para un jugador son pobres y a los que recién empiezan les cuesta entrar.",
     imagen: "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/co9z8m.jpg",
     noticias: [
@@ -11159,8 +11178,8 @@ const JUEGOS = [
     descripcion: "Basado en Los gatos guerreros, la saga de libros: se crea un gato y se juega como miembro de un clan en un bosque salvaje. Hay misiones para ganarse el favor del clan, caza, peleas por el territorio y combates por turnos en los que se aprenden movimientos nuevos para fortalecer al gato, subir de rango y hacerse una leyenda.",
     trailer: "https://youtube.com/embed/NlB8mR-bd6E",
     metacritic: 78,
-    metacriticUsuarios: 7.8,
-    metacriticVotos: 13,
+    metacriticUsuarios: 7.9,
+    metacriticVotos: 14,
     critica: "Pocas reseñas, de la versión de PC. Lo ven como un juego hecho para los fans de la saga de libros: se crea un gato guerrero propio, se sube de rango dentro del clan y se pelea por turnos con un sistema claro, en un mundo abierto que arranca donde termina el décimo libro. Los reparos van a sistemas y misiones demasiado simples y repetitivos, y a una campaña con poca sustancia.",
     imagen: "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/cocmt9.jpg",
     noticias: [
@@ -11337,9 +11356,9 @@ const JUEGOS = [
     desarrollador: "TOTAL MAYHEM GAMES",
     descripcion: "El capítulo nuevo de la serie de puzles cooperativos para dos. Una expedición para rescatar a otros exploradores termina con la pareja atrapada bajo el hielo de la Antártida, y al despertar están en unas instalaciones de Norček Industries, donde el equipo que trabajaba ahí desapareció. Casi siempre separados, los dos se comunican por walkie-talkie: cada uno ve una parte del problema y tiene que describirla para que el otro pueda resolverlo.",
     trailer: "https://youtube.com/embed/JaB-nrBJFYo",
-    metacritic: 69,
-    metacriticUsuarios: 8.1,
-    metacriticVotos: 17,
+    metacritic: 70,
+    metacriticUsuarios: 8.4,
+    metacriticVotos: 15,
     critica: "Pocas reseñas, de la versión de PC, y partidas al medio. Unas destacan los puzles cooperativos más ambiciosos de la serie, un laboratorio retrofuturista muy lindo de recorrer y unas ocho horas de juego. Otras, con 50, critican el ritmo, puzles poco claros, problemas técnicos y de comunicación entre los dos jugadores que cortan la gracia.",
     imagen: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2315050/library_600x900.jpg",
     noticias: [
@@ -11398,9 +11417,7 @@ const JUEGOS = [
     id: "lufia-i-ii-the-sinistrals-saga",
     titulo: "LUFIA I & II: THE SINISTRALS SAGA",
     relanzamiento: "Recopilación de dos JRPG de los noventa, con ajustes para jugarlos hoy",
-    fecha: "2027-12-31",
-    estimado: true,
-    fechaEstimada: "2027",
+    fecha: "2027-04-22",
     plataformas: ["PS5", "SWITCH2", "SWITCH"],
     genero: ["RPG", "POR TURNOS", "RETRO"],
     desarrollador: "TAITO",
@@ -11409,6 +11426,11 @@ const JUEGOS = [
     metacritic: null,
     imagen: "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/cocy5a.jpg",
     noticias: [
+      {
+        fecha: "2026-12-01",
+        titulo: "SALE EL 22 DE ABRIL DE 2027",
+        texto: "Ya tiene día: la colección de los dos Lufia de Super Nintendo sale el 22 de abril de 2027. Hasta ahora sólo se sabía que llegaba en 2027; las tiendas todavía no muestran la fecha."
+      },
       {
         fecha: "2026-09-20",
         titulo: "TAITO ANUNCIÓ LA RECOPILACIÓN",
@@ -11710,9 +11732,9 @@ const JUEGOS = [
       canal: "GeneracionActual",
       canalUrl: "https://www.youtube.com/@GeneracionActual"
     },
-    metacritic: 91,
+    metacritic: 90,
     metacriticUsuarios: 9.1,
-    metacriticVotos: 188,
+    metacriticVotos: 208,
     critica: "Las reseñas son de la versión de Switch 2. Lo llaman una de las sorpresas del año: una isla compacta llena de secretos, atajos y misiones secundarias que da ganas de explorar, con el espíritu de King's Field, combate exigente, una progresión que recompensa y gráficos de baja resolución con mucho encanto. El reparo: es un juego para un público muy específico y puede espantar al resto.",
     imagen: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1799840/library_600x900.jpg",
     noticias: [
@@ -11747,7 +11769,7 @@ const JUEGOS = [
     },
     metacritic: 86,
     metacriticUsuarios: 7.0,
-    metacriticVotos: 73,
+    metacriticVotos: 74,
     critica: "Las reseñas son de la versión de PC de 2025. La prensa lo pone entre los mejores del género que abrió Vampire Survivors, y más de una nota dice que le discute el trono. Se elogia que se traiga el humor, la personalidad de las clases y la atmósfera de las cuevas del Deep Rock Galactic original, y que la excavación de minerales le sume una capa que otros auto-shooters no tienen. Los reparos: se extraña la cooperación del original, es difícil, y los biomas y las misiones se repiten y estiran la progresión.",
     imagen: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2321470/library_600x900.jpg",
     relanzamiento: "En Xbox y PC desde 2025",
@@ -11960,7 +11982,7 @@ const JUEGOS = [
     trailer: "https://youtube.com/embed/9rdMzTr0sAg",
     metacritic: 80,
     metacriticUsuarios: 5.5,
-    metacriticVotos: 50,
+    metacriticVotos: 51,
     critica: "Las reseñas son de la versión de PC, que salió el 3 de noviembre. Casi todas lo reciben como la redención de la serie después del desastre de Football Manager 26: más pulido, con una interfaz más ágil y un sistema de tácticas renovado que da más control. Los reparos: todavía no vuelve al nivel de FM 2024, innova poco, el motor de partido sigue siendo su punto débil y quedan errores de la inteligencia artificial.",
     imagen: "https://store-images.s-microsoft.com/image/apps.47586.13984136076613493.b5146129-a992-4e04-8b43-ffa40460c569.40797f8e-48ea-47e2-aab8-9ea6e13f5a79?w=600&h=900&format=jpg",
     noticias: [
@@ -12474,7 +12496,7 @@ const JUEGOS = [
     metacriticSlug: "frostpunk",
     metacritic: 84,
     metacriticUsuarios: 8.3,
-    metacriticVotos: 1564,
+    metacriticVotos: 1568,
     critica: "Las reseñas son de la versión de PC de 2018. Lo reciben como algo más que un constructor de ciudades: una prueba moral en un invierno eterno, donde hay que decidir a quién salvar y hasta dónde llegar con leyes como el trabajo infantil o los turnos de 24 horas, con una atmósfera muy intensa. Los reparos: tiene tiempos muertos, se repite y, para algunos, se queda corto como simulador.",
     imagen: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/323190/library_600x900.jpg",
     noticias: [
@@ -12498,8 +12520,8 @@ const JUEGOS = [
     descripcion: "Un survivors-like, a la manera de Vampire Survivors, en los universos de Warhammer 40,000 y Age of Sigmar. Se juega con personajes de las dos sagas, incluido Malum Caedo de Boltgun, se juntan y evolucionan armas como el bólter o la espada sierra y se aguantan oleadas interminables de enemigos. Lo hace Auroch Digital, el estudio de Boltgun, junto con poncle, los creadores de Vampire Survivors, en pixel art.",
     trailer: "https://youtube.com/embed/XvvWBS2uMw8",
     metacritic: 79,
-    metacriticUsuarios: 7.0,
-    metacriticVotos: 28,
+    metacriticUsuarios: 6.9,
+    metacriticVotos: 25,
     critica: "Las reseñas son de la versión de PC. Lo ven tan adictivo como Vampire Survivors, con el estilo recargado de Warhammer, mucho contenido y un precio muy bajo, y para varios es de los juegos en los que más horas van a meter este año. Los reparos: sigue demasiado de cerca la fórmula de su modelo, y las notas más bajas lo tratan como una gran expansión de Vampire Survivors más que como un juego con ideas propias.",
     imagen: "https://store-images.s-microsoft.com/image/apps.63012.13865289401901694.ec4fd4fe-95aa-4110-a6b3-96d9a78df1a3.0a17bc32-56e3-46a1-8aae-d4edfc5689e8?w=600&h=900&format=jpg",
     noticias: [
@@ -12679,8 +12701,8 @@ const JUEGOS = [
     descripcion: "La entrega de Just Dance armada por décadas: seis, cada una con su estética y su lista de canciones, que se pueden recorrer por separado o mezclar en una lista propia. Suma un Modo Aventura con historia que va pasando por las décadas. Entre los temas están NUEVAYoL de Bad Bunny, Manchild de Sabrina Carpenter, Danza Kuduro, Feel Good Inc. de Gorillaz, Bye Bye Bye de *NSYNC, Wannabe de las Spice Girls y Mamma Mia de ABBA, con coreografías de distinta dificultad.",
     trailer: "https://youtube.com/embed/j2gOAliuT34",
     metacritic: 76,
-    metacriticUsuarios: 8.1,
-    metacriticVotos: 12,
+    metacriticUsuarios: 7.5,
+    metacriticVotos: 13,
     critica: "Pocas reseñas, todas de la versión de Switch, y parejas. Lo ven como un Just Dance sólido: la selección de canciones por décadas convence, hay coreografías nuevas para todos y vuelve Lizzy, la personaje en stop-motion que los fans querían. Los reparos van a que cambia más el nombre que la fórmula, a un Modo Aventura que aporta poco y a la insistencia para que se gaste más plata.",
     imagen: "https://store-images.s-microsoft.com/image/apps.22459.13999831559822150.719990a4-831b-43cb-93a7-ae8ee32b06fd.7575e6c8-4e9f-4e56-9027-04154ac77530?w=600&h=900&format=jpg",
     noticias: [
@@ -13270,8 +13292,8 @@ const JUEGOS = [
     descripcion: "Terror con parkour en primera persona en Dalton's Dinos, un parque de dinosaurios al costado de la Ruta 66, en Nuevo México, en 1992. El auto se rompe lejos de todo, el personal desapareció y una voz en un teléfono pide ayuda para encontrar a un chico perdido. Adentro hay criaturas que cazan y persiguen, y para sobrevivir hay que correr, saltar y trepar sin frenar.",
     trailer: "https://youtube.com/embed/nAEerNJJwW0",
     metacritic: 75,
-    metacriticUsuarios: 5.8,
-    metacriticVotos: 33,
+    metacriticUsuarios: 5.9,
+    metacriticVotos: 34,
     critica: "Pocas reseñas, de la versión de PC, y favorables. Lo ven como un debut ingenioso: un plataformas de parkour fluido, al estilo de Titanfall 2 o Mirror's Edge, mezclado con persecuciones tensas de dinosaurios, buenos momentos armados y mucha nostalgia noventosa de película clase B. Los reparos van a la historia y a los personajes, que no están a la altura del resto.",
     imagen: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2920220/library_600x900.jpg",
     noticias: [
@@ -13677,8 +13699,8 @@ const JUEGOS = [
     descripcion: "La remasterización del juego de Shrek 2 de 2004, una aventura de acción cooperativa basada en la película de DreamWorks. Se recorre el reino de Muy Muy Lejano, del pantano de Shrek al castillo de Fiona, con los personajes de la saga a golpes, tirando y pateando enemigos. Tiene gráficos rehechos en 4K, un modo foto, un modo de trucos y cooperativo para hasta cuatro, en la misma pantalla, online o mezclado.",
     trailer: "https://youtube.com/embed/6qjCMqy1fAk",
     metacritic: 54,
-    metacriticUsuarios: 7.7,
-    metacriticVotos: 45,
+    metacriticUsuarios: 7.3,
+    metacriticVotos: 36,
     critica: "Las reseñas son de la versión de PS5. Rescatan el humor y el encanto del original de 2004, la variedad de la aventura y el cooperativo en línea nuevo, que lo hace más divertido de a dos. Los reparos: la remasterización cambia muy poco, el combate es repetitivo, los compañeros manejados por la consola son torpes y en algunos aspectos se ve peor que antes.",
     imagen: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2523740/c2ab691a8ed252da54eee927f37d5aa86e54e79e/library_capsule_2x.jpg",
     noticias: [
@@ -14147,8 +14169,8 @@ const JUEGOS = [
     trailer: "https://youtube.com/embed/H7mXFwVNX6Y",
     metacriticSlug: "rv-there-yet",
     metacritic: 72,
-    metacriticUsuarios: 6.4,
-    metacriticVotos: 86,
+    metacriticUsuarios: 6.3,
+    metacriticVotos: 87,
     critica: "El puntaje es el de la versión de Xbox y PC, que salió en junio: cinco reseñas que festejan el caos de la física y el humor en cooperativo, y le marcan falta de pulido.",
     imagen: "https://cdn2.steamgriddb.com/grid/d3f351a8f6c457339ae7fcd937a7ade0.jpg",
     noticias: [
@@ -14228,7 +14250,7 @@ const JUEGOS = [
     trailer: "https://youtube.com/embed/53jrtvGoSnE",
     metacritic: 63,
     metacriticUsuarios: 7.3,
-    metacriticVotos: 937,
+    metacriticVotos: 936,
     critica: "El puntaje es el del original de PC de 2006, que salió lleno de errores. En su momento elogiaban el mundo enorme y libre, los paisajes y la cantidad de cosas para hacer, y criticaban la inteligencia artificial, un combate de apretar botones sin parar y los problemas técnicos. Esta versión es esa misma, adaptada a consolas.",
     imagen: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/39500/library_600x900_2x.jpg",
     noticias: [
@@ -14328,7 +14350,7 @@ const JUEGOS = [
     trailer: "https://youtube.com/embed/j8vL7SFJZUM",
     metacritic: 82,
     metacriticUsuarios: 7.7,
-    metacriticVotos: 405,
+    metacriticVotos: 409,
     critica: "Las reseñas son de la versión de PC de 2025. Lo celebran como un cooperativo de escalada caótico y divertido, con mecánicas ingeniosas, biomas distintos y una montaña que cambia todos los días, a un precio muy bajo. Funciona mucho mejor en grupo que solo. Los reparos van a que no tiene campaña ni otros modos, y a errores y problemas de servidores y de comunicación entre jugadores.",
     imagen: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3527290/480bd879ac737921bfa2529a6fea15961267ad21/library_600x900_2x.jpg",
     noticias: [
@@ -14459,7 +14481,7 @@ const JUEGOS = [
     metacriticSlug: "shadow-of-the-tomb-raider",
     metacritic: 75,
     metacriticUsuarios: 7.4,
-    metacriticVotos: 2648,
+    metacriticVotos: 2655,
     critica: "Las reseñas son de la versión de PS4 de 2018. Las mejores lo ven como el cierre ideal de la trilogía, con la mejor exploración de tumbas de la serie y un buen equilibrio entre acción y acertijos. Las más bajas dicen lo contrario: una historia floja y desordenada que lo hace el más débil de los tres, y que sigue la receta de cualquier aventura de acción.",
     imagen: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/750920/library_600x900_2x.jpg",
     noticias: [
@@ -14487,7 +14509,7 @@ const JUEGOS = [
     metacriticSlug: "cult-of-the-lamb",
     metacritic: 82,
     metacriticUsuarios: 7.9,
-    metacriticVotos: 1087,
+    metacriticVotos: 1088,
     critica: "Las reseñas son de la versión de PC de 2022. Lo reciben como una mezcla irresistible de roguelike y administración: se arma una secta de animalitos tiernos, se cultiva, se predica y de vez en cuando se sacrifica a algún seguidor, con mucho humor y personalidad. Los reparos: algunas mecánicas son superficiales y la rutina se vuelve repetitiva; las notas más bajas lo ven como un rejunte de ideas de otros juegos.",
     imagen: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1313140/e2e2cf16f2bffc9f4cb22d952442d328f48e908d/library_capsule_2x.jpg",
     noticias: [
@@ -14545,7 +14567,7 @@ const JUEGOS = [
     metacriticSlug: "minecraft",
     metacritic: 93,
     metacriticUsuarios: 8.5,
-    metacriticVotos: 12979,
+    metacriticVotos: 12947,
     critica: "Las reseñas son de la versión de PC de 2011. Es uno de los juegos más influyentes de la historia: un mundo abierto hecho de bloques donde se explora, se sobrevive y se construye lo que uno imagine, solo o con amigos, y que inventó un género entero. Las propias reseñas de entonces le marcaban detalles sin terminar, que con los años y las actualizaciones quedaron atrás.",
     imagen: "https://store-images.s-microsoft.com/image/apps.17382.13510798885735219.9735d495-578c-4a4c-b892-3eb3a780b3a0.d3792486-cf98-40c0-a2c1-d6443f0e2b70?w=600&h=900&format=jpg",
     noticias: [
@@ -14685,7 +14707,7 @@ const JUEGOS = [
     desarrollador: "DORACCOON",
     descripcion: "Un roguelike de armar mazos sobre una máquina de empujar monedas: se combinan monedas especiales con objetos para disparar combos, apilar torres brillantes, girar la ruleta y sacudir la máquina hasta que caiga todo. Esta edición trae ocho personajes y se juega a buscar el puntaje más alto.",
     trailer: "https://youtube.com/embed/i_X1If_eHuI",
-    metacritic: 72,
+    metacritic: 65,
     metacriticUsuarios: 6.0,
     metacriticVotos: 4,
     critica: "Las reseñas son de la versión de Switch 2. Lo describen como un roguelike de máquina empujamonedas hipnótico y raro, que mezcla caos y calma y hace que las horas se evaporen, con muchas monedas especiales, ventajas y personajes. Los reparos: a veces es lento, depende demasiado del azar y explica mal sus mecánicas.",
@@ -14966,7 +14988,7 @@ const JUEGOS = [
     },
     metacritic: 88,
     metacriticUsuarios: 8.2,
-    metacriticVotos: 405,
+    metacriticVotos: 407,
     critica: "Las reseñas son de la versión de PS5 de 2025. Lo celebran como una experiencia hermosa y relajante: deslizarse sobre arena, agua y piedra se siente fluido y satisfactorio, con escenarios espectaculares, un gran sonido y una historia emotiva. Muchas lo ven como la evolución de Journey. Los reparos van a que es corto, a un sistema de trucos demasiado simple y a que repite la fórmula del estudio.",
     imagen: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2453160/5c3b62a9618ca06ffef07c18da248ba1be2b63d7/library_600x900_2x.jpg",
     noticias: [
@@ -15090,9 +15112,9 @@ const JUEGOS = [
   {
     id: "lost-and-found-co",
     titulo: "LOST AND FOUND CO.",
-    fecha: "2026-11-30",
+    fecha: "2027-03-31",
     estimado: true,
-    fechaEstimada: "NOVIEMBRE 2026",
+    fechaEstimada: "PRIMER TRIMESTRE 2027",
     relanzamiento: "En PC desde marzo de 2026",
     duracion: "≈ 8,5 h (historia) · 18 h (completo)",
     plataformas: ["SWITCH", "SWITCH2"],
@@ -15101,11 +15123,16 @@ const JUEGOS = [
     descripcion: "Una aventura de objetos ocultos con estilo point and click: se buscan cosas perdidas por la ciudad de Plumville y otros lugares mágicos, se resuelven acertijos y se ayuda a una pequeña dragona a recuperar su poder.",
     trailer: "https://youtube.com/embed/9SITntA2ueU",
     metacritic: 90,
-    metacriticUsuarios: 9.4,
-    metacriticVotos: 24,
+    metacriticUsuarios: 9.1,
+    metacriticVotos: 30,
     critica: "Las reseñas son de la versión de PC, que salió en marzo, y son muy buenas. Lo consideran de los mejores juegos de objetos ocultos: escenarios densos y llenos de detalles, que al principio abruman y de a poco se vuelven un pasatiempo casi meditativo, con una estética de animé y mucho cariño en cada lugar. El reparo es que algunas mecánicas podrían ser más profundas y que no reinventa el género.",
     imagen: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2101390/library_600x900_2x.jpg",
     noticias: [
+      {
+        fecha: "2026-12-01",
+        titulo: "SE CORRE A PRINCIPIOS DE 2027",
+        texto: "No salió en noviembre. En su página de Steam, Bit Egg anunció que la versión de Switch 2 y Switch llega a principios de 2027, con cooperativo para cuatro y control con el mouse del Joy-Con 2, la pantalla táctil y movimiento. Queda en el primer trimestre hasta que tenga día."
+      },
       {
         fecha: "2026-11-10",
         titulo: "NO APARECIÓ EN LA ESHOP EL DÍA ANUNCIADO",
@@ -15131,7 +15158,7 @@ const JUEGOS = [
     descripcion: "Un simulador de vida tranquilo con Pon, un tanuki bienintencionado aunque algo vago, que trabaja medio tiempo en el correo. Falta un mes para el Festival Tanuki y el santuario está venido abajo: hay que repartir paquetes, hacer amigos y dejar todo listo antes de que termine el verano.",
     trailer: "https://youtube.com/embed/eSL5Np0yu1A",
     metacritic: 77,
-    metacriticUsuarios: 6.9,
+    metacriticUsuarios: 7.1,
     metacriticVotos: 12,
     critica: "Las reseñas son de la versión de PC, y son apenas cuatro, todas a favor. Lo describen como una aventura encantadora y nostálgica sobre los veranos de la infancia, con un recorrido en BMX que da gusto, personajes simpáticos, muchísimos minijuegos y una gran banda sonora. El único reparo es que los minijuegos a veces disimulan que el núcleo, repartir paquetes, es bastante simple.",
     imagen: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3218570/b8137047aa9108a0101280444547300e09835100/library_capsule_2x.jpg",
@@ -15199,7 +15226,7 @@ const JUEGOS = [
     },
     metacritic: 85,
     metacriticUsuarios: 8.5,
-    metacriticVotos: 2789,
+    metacriticVotos: 2796,
     critica: "Las reseñas son de la versión de PC de 2015. Lo consideran el mejor constructor de ciudades en años, el que SimCity debió ser: rico, complejo y aun así accesible gracias a una interfaz ejemplar, con mapas grandes y lugar para modificaciones. Los reparos son menores: algunas molestias de manejo que aparecen después de muchas horas.",
     imagen: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/255710/library_600x900_2x.jpg",
     noticias: [
@@ -15799,7 +15826,7 @@ const JUEGOS = [
     metacriticSlug: "the-outlast-trials",
     metacritic: 75,
     metacriticUsuarios: 7.7,
-    metacriticVotos: 319,
+    metacriticVotos: 320,
     critica: "Las reseñas son de la versión de PS5 de 2024. Lo ven como un giro distinto para la saga: terror y sigilo en cooperativo, con mapas grandes, psicópatas memorables y la crudeza de siempre. Los reparos: se vuelve repetitivo, está pensado para jugar en grupo y quien lo juega solo se pierde buena parte de la gracia.",
     imagen: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1304930/b511ed32e00d90a15e6d1bf7861fe88f0cdde5db/library_capsule_2x.jpg",
     noticias: [
@@ -15822,7 +15849,7 @@ const JUEGOS = [
     desarrollador: "OOPSIE DAISIES",
     descripcion: "Tom es la cartera nueva del pueblo y quiere conocer a los vecinos, tal vez demasiado: su método, discutible pero efectivo, es espiarlos de forma obsesiva. Una aventura de apariencia tierna que se va volviendo inquietante, publicada por ARTE.",
     trailer: "https://youtube.com/embed/0BTHQbnSfqM",
-    metacritic: 81,
+    metacritic: 80,
     critica: "Las reseñas, todas de Switch, lo reciben como una sorpresa: una aventura que convierte el reparto de cartas en algo extraño, lleno de giros, personajes raros y humor negro, con dibujos hechos a mano, buena música y muchos secretos para encontrar en el pueblo. El reparo es que la historia y la jugabilidad son bastante simples, aunque entretienen.",
     metacriticUsuarios: null,
     imagen: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2257440/b2b9b3013dda3b9f132ab1950835d90ba70bec4a/library_capsule_2x.jpg",
@@ -15922,8 +15949,8 @@ const JUEGOS = [
     descripcion: "Un FPS narrativo de terror y ciencia ficción con el aspecto de un juego de fines de PS1. Se llega como contratista externo al Puesto Von Neumann, montado sobre un asteroide extraño en la órbita de Saturno, para averiguar qué le pasó a un equipo de excavación que desapareció en la superficie. Pasillos estrechos, poca munición y un dron misterioso que tiene a todos al borde.",
     trailer: "https://youtube.com/embed/TTugbawfiN8",
     metacritic: 77,
-    metacriticUsuarios: 7.7,
-    metacriticVotos: 15,
+    metacriticUsuarios: 7.8,
+    metacriticVotos: 13,
     critica: "Las reseñas son de la versión de PC. Lo celebran como un homenaje a la era de PS1 que se sostiene solo: terror espacial a lo Dead Space con la acción y la exploración de Half-Life, buen mundo, combate satisfactorio y encuentros con alienígenas que asustan de verdad. Los reparos: es tan fiel a lo viejo que a veces frustra, con poca ayuda y guardado manual.",
     imagen: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3810510/2728f0a55f1f55e0212425862181ef79b1617a6d/library_600x900_2x.jpg",
     noticias: [
@@ -16367,7 +16394,7 @@ const JUEGOS = [
     trailer: "https://youtube.com/embed/Fe_SGiMlyXc",
     metacritic: 79,
     metacriticUsuarios: 6.5,
-    metacriticVotos: 23,
+    metacriticVotos: 24,
     critica: "Las reseñas son de la versión de PC. Lo reciben como un juego relajante y satisfactorio, ideal para desconectar al final del día: limpiar y renovar es muy interactivo, el estilo visual es lindo y hay libertad para decorar. Los reparos: la campaña es corta, tiene pocos niveles y la cámara a veces molesta.",
     imagen: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3326230/39d05ca20f3a2c0e6694458042df2a4e87c781b5/library_capsule_2x.jpg",
     noticias: [
@@ -16487,8 +16514,8 @@ const JUEGOS = [
     descripcion: "Un juego tranquilo de armar redes de trenes en un mundo de vóxeles. Cada nivel arranca con un puñado de casas y fábricas: se ponen estaciones y se tienden vías para unirlas, y a medida que se conectan, el lugar crece y se llena de plantas, animales y color. Detrás de lo relajado hay un puzzle de logística: optimizar recorridos con pocos recursos, cumplir desafíos opcionales y encadenar bonificaciones para sumar puntaje. Cada bioma, del desierto a la montaña, tiene mecánicas propias. Lo publica Engine Software.",
     trailer: "https://youtube.com/embed/n5py_Rf9t3M",
     metacritic: 80,
-    metacriticUsuarios: 7.8,
-    metacriticVotos: 13,
+    metacriticUsuarios: 7.9,
+    metacriticVotos: 15,
     critica: "El puntaje y las reseñas son de la versión de PC de 2023. Lo describen como un constructor de vías ferroviarias tranquilo y encantador, con un mundo de vóxeles precioso y buena música: la premisa parece simple, pero los puzzles se ponen exigentes, sobre todo cuando hay que combinar pasajeros y carga. Los reparos: es corto, le falta contenido y no deja deshacer un paso.",
     metacriticSlug: "station-to-station",
     imagen: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272400/7ff798500badb820e488c3633fe2daaaa055259b/library_capsule_2x.jpg",
@@ -16612,7 +16639,7 @@ const JUEGOS = [
     trailer: "https://youtube.com/embed/eFhOo6NTt70",
     metacritic: 64,
     metacriticUsuarios: 6.0,
-    metacriticVotos: 921,
+    metacriticVotos: 919,
     critica: "El puntaje y las reseñas son de la versión de PS5 de febrero. Lo ven como un metroidvania correcto, con combate enérgico, buenas peleas contra jefes, mucho contenido y una historia de hermanos que muestra otra cara de Kratos. Los reparos: juega demasiado a lo seguro, la exploración se hace pesada, tarda en levantar y el cambio de tono puede no convencer a los fans de la saga.",
     metacriticSlug: "god-of-war-sons-of-sparta",
     imagen: "https://image.api.playstation.com/vulcan/ap/rnd/202602/0618/213fb06ade46c1d0d6d3ba2c54c4020b451512e0c7a0e3b5.jpg",
@@ -16851,7 +16878,9 @@ const JUEGOS = [
     desarrollador: "TELLTALE",
     descripcion: "La versión de Switch de la remasterización de la aventura policial de Telltale, que llega un mes después que en las demás consolas. Bigby Wolf, el sheriff de Fabletown, el barrio escondido de Nueva York donde viven los personajes de los cuentos de hadas, investiga una serie de asesinatos. Cada diálogo y cada decisión cambian cómo lo tratan los demás y cómo sigue la historia en los cinco episodios. Trae gráficos e iluminación renovados y un Modo Noir en blanco y negro.",
     trailer: "https://youtube.com/embed/bgHk8FEAkis",
-    metacritic: 84,
+    metacritic: 82,
+    metacriticUsuarios: 8.1,
+    metacriticVotos: 72,
     critica: "El puntaje y las reseñas son de la versión de PS5 de octubre. Lo celebran como una remasterización ejemplar de una de las mejores aventuras de Telltale, con el policial de Bigby igual de atrapante que en 2013, mejores gráficos y contenido extra. Los reparos son menores: algún detalle de iluminación y que no agrega historia nueva.",
     metacriticSlug: "the-wolf-among-us-remastered",
     imagen: "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/coc6r3.jpg",
@@ -17058,5 +17087,51 @@ const JUEGOS = [
     gamepass: false,
     psplus: false,
     alta: "2026-11-27"
+  },
+  {
+    id: "voivod-the-nuclear-warrior",
+    titulo: "VOIVOD: THE NUCLEAR WARRIOR",
+    fecha: "2027-01-26",
+    plataformas: ["PS5", "XBOX", "SWITCH"],
+    genero: ["ACCION", "AVENTURA", "INDIE"],
+    desarrollador: "CHAOSMONGER STUDIO",
+    descripcion: "Un metroidvania postapocalíptico inspirado en el universo de Voivod, la banda canadiense de thrash metal. Sos el Voivod, un guerrero perdido en un páramo de pesadilla arrasado por la guerra nuclear, con un cuerpo que no deja de mutar y la cordura perdida. Guiado por Nothingface, tu conciencia sin cuerpo, tenés que recuperar los fragmentos de tu memoria repartidos por un mundo surrealista: se recorren paisajes devastados y fortalezas cibernéticas, y se pelea contra horrores biomecánicos sacados de la mitología de la banda.",
+    trailer: "https://youtube.com/embed/-ZtiSXzAJX8",
+    metacritic: null,
+    imagen: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3589910/3b59e256672a1d9cdebc255c5f81c3abcba38c3b/library_capsule_2x.jpg",
+    noticias: [
+      {
+        fecha: "2026-12-01",
+        titulo: "SALE EL 26 DE ENERO DE 2027",
+        texto: "Chaosmonger Studio le puso fecha con un tráiler: sale el 26 de enero de 2027 en PS5, Xbox Series, Switch y PC. La eShop ya tiene el día."
+      }
+    ],
+    gamepass: false,
+    psplus: false,
+    alta: "2026-12-01"
+  },
+  {
+    id: "bloodbreaker-labyrinth-of-the-witch",
+    titulo: "BLOODBREAKER: LABYRINTH OF THE WITCH",
+    fecha: "2027-07-31",
+    estimado: true,
+    fechaEstimada: "JULIO 2027",
+    plataformas: ["PS5", "XBOX", "SWITCH2", "SWITCH"],
+    genero: ["ACCION", "ROGUELIKE", "INDIE"],
+    desarrollador: "PHOENIX UP! MEDIA",
+    descripcion: "Un roguevania gótico, mezcla de roguelite y metroidvania, que se propone ser tan gratificante como implacable. Ayana Crimson, la Bloodbreaker, es una vampira que camina de día y tiene debilidad por la sangre de demonio. Cuando la bruja blanca Brendowyn Sangrianon captura a su hermano Matthew, baja al Laberinto, un dédalo enorme cargado de magia antigua y corrupción, y en el camino descubre la verdad sobre el linaje maldito de su familia y los poderes descontrolados de su hermano. Se recorren patios a la luz de la luna y catedrales en ruinas.",
+    trailer: "https://youtube.com/embed/oolv4wwJhd4",
+    metacritic: null,
+    imagen: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3530380/03b89e860461e1db15c97a14f838f687c180e9a0/library_capsule_2x.jpg",
+    noticias: [
+      {
+        fecha: "2026-12-01",
+        titulo: "SALE EN JULIO DE 2027",
+        texto: "Soft Source lo anunció para julio de 2027, todavía sin día, en PS5, Xbox Series, Switch 2, Switch y PC."
+      }
+    ],
+    gamepass: false,
+    psplus: false,
+    alta: "2026-12-01"
   }
 ];

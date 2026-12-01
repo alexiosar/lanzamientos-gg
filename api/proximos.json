@@ -2,166 +2,13 @@
  "sitio": "LANZAMIENTOS.LAT",
  "descripcion": "Calendario de lanzamientos de videojuegos en español para PS5, PS4, Xbox, Switch y Switch 2.",
  "url": "https://lanzamientos.lat",
- "generado": "2026-11-27T22:46:23+00:00",
+ "generado": "2026-12-01T19:03:25+00:00",
  "licencia": "Uso libre citando la fuente con un enlace a lanzamientos.lat",
  "contacto": "contacto@lanzamientos.lat",
- "desde": "2026-11-27",
- "hasta": "2026-12-27",
- "total": 38,
+ "desde": "2026-12-01",
+ "hasta": "2026-12-31",
+ "total": 33,
  "juegos": [
-  {
-   "id": "the-last-cat-in-the-universe-xbox",
-   "titulo": "THE LAST CAT IN THE UNIVERSE",
-   "fecha": "2026-11-27",
-   "relanzamiento": "En PC desde abril de 2026 y en Switch desde octubre — esta fecha corresponde a la edición de Xbox",
-   "duracion": "≈ 1,9 h (historia) · 2,5 h (completo)",
-   "plataformas": [
-    "XBOX"
-   ],
-   "genero": [
-    "CASUAL",
-    "RELAX",
-    "INDIE"
-   ],
-   "desarrollador": "APAMATE STUDIO",
-   "descripcion": "La versión de Xbox llega el 27 de noviembre, un mes después que en Switch. Es un incremental corto y con historia: en una estación espacial que se queda sin energía, se juntan restos para armarle un rincón cómodo al último gato del universo. Se termina en una tarde, y va de encontrar calma en medio de la oscuridad.",
-   "trailer": "https://youtube.com/embed/lVvc9PFdigA",
-   "metacritic": null,
-   "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4197890/6327d8d3b1ae2a163ba2e9b6230c00d723ecfc51/library_capsule_2x.jpg",
-   "gamepass": false,
-   "psplus": false,
-   "alta": "2026-11-02",
-   "url": "https://lanzamientos.lat/juegos/the-last-cat-in-the-universe-xbox",
-   "noticias": [
-    {
-     "fecha": "2026-11-02",
-     "titulo": "LLEGA A XBOX EL 27 DE NOVIEMBRE",
-     "texto": "La tienda de Xbox confirma el día. En Switch salió el 29 de octubre."
-    }
-   ]
-  },
-  {
-   "id": "mr-elevator",
-   "titulo": "MR. ELEVATOR",
-   "fecha": "2026-11-27",
-   "relanzamiento": "En PC y Switch desde octubre de 2025",
-   "plataformas": [
-    "PS5"
-   ],
-   "genero": [
-    "AVENTURA",
-    "PUZZLE",
-    "INDIE"
-   ],
-   "desarrollador": "GIFT TEN INDUSTRY",
-   "descripcion": "Una aventura de puzles en un otro mundo misterioso, dibujado con el estilo de los primeros Paint de Windows. Cinco hombres y mujeres suben a un ascensor que habla, el Señor Ascensor, y terminan perdidos del otro lado, cada uno buscando algo. Se explora libremente, se golpean puertas para ver cuál se abre y se usan los objetos que se encuentran de formas poco obvias, como un celular roto que sirve para girar tornillos. Ganó el premio de PlayStation en BitSummit 2024.",
-   "trailer": "https://youtube.com/embed/3_C7ZU7qdqk",
-   "metacritic": null,
-   "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2387470/ab8df009bd5e2b8bece1faaf0deeffa8c7e06396/library_capsule_2x.jpg",
-   "gamepass": false,
-   "psplus": false,
-   "alta": "2026-11-06",
-   "url": "https://lanzamientos.lat/juegos/mr-elevator",
-   "noticias": [
-    {
-     "fecha": "2026-11-06",
-     "titulo": "LLEGA A PS5 EL 27 DE NOVIEMBRE",
-     "texto": "La PS Store ya tiene el día."
-    }
-   ]
-  },
-  {
-   "id": "the-wolf-among-us-remastered-switch",
-   "titulo": "THE WOLF AMONG US REMASTERED",
-   "fecha": "2026-11-29",
-   "relanzamiento": "En PS5, Xbox y PC desde el 29 de octubre de 2026 — esta fecha corresponde a la versión de Switch",
-   "plataformas": [
-    "SWITCH"
-   ],
-   "genero": [
-    "AVENTURA",
-    "POINT AND CLICK",
-    "GOTICO"
-   ],
-   "desarrollador": "TELLTALE",
-   "descripcion": "La versión de Switch de la remasterización de la aventura policial de Telltale, que llega un mes después que en las demás consolas. Bigby Wolf, el sheriff de Fabletown, el barrio escondido de Nueva York donde viven los personajes de los cuentos de hadas, investiga una serie de asesinatos. Cada diálogo y cada decisión cambian cómo lo tratan los demás y cómo sigue la historia en los cinco episodios. Trae gráficos e iluminación renovados y un Modo Noir en blanco y negro.",
-   "trailer": "https://youtube.com/embed/bgHk8FEAkis",
-   "metacritic": 84,
-   "critica": "El puntaje y las reseñas son de la versión de PS5 de octubre. Lo celebran como una remasterización ejemplar de una de las mejores aventuras de Telltale, con el policial de Bigby igual de atrapante que en 2013, mejores gráficos y contenido extra. Los reparos son menores: algún detalle de iluminación y que no agrega historia nueva.",
-   "metacriticSlug": "the-wolf-among-us-remastered",
-   "imagen": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/coc6r3.jpg",
-   "gamepass": false,
-   "psplus": false,
-   "alta": "2026-11-24",
-   "url": "https://lanzamientos.lat/juegos/the-wolf-among-us-remastered-switch",
-   "noticias": [
-    {
-     "fecha": "2026-11-24",
-     "titulo": "SALE EL 29 DE NOVIEMBRE EN SWITCH",
-     "texto": "Después de retrasarse en octubre, la versión de Switch ya tiene día y figura en la eShop de América a 24,99 dólares."
-    }
-   ]
-  },
-  {
-   "id": "grimkeep",
-   "titulo": "GRIMKEEP",
-   "fecha": "2026-11-30",
-   "plataformas": [
-    "PS5"
-   ],
-   "genero": [
-    "ROGUELIKE",
-    "ESTRATEGIA",
-    "INDIE"
-   ],
-   "desarrollador": "RESOLUTION GAMES",
-   "descripcion": "Un roguelite de armar una bolsa de dados, inspirado en un cuento de hadas de pesadilla. Se atraviesa una ciudad maldita juntando objetos y tirando dados para encadenar combos que activan sus bonificaciones, se suman dados especiales con veneno, curación u oro y se funden objetos en el Crisol para crear otros nuevos. Al final del camino espera la Princesa, y hay que terminar con ella.",
-   "trailer": "https://youtube.com/embed/Y5VVE-NAwJU",
-   "metacritic": null,
-   "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3509380/library_600x900.jpg",
-   "gamepass": false,
-   "psplus": false,
-   "alta": "2026-10-06",
-   "url": "https://lanzamientos.lat/juegos/grimkeep",
-   "noticias": [
-    {
-     "fecha": "2026-10-06",
-     "titulo": "SALE EL 30 DE NOVIEMBRE EN PS5",
-     "texto": "Resolution Games puso fecha para PS5 y PC."
-    }
-   ]
-  },
-  {
-   "id": "winx-club-moonlight-quest",
-   "titulo": "WINX CLUB: MOONLIGHT QUEST",
-   "fecha": "2026-11-30",
-   "plataformas": [
-    "PS5",
-    "PS4",
-    "XBOX",
-    "SWITCH"
-   ],
-   "genero": [
-    "AVENTURA",
-    "ACCION"
-   ],
-   "desarrollador": "BALIO STUDIO",
-   "descripcion": "Una aventura nueva de Winx Club en mundo abierto, con Bloom de protagonista. Te transformás cuando querés, desplegás las alas y volás por lugares de la serie como Alfea, la Torre Nube, la Fuente Roja y Magix City. La historia es inédita, escrita para el juego: el Festival de las 100 Lunas se arruina cuando una amenaza misteriosa cae sobre la Dimensión Mágica. Además de la campaña hay 32 desafíos en cuatro modos para jugar en familia o con amigos, y hasta 24 personajes de la serie para desbloquear.",
-   "trailer": "https://youtube.com/embed/1pCyezdVtaI",
-   "metacritic": null,
-   "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5189950/24f629103ab4874c79f1daff305045a034a77a09/library_capsule_2x.jpg",
-   "gamepass": false,
-   "psplus": false,
-   "alta": "2026-11-27",
-   "url": "https://lanzamientos.lat/juegos/winx-club-moonlight-quest",
-   "noticias": [
-    {
-     "fecha": "2026-11-27",
-     "titulo": "SALE EL 30 DE NOVIEMBRE",
-     "texto": "Balio Studio lo lanza el lunes 30 de noviembre en PS5, PS4, Xbox Series y Switch; en PC sale un día antes. Es el segundo juego de Winx Club del año, después de The Magic is Back."
-    }
-   ]
-  },
   {
    "id": "hela-of-mice-and-magic",
    "titulo": "HELA: OF MICE & MAGIC",
@@ -180,13 +27,20 @@
    "desarrollador": "WINDUP",
    "descripcion": "Una aventura en 3D de mundo abierto sobre el cuidado y el coraje. La bruja que siempre protegió el bosque está enferma y el mundo empieza a perder la armonía, así que sus familiares más chicos tienen que salir a hacer su trabajo. Se juega como un ratón valiente por paisajes inspirados en la naturaleza del norte de Suecia: se juntan ingredientes, se preparan pociones, se ayuda a quien se cruza y se resuelven puzles, con la magia de la bruja siempre cerca para levantar al ratón cuando se cae. Se puede jugar en cooperativo, en pantalla dividida u online.",
    "trailer": "https://youtube.com/embed/kqbuJw2J8lQ",
-   "metacritic": null,
+   "metacritic": 76,
+   "metacriticUsuarios": null,
+   "critica": "Lo celebran como una aventura cooperativa tranquila y preciosa, de los herederos de Unravel: da gusto recorrer los bosques nórdicos, el movimiento es entretenido y la música, muy linda; varios lo ponen entre lo mejor del cierre de año. Los reparos: algunas asperezas, cosas que se repiten, falta de dirección y una experiencia en solitario que no está a la altura del cooperativo.",
    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3161310/library_600x900.jpg",
    "gamepass": true,
    "psplus": false,
    "alta": "2026-07-31",
    "url": "https://lanzamientos.lat/juegos/hela-of-mice-and-magic",
    "noticias": [
+    {
+     "fecha": "2026-12-01",
+     "titulo": "76 EN METACRITIC",
+     "texto": "Las reseñas, todas de la versión de PS5, van de 63 a 85, y la mayoría le pone 80 o más. Destacan lo lindo que es, la calma con la que se juega y lo bien que funciona en cooperativo; COGconnected, la más dura, dice que la idea es mejor que el resultado y que en solitario se siente incómodo. Sale hoy, también en Game Pass."
+    },
     {
      "fecha": "2026-11-17",
      "titulo": "ENTRA A GAME PASS EL DÍA QUE SALE",

@@ -55,6 +55,16 @@
 
 const NOTICIAS = [
   {
+    id: "game-pass-diciembre-2026-primera-tanda",
+    fecha: "2026-12-01",
+    categoria: "SUSCRIPCIONES",
+    titulo: "GAME PASS CIERRA EL AÑO CON HELA EL DÍA QUE SALE, THE OUTER WORLDS 2 EN PREMIUM Y SCHEDULE I",
+    texto: "Xbox anunció la primera tanda de diciembre, que también es la última del año. Hoy entran The Outlast Trials y Hela: of Mice & Magic, de estreno; el 2, Crashout Crew, inKonbini y The Outer Worlds 2, que suma Premium; el 3 y el 4, FreeStyle Football 2 y A Game About Digging A Hole Together, los dos el día que salen. El 8 llegan The Grinch 2 y The Precinct, el 10 Schedule I, por primera vez en Xbox, y el 15 Doki Doki Literature Club Plus! y Luna Abyss.\n\nEl 17 se suma contenido descargable de Bethesda por sus 40 años, como Starfield: Shattered Space. El 15 se van For The King II, Lost Records: Bloom & Rage y Monster Sanctuary, entre otros.",
+    fuente: "https://news.xbox.com/en-us/2026/12/01/xbox-game-pass-december-2026-wave-1/",
+    juegos: ["hela-of-mice-and-magic", "freestyle-football-2", "the-grinch-2-saving-christmas"],
+    pagina: "/game-pass-diciembre-2026"
+  },
+  {
     id: "silksong-sea-of-sorrow-11-diciembre",
     fecha: "2026-11-27",
     categoria: "ANUNCIOS",
