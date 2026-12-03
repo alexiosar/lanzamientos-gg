@@ -62,13 +62,13 @@ Silver Palace, Dark Heresy, Hard West 2 y Hozy.
 
 Si la lista del 01/12 no se pidió, va primero. Después, lo de hoy: los grandes que salieron con nota y dos fichas nuevas de enero.
 
-- [ ] https://lanzamientos.lat/juegos/thief-the-dark-project-remastered (sale hoy, 89)
-- [ ] https://lanzamientos.lat/juegos/rayman-legends-retold (sale hoy, 83)
-- [ ] https://lanzamientos.lat/juegos/dragon-quest-monsters-the-withered-world (sale hoy, 76)
-- [ ] https://lanzamientos.lat/juegos/panzer-dragoon-zwei-remake (nueva, 21/1)
-- [ ] https://lanzamientos.lat/juegos/aeterna-lucis (sale hoy, 81)
-- [ ] https://lanzamientos.lat/juegos/mirth-island (nueva, 28/1)
-- [ ] https://lanzamientos.lat/juegos/waltz-and-jam (sale hoy, 82)
+- [x] https://lanzamientos.lat/juegos/thief-the-dark-project-remastered (sale hoy, 89) (ya estaba en Google)
+- [x] https://lanzamientos.lat/juegos/rayman-legends-retold (sale hoy, 83) (ya estaba en Google)
+- [x] https://lanzamientos.lat/juegos/dragon-quest-monsters-the-withered-world (sale hoy, 76) (ya estaba en Google)
+- [x] https://lanzamientos.lat/juegos/panzer-dragoon-zwei-remake (nueva, 21/1) (03/12)
+- [x] https://lanzamientos.lat/juegos/aeterna-lucis (sale hoy, 81) (ya estaba en Google)
+- [x] https://lanzamientos.lat/juegos/mirth-island (nueva, 28/1) (03/12)
+- [x] https://lanzamientos.lat/juegos/waltz-and-jam (sale hoy, 82) (ya estaba en Google)
 
 ## 01/12
 
