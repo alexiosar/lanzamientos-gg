@@ -2,186 +2,13 @@
  "sitio": "LANZAMIENTOS.LAT",
  "descripcion": "Calendario de lanzamientos de videojuegos en español para PS5, PS4, Xbox, Switch y Switch 2.",
  "url": "https://lanzamientos.lat",
- "generado": "2026-12-01T19:03:25+00:00",
+ "generado": "2026-12-03T13:32:28+00:00",
  "licencia": "Uso libre citando la fuente con un enlace a lanzamientos.lat",
  "contacto": "contacto@lanzamientos.lat",
- "desde": "2026-12-01",
- "hasta": "2026-12-31",
- "total": 33,
+ "desde": "2026-12-03",
+ "hasta": "2027-01-02",
+ "total": 30,
  "juegos": [
-  {
-   "id": "hela-of-mice-and-magic",
-   "titulo": "HELA: OF MICE & MAGIC",
-   "fecha": "2026-12-01",
-   "plataformas": [
-    "XBOX",
-    "SWITCH2",
-    "PS5"
-   ],
-   "genero": [
-    "AVENTURA",
-    "PLATAFORMA",
-    "RELAX",
-    "INDIE"
-   ],
-   "desarrollador": "WINDUP",
-   "descripcion": "Una aventura en 3D de mundo abierto sobre el cuidado y el coraje. La bruja que siempre protegió el bosque está enferma y el mundo empieza a perder la armonía, así que sus familiares más chicos tienen que salir a hacer su trabajo. Se juega como un ratón valiente por paisajes inspirados en la naturaleza del norte de Suecia: se juntan ingredientes, se preparan pociones, se ayuda a quien se cruza y se resuelven puzles, con la magia de la bruja siempre cerca para levantar al ratón cuando se cae. Se puede jugar en cooperativo, en pantalla dividida u online.",
-   "trailer": "https://youtube.com/embed/kqbuJw2J8lQ",
-   "metacritic": 76,
-   "metacriticUsuarios": null,
-   "critica": "Lo celebran como una aventura cooperativa tranquila y preciosa, de los herederos de Unravel: da gusto recorrer los bosques nórdicos, el movimiento es entretenido y la música, muy linda; varios lo ponen entre lo mejor del cierre de año. Los reparos: algunas asperezas, cosas que se repiten, falta de dirección y una experiencia en solitario que no está a la altura del cooperativo.",
-   "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3161310/library_600x900.jpg",
-   "gamepass": true,
-   "psplus": false,
-   "alta": "2026-07-31",
-   "url": "https://lanzamientos.lat/juegos/hela-of-mice-and-magic",
-   "noticias": [
-    {
-     "fecha": "2026-12-01",
-     "titulo": "76 EN METACRITIC",
-     "texto": "Las reseñas, todas de la versión de PS5, van de 63 a 85, y la mayoría le pone 80 o más. Destacan lo lindo que es, la calma con la que se juega y lo bien que funciona en cooperativo; COGconnected, la más dura, dice que la idea es mejor que el resultado y que en solitario se siente incómodo. Sale hoy, también en Game Pass."
-    },
-    {
-     "fecha": "2026-11-17",
-     "titulo": "ENTRA A GAME PASS EL DÍA QUE SALE",
-     "texto": "Xbox confirmó que el 1 de diciembre llega a Game Pass Ultimate y PC el mismo día del lanzamiento."
-    },
-    {
-     "fecha": "2026-10-02",
-     "titulo": "YA TIENE DÍA: 1 DE DICIEMBRE",
-     "texto": "La tienda de Xbox confirmó el 1 de diciembre."
-    }
-   ]
-  },
-  {
-   "id": "the-ascent-switch-2",
-   "titulo": "THE ASCENT ULTIMATE EDITION",
-   "relanzamiento": "En PC y Xbox desde julio de 2021 y en PlayStation desde 2022 — esta fecha corresponde a la edición de Switch 2",
-   "duracion": "≈ 12 h (historia) · 26 h (completo)",
-   "fecha": "2026-12-02",
-   "plataformas": [
-    "SWITCH2"
-   ],
-   "genero": [
-    "ACCION",
-    "RPG",
-    "SHOOTER",
-    "COOP"
-   ],
-   "desarrollador": "NEON GIANT",
-   "descripcion": "Un RPG de acción y disparos con vista cenital en un mundo ciberpunk, para jugar solo o en cooperativo. En la arcología de The Ascent Group, en el planeta Veles, se juega con un trabajador esclavizado por la corporación que es dueña de todo. Cuando la empresa quiebra de un día para el otro, el distrito queda librado a su suerte. La Ultimate Edition trae todo el contenido que salió después.",
-   "trailer": "https://youtube.com/embed/N5kV5m1uR7A",
-   "metacritic": 74,
-   "critica": "El puntaje es el de la versión de PC, de 2021. Las reseñas destacan el mundo: para varias es de las mejores ambientaciones ciberpunk que se vieron, con muchísimo detalle y una banda sonora que acompaña, y todo hecho por un estudio chico. El combate con armas es sólido y exigente. Los reparos: la historia no se diferencia de otras del género y hay algunas asperezas técnicas.",
-   "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/979690/library_600x900.jpg",
-   "gamepass": false,
-   "psplus": false,
-   "alta": "2026-09-24",
-   "url": "https://lanzamientos.lat/juegos/the-ascent-switch-2",
-   "noticias": [
-    {
-     "fecha": "2026-09-24",
-     "titulo": "YA TIENE FICHA EN LA ESHOP",
-     "texto": "Nintendo lo lista para el 2 de diciembre en Switch 2, con la campaña completa para jugar solo o en cooperativo con hasta tres amigos, en el televisor o en modo portátil."
-    }
-   ]
-  },
-  {
-   "id": "luma-island",
-   "titulo": "LUMA ISLAND",
-   "fecha": "2026-12-02",
-   "relanzamiento": "En PC desde noviembre de 2024",
-   "duracion": "≈ 31 h (historia) · 64 h (completo)",
-   "plataformas": [
-    "PS5",
-    "XBOX"
-   ],
-   "genero": [
-    "SIMULACION",
-    "AVENTURA",
-    "COOP",
-    "INDIE"
-   ],
-   "desarrollador": "FEEL FREE GAMES",
-   "descripcion": "Una aventura de granja para uno a cuatro jugadores. Se compra la granja abandonada del viejo Jeffrey en Luma Island y se arranca de nuevo: se cultiva, se crían animales, se pesca, se mina y se construye, sin barras de energía ni límites de inventario. Por la isla hay huevos misteriosos de los que nacen Lumas, criaturas mágicas que ayudan a explorar bosques, montañas, junglas, templos y una cueva pirata llena de trampas. Tiene modos tranquilo, aventura y héroe, y juego cruzado entre consolas y PC.",
-   "trailer": "https://youtube.com/embed/v-6aGPwqYvU",
-   "metacritic": null,
-   "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2408820/75318192f4cc2181e1f38ba12776701d3e2f231c/library_capsule_2x.jpg",
-   "gamepass": false,
-   "psplus": false,
-   "alta": "2026-10-22",
-   "url": "https://lanzamientos.lat/juegos/luma-island",
-   "noticias": [
-    {
-     "fecha": "2026-10-22",
-     "titulo": "LLEGA A CONSOLAS EL 2 DE DICIEMBRE",
-     "texto": "Feel Free Games le puso fecha en PS5 y Xbox Series, y las dos tiendas ya lo tienen para el 2 de diciembre. En PC salió en noviembre de 2024."
-    }
-   ]
-  },
-  {
-   "id": "the-great-villainess-strategy-of-lily",
-   "titulo": "THE GREAT VILLAINESS: STRATEGY OF LILY",
-   "fecha": "2026-12-02",
-   "relanzamiento": "En PC desde julio de 2025",
-   "duracion": "≈ 15 h (historia) · 30 h (completo)",
-   "plataformas": [
-    "PS5",
-    "SWITCH2"
-   ],
-   "genero": [
-    "ESTRATEGIA",
-    "POR TURNOS",
-    "ANIME"
-   ],
-   "desarrollador": "ALLIANCE ARTS",
-   "descripcion": "Un juego de estrategia por turnos con manejo de multitudes. Scarlet, una villana acusada de asesinar al Emperador, y Lily se enfrentan al Imperio como las primeras streamers de la historia. Cada enemigo capturado puede pasar a ser aliado rumbo a un final feliz, o se puede ejecutar a todos y convertirse en la Reina Demonio.",
-   "trailer": "https://youtube.com/embed/E8gGl9jNK1g",
-   "metacritic": null,
-   "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2454960/427de24b6c553902bfe3a600c91889a9c20896bd/library_600x900_2x.jpg",
-   "gamepass": false,
-   "psplus": false,
-   "alta": "2026-10-29",
-   "url": "https://lanzamientos.lat/juegos/the-great-villainess-strategy-of-lily",
-   "noticias": [
-    {
-     "fecha": "2026-10-29",
-     "titulo": "LLEGA A PS5 Y SWITCH 2 EL 2 DE DICIEMBRE",
-     "texto": "Alliance Arts anunció las versiones de consola. La PS Store ya tiene el día."
-    }
-   ]
-  },
-  {
-   "id": "the-falconeer-revolution-remaster",
-   "titulo": "THE FALCONEER: REVOLUTION REMASTER",
-   "fecha": "2026-12-02",
-   "relanzamiento": "El original es de 2020; el remaster está en PC desde 2025 — esta fecha corresponde a las ediciones de PS5 y Xbox",
-   "plataformas": [
-    "PS5",
-    "XBOX"
-   ],
-   "genero": [
-    "ACCION",
-    "AVENTURA",
-    "INDIE"
-   ],
-   "desarrollador": "TOMAS SALA",
-   "descripcion": "La versión remasterizada de The Falconeer, el juego de combate aéreo hecho casi en solitario por Tomas Sala, ahora con la calidad gráfica de Bulwark. Se encarna a un Falconeer, un guerrero que vuela sobre un halcón gigante en el Ursee, un mundo oceánico partido por generaciones de malas decisiones. A lo largo de varias campañas se ve el conflicto desde distintos bandos: se escoltan barcos contra piratas y kraken, se pelea contra ciudades de cangrejos gigantes y se enfrenta a la Orden Mancer, que controla la tecnología, con un lanzarrayos y mucho combate en el aire.",
-   "trailer": "https://youtube.com/embed/h78a3MUvXsw",
-   "metacritic": null,
-   "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1135260/ca4dbd2106bbc2568a2af795d8fc9c1f39283f7f/library_capsule_2x.jpg",
-   "gamepass": false,
-   "psplus": false,
-   "alta": "2026-11-10",
-   "url": "https://lanzamientos.lat/juegos/the-falconeer-revolution-remaster",
-   "noticias": [
-    {
-     "fecha": "2026-11-10",
-     "titulo": "LLEGA A PS5 Y XBOX EL 2 DE DICIEMBRE",
-     "texto": "Wired Productions lo anunció con un tráiler en el canal de PlayStation, y la tienda de Xbox ya tiene el día. La PS Store todavía no tiene la ficha del remaster."
-    }
-   ]
-  },
   {
    "id": "edge-of-memories",
    "titulo": "EDGE OF MEMORIES",
@@ -228,13 +55,20 @@
    "desarrollador": "UBISOFT",
    "descripcion": "Un remake del Rayman Legends de 2013, con gráficos nuevos y la historia contada de otra forma. Suma un reino que no estaba y niveles musicales nuevos, y se sigue pudiendo jugar de a cuatro en la misma consola.",
    "trailer": "https://youtube.com/embed/2_7BQ9hLGkk",
-   "metacritic": null,
+   "metacritic": 83,
+   "metacriticUsuarios": null,
+   "critica": "Para la mayoría de las reseñas, todas de PS5, mejora un plataformas que ya era de los mejores: gráficos preciosos, niveles musicales y de vuelo nuevos, mucho más contenido y, de regalo, Rayman Origins remasterizado. Una minoría, con Eurogamer y Slant entre ellos, cree que los cambios sobran: la historia agregada y los mundos centrales le quitan la gracia del original, aunque el plataformeo sigue siendo excelente.",
    "imagen": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/coc5tb.jpg",
    "gamepass": false,
    "psplus": false,
    "alta": "2026-07-24",
    "url": "https://lanzamientos.lat/juegos/rayman-legends-retold",
    "noticias": [
+    {
+     "fecha": "2026-12-03",
+     "titulo": "83 EN METACRITIC, CON LA CRÍTICA PARTIDA",
+     "texto": "Son 56 reseñas de la versión de PS5 y la mitad le pone 90 o más, pero hay un grupo que lo baja a 60 o 65, Eurogamer entre ellos, porque cree que los agregados de historia y los mundos centrales arruinan lo que hacía especial al juego de 2013. Nadie discute el plataformeo. Sale hoy y trae de regalo Rayman Origins: Enhanced Edition."
+    },
     {
      "fecha": "2026-11-27",
      "titulo": "TRAE GRATIS RAYMAN ORIGINS: ENHANCED EDITION",
@@ -296,13 +130,20 @@
    "desarrollador": "SQUARE ENIX",
    "descripcion": "Un RPG de la rama de monstruos de Dragon Quest: se hacen amigos monstruos de toda la saga, se los entrena y se combinan de a dos para crear criaturas más fuertes, a veces nunca vistas. Cada monstruo tiene rasgos propios y puede aprender talentos, así que el equipo se ajusta a la forma de jugar de cada uno, y los monstruos acompañan en la exploración. La historia sigue a Bianca y Nera, dos domadoras novatas que salen de aventura por un mundo con un estilo visual propio, donde cada paso descubre algo nuevo.",
    "trailer": "https://youtube.com/embed/NWngPjqMKUk",
-   "metacritic": null,
+   "metacritic": 76,
+   "metacriticUsuarios": null,
+   "critica": "Para la mayoría de las reseñas, todas de Switch 2, es una entrega encantadora y la más linda de la rama de monstruos, con cientos de criaturas y una fusión con mucha profundidad. Los reparos se repiten: es demasiado segura, el mundo se siente vacío, el combate es básico y pide mucho grindeo; para GamesRadar+ y Multiplayer.it, una marca así merecía más.",
    "imagen": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/coc7pv.jpg",
    "gamepass": false,
    "psplus": false,
    "alta": "2026-07-30",
    "url": "https://lanzamientos.lat/juegos/dragon-quest-monsters-the-withered-world",
    "noticias": [
+    {
+     "fecha": "2026-12-03",
+     "titulo": "76 EN METACRITIC",
+     "texto": "Son 30 reseñas de la versión de Switch 2, de 60 a 90: la mitad le pone 80 o más y lo considera de lo mejor de la saga Monsters, pero Nintendo Life lo encuentra demasiado básico y GamesRadar+ le pone 60 por un combate que casi se juega solo. Sale hoy en Switch 2, Switch, PS5 y Xbox."
+    },
     {
      "fecha": "2026-11-27",
      "titulo": "TAMBIÉN SALE EN XBOX",
@@ -358,13 +199,20 @@
    "desarrollador": "AETERNUM GAME STUDIOS",
    "descripcion": "La secuela de Aeterna Noctis, un metroidvania de combate rápido con un mapa grande e interconectado, muchos secretos y desafíos opcionales. Esta vez la protagonista es la Reina de la Luz, la otra monarca maldita por el Dios Supremo Caos. El final del primer juego rompió el equilibrio entre la Luz y la Oscuridad, y ella despierta sola, con habilidades nuevas, en un mundo al borde del abismo: tiene que frenar el fin de todo mientras busca a su antiguo enemigo.",
    "trailer": "https://youtube.com/embed/Pinhqvy0-Pk",
-   "metacritic": null,
+   "metacritic": 81,
+   "metacriticUsuarios": null,
+   "critica": "Lo ponen entre los mejores metroidvania del año: plataformas de precisión de primer nivel, jefes bien diseñados, una dirección de arte increíble y opciones de dificultad que lo hacen más accesible que Aeterna Noctis. Los reparos: el control podría ser más fino en los tramos más difíciles y fuera de las plataformas no sobresale tanto.",
    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2710920/library_600x900.jpg",
    "gamepass": false,
    "psplus": false,
    "alta": "2026-07-31",
    "url": "https://lanzamientos.lat/juegos/aeterna-lucis",
    "noticias": [
+    {
+     "fecha": "2026-12-03",
+     "titulo": "81 EN METACRITIC",
+     "texto": "Las nueve reseñas, de la versión de PS5, van de 70 a 91, y GameBlast lo llama el mejor metroidvania de 2026. IGN Italia destaca que deja atrás los excesos castigadores del primero sin perder el desafío. Sale hoy en PS5, Xbox, Switch y Switch 2."
+    },
     {
      "fecha": "2026-11-27",
      "titulo": "SALE EL 3 DE DICIEMBRE",
@@ -393,13 +241,20 @@
    "desarrollador": "NIGHTDIVE STUDIOS",
    "descripcion": "La remasterización de Nightdive del Thief de Looking Glass, de 1998, el juego de sigilo en primera persona que usó por primera vez la luz y el sonido para esconderse y acercarse sin pelear. Garrett, un huérfano rescatado de la calle por la orden secreta de los Keepers, roba en niveles laberínticos sin un camino fijo, con guardias que oyen, hablan y dan la alarma. Cada misión tiene tres dificultades con objetivos distintos, e incluye las misiones y agregados de Thief Gold, de 1999.",
    "trailer": "https://youtube.com/embed/QuclsDMslyQ",
-   "metacritic": null,
+   "metacritic": 89,
+   "metacriticUsuarios": null,
+   "critica": "El puntaje y las reseñas son de la versión de PC. Lo consideran la mejor forma de jugar, o volver a jugar, el clásico de Looking Glass: Nightdive moderniza la imagen con respeto, suma las primeras misiones nuevas en casi treinta años y deja intacto un sigilo que, para varios, todavía nadie superó. El reparo: conserva también las mañas de 1998, y quien ya lo jugó en PC tiene menos motivos para volver.",
    "imagen": "https://cdn2.steamgriddb.com/grid/7703de3826577efd144f0367e82f3103.jpg",
    "gamepass": false,
    "psplus": false,
    "alta": "2026-07-31",
    "url": "https://lanzamientos.lat/juegos/thief-the-dark-project-remastered",
    "noticias": [
+    {
+     "fecha": "2026-12-03",
+     "titulo": "89 EN METACRITIC",
+     "texto": "Es el mejor puntaje del día. Las diez reseñas, de la versión de PC, van de 78 a 100: Eurogamer le pone 100 y lo llama la edición definitiva de un sigilo todavía insuperable, y PC Gamer celebra la expansión nueva. Sale hoy en PS5, PS4, Xbox y Switch."
+    },
     {
      "fecha": "2026-11-03",
      "titulo": "SALE EL 3 DE DICIEMBRE",
@@ -545,13 +400,20 @@
    "desarrollador": "FLYWAY GAMES",
    "descripcion": "Un plataformas de acción y aventura en el más allá, con Waltz, un alma de buen corazón, y Jam, un perro que cambia de forma. Los siete pecados capitales se convierten en siete mundos con aspecto de libro de cuentos pintado a mano, desde un restaurante caótico hasta un desierto que parece un mar, con puzles metidos en el escenario y jefes enormes. El objetivo es completar el boleto para entrar a Uptown. Lo publica KRAFTON.",
    "trailer": "https://youtube.com/embed/Dq71PsfFrK4",
-   "metacritic": null,
+   "metacritic": 82,
+   "metacriticUsuarios": null,
+   "critica": "El puntaje y las reseñas son de la versión de PC. Lo describen como una aventura de acción encantadora y muy linda de ver sobre un chico y su perro en un más allá armado con los siete pecados capitales, con jefes accesibles pero exigentes. Los reparos: un avance algo lento, desafíos repetidos, controles torpes y, para algunos, una historia y unos personajes que no dejan huella.",
    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2686570/d8a9dd6859581b42610f16aa076cc502b9df916f/library_capsule_2x.jpg",
    "gamepass": false,
    "psplus": false,
    "alta": "2026-11-05",
    "url": "https://lanzamientos.lat/juegos/waltz-and-jam",
    "noticias": [
+    {
+     "fecha": "2026-12-03",
+     "titulo": "82 EN METACRITIC",
+     "texto": "Son sólo cinco reseñas, de la versión de PC, y van de 71 a 95: CGMagazine dice que no lo pudo soltar, mientras This Is Game marca controles torpes y una dificultad despareja. Sale hoy en PS5 y Switch 2."
+    },
     {
      "fecha": "2026-11-05",
      "titulo": "SALE EL 3 DE DICIEMBRE",
@@ -620,6 +482,70 @@
      "fecha": "2026-11-27",
      "titulo": "SALE EL 3 DE DICIEMBRE, JUNTO CON LEGENDS RETOLD",
      "texto": "Ubisoft lo lanza el mismo día que Rayman Legends Retold, que lo trae de regalo. La tienda de Xbox y la eShop ya lo tienen por separado; la PS Store de Estados Unidos todavía no lo lista solo."
+    }
+   ]
+  },
+  {
+   "id": "arcade-archives-2-tecmo-cup",
+   "titulo": "ARCADE ARCHIVES 2: TECMO CUP",
+   "fecha": "2026-12-03",
+   "relanzamiento": "Arcade de 1986",
+   "plataformas": [
+    "PS5",
+    "PS4",
+    "XBOX",
+    "SWITCH2"
+   ],
+   "genero": [
+    "DEPORTES",
+    "ARCADE",
+    "RETRO"
+   ],
+   "desarrollador": "HAMSTER",
+   "descripcion": "La reedición del fútbol de Tecmo de 1986, que en los salones llamaba la atención por su gabinete y sus controles poco comunes. Hay que ganar siete partidos seguidos para llevarse el campeonato, y contra otra persona es el doble de divertido. Trae las opciones de siempre de la serie, como dificultad, modos de pantalla, rebobinar y tablas de puntaje en línea, y la versión de Arcade Archives 2 suma un modo contrarreloj.",
+   "trailer": "https://youtube.com/embed/KEErJywu9QI",
+   "metacritic": null,
+   "imagen": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2407/08382b475b06b6974f4ae3a33829b993ece69d54f1df8287.jpg",
+   "gamepass": false,
+   "psplus": false,
+   "alta": "2026-12-03",
+   "url": "https://lanzamientos.lat/juegos/arcade-archives-2-tecmo-cup",
+   "noticias": [
+    {
+     "fecha": "2026-12-03",
+     "titulo": "SALIÓ HOY",
+     "texto": "HAMSTER lo sumó a Arcade Archives 2 en PS5, Xbox Series y Switch 2, y la edición clásica de Arcade Archives salió el mismo día en PS4. La eShop todavía no lo lista."
+    }
+   ]
+  },
+  {
+   "id": "console-archives-heavy-barrel",
+   "titulo": "CONSOLE ARCHIVES: HEAVY BARREL",
+   "fecha": "2026-12-03",
+   "relanzamiento": "Versión de NES de 1990",
+   "plataformas": [
+    "PS5",
+    "SWITCH2"
+   ],
+   "genero": [
+    "ACCION",
+    "SHOOTER",
+    "RETRO"
+   ],
+   "desarrollador": "HAMSTER",
+   "descripcion": "La reedición de la versión de consola de 8 bits de HEAVY BARREL, de Data East, de 1990. Un agente de operaciones especiales se abre paso entre soldados enemigos para descubrir el secreto del HEAVY BARREL, el arma definitiva que habría terminado una sociedad secreta que quiere dominar el mundo. Las armas y objetos que se juntan en el camino dan ventaja en los combates. El juego está en inglés, como el original, y los menús y el manual están en español.",
+   "trailer": "https://youtube.com/embed/Ylc7Ikdx2Mk",
+   "metacritic": null,
+   "imagen": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2408/5557116044eba455d57a4b89b857725c4a20f7b2dbf56577.jpg",
+   "gamepass": false,
+   "psplus": false,
+   "alta": "2026-12-03",
+   "url": "https://lanzamientos.lat/juegos/console-archives-heavy-barrel",
+   "noticias": [
+    {
+     "fecha": "2026-12-03",
+     "titulo": "SALIÓ HOY",
+     "texto": "HAMSTER lo sumó a Console Archives en PS5 y Switch 2. La eShop todavía no lo lista."
     }
    ]
   },

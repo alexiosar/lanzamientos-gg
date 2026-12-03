@@ -58,6 +58,18 @@ un día sin pedir es cupo perdido. Lo que se mide (si salen de "sin indexar" las
 cambia por pedir otras. **Pedidas el 11/11:** las once primeras (de PS Plus a Aeruta); quedan
 Silver Palace, Dark Heresy, Hard West 2 y Hozy.
 
+## 03/12
+
+Si la lista del 01/12 no se pidió, va primero. Después, lo de hoy: los grandes que salieron con nota y dos fichas nuevas de enero.
+
+- [ ] https://lanzamientos.lat/juegos/thief-the-dark-project-remastered (sale hoy, 89)
+- [ ] https://lanzamientos.lat/juegos/rayman-legends-retold (sale hoy, 83)
+- [ ] https://lanzamientos.lat/juegos/dragon-quest-monsters-the-withered-world (sale hoy, 76)
+- [ ] https://lanzamientos.lat/juegos/panzer-dragoon-zwei-remake (nueva, 21/1)
+- [ ] https://lanzamientos.lat/juegos/aeterna-lucis (sale hoy, 81)
+- [ ] https://lanzamientos.lat/juegos/mirth-island (nueva, 28/1)
+- [ ] https://lanzamientos.lat/juegos/waltz-and-jam (sale hoy, 82)
+
 ## 01/12
 
 Primero lo nuevo de hoy; después, las del 26/11 que siguen sin pedir.
