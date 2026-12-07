@@ -44,6 +44,7 @@
     /* CRÍTICA / USUARIOS adentro de cada badge: sin la aclaración, un 86 y un 8.0
        uno al lado del otro no se entienden (uno va sobre 100 y el otro sobre 10). */
     .badge-quien       { font-size: 0.5625rem; letter-spacing: 1px; opacity: 0.7; }
+    .critica-texto     { color: var(--gris-7); font-size: 0.8125rem; line-height: 1.9; border-left: 2px solid var(--gris-3); padding-left: 1rem; }
     .juego-hero        { display: flex; gap: 2rem; align-items: flex-start; flex-wrap: wrap; }
     .juego-hero-info   { flex: 1; min-width: 260px; }
     /* Caja de tamaño fijo: el alto tiene que estar reservado ANTES de que la imagen
@@ -136,6 +137,11 @@
                 <span class="ficha-campo-label">INCLUIDO EN</span>
                 <span class="ficha-campo-valor">—</span>
               </div>
+            <div>
+              <span class="ficha-campo-label">METACRITIC</span>
+              <span class="badge-metacritic meta-bajo" title="Puntaje de la crítica en Metacritic, de 0 a 100">46 <span class="badge-quien">CRÍTICA</span></span>
+              
+            </div>
             </div>
             <div style="margin-top:1rem; display:flex; gap:1rem; flex-wrap:wrap;">
               <button class="btn-trailer" id="btn-agendar" onclick="agendarJuego('edge-of-memories')" style="display:none">◷ AGENDAR LANZAMIENTO</button>
@@ -164,7 +170,18 @@
       </div>
 
       <div class="seccion">
+        <div class="seccion-titulo">QUÉ DICE LA CRÍTICA</div>
+        <p class="critica-texto">Con seis reseñas, todas de la versión de PC, ninguna lo aprueba: van de 30 a 60. Todas le reconocen lo mismo: un mundo muy lindo, una banda sonora con Yasunori Mitsuda y Emi Evans, buenas actuaciones de voz y una historia madura que más de una compara con NieR. Lo que lo hunde también se repite: un combate torpe y mal balanceado, cuelgues y errores técnicos que dejan la sensación de que salió sin terminar. Las notas más altas lo recomiendan, como mucho, después de unos cuantos parches.</p>
+      </div>
+      <div class="seccion">
         <div class="seccion-titulo">ÚLTIMAS NOVEDADES</div>
+        <div class="noticia">
+          <div class="noticia-linea">
+            <span class="noticia-fecha">2026-12-07</span>
+            <span class="noticia-titulo">▸ SALE CON 46 EN METACRITIC</span>
+          </div>
+          <p class="noticia-texto">Las primeras seis reseñas, todas de PC, lo dejan con 46. Le reconocen la música, el apartado visual y la historia, pero coinciden en que llegó con demasiados errores y un combate que no funciona. Es el último juego de Midgar Studio, que cerró a mitad de año.</p>
+        </div>
         <div class="noticia">
           <div class="noticia-linea">
             <span class="noticia-fecha">2026-10-15</span>
@@ -200,6 +217,14 @@
               <span class="plataformas"><span class="plat plat-SWITCH2">SWITCH 2</span><span class="plat plat-PS5">PS5</span><span class="plat plat-XBOX">XBOX</span></span>
             </span>
           </a>
+          <a class="rel-item" href="/juegos/path-of-exile-2">
+            <img class="rel-portada" src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2694490/library_600x900.jpg" alt="" loading="lazy" onerror="this.remove()">
+            <span class="rel-info">
+              <span class="rel-titulo">PATH OF EXILE 2</span>
+              <span class="rel-fecha">11 DIC</span>
+              <span class="plataformas"><span class="plat plat-PS5">PS5</span><span class="plat plat-XBOX">XBOX</span></span>
+            </span>
+          </a>
           <a class="rel-item" href="/juegos/the-slormancer">
             <img class="rel-portada" src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1104280/3da5d04116be06047c79b39c2805049d91fba419/library_600x900_2x.jpg" alt="" loading="lazy" onerror="this.remove()">
             <span class="rel-info">
@@ -230,14 +255,6 @@
               <span class="rel-titulo">WARRIOR CATS: CLANS OF THE FOREST</span>
               <span class="rel-fecha">23 OCT</span>
               <span class="plataformas"><span class="plat plat-SWITCH2">SWITCH 2</span><span class="plat plat-SWITCH">SWITCH</span><span class="plat plat-PS5">PS5</span></span>
-            </span>
-          </a>
-          <a class="rel-item" href="/juegos/stranger-than-heaven">
-            <img class="rel-portada" src="https://images.igdb.com/igdb/image/upload/t_cover_big_2x/cobu6l.jpg" alt="" loading="lazy" onerror="this.remove()">
-            <span class="rel-info">
-              <span class="rel-titulo">STRANGER THAN HEAVEN</span>
-              <span class="rel-fecha">15 ENE</span>
-              <span class="plataformas"><span class="plat plat-PS5">PS5</span><span class="plat plat-XBOX">XBOX</span></span>
             </span>
           </a>
         </div>

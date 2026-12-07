@@ -58,8 +58,8 @@ const NOTICIAS = [
     id: "marvels-iron-man-anunciado",
     fecha: "2026-12-03",
     categoria: "ANUNCIOS",
-    titulo: "EA Y MOTIVE PRESENTARON MARVEL'S IRON MAN PARA PS5, XBOX SERIES Y PC",
-    texto: "Electronic Arts y Motive, el estudio del remake de Dead Space, presentaron oficialmente Marvel's Iron Man para PS5, Xbox Series y PC con un primer avance. El tráiler completo se muestra hoy a las 13, hora argentina; por ahora no tiene fecha.\n\nEl juego se había anunciado en 2022 como una aventura de acción en tercera persona para un jugador, y hasta ahora no se había visto nada.",
+    titulo: "MARVEL'S IRON MAN SALE EN 2027 EN PS5, XBOX SERIES Y PC",
+    texto: "Electronic Arts y Motive, el estudio del remake de Dead Space, presentaron oficialmente Marvel's Iron Man para PS5, Xbox Series y PC con un primer avance. El tráiler completo, que se mostró ese mismo día, confirmó que sale en 2027, todavía sin día, y EA anunció un Marvel's Iron Man Direct para el 20 de enero de 2027, en YouTube y Disney+.\n\nEl juego se había anunciado en 2022 como una aventura de acción en tercera persona para un jugador, y hasta ahora no se había visto nada.",
     fuente: "https://www.gematsu.com/2026/12/marvels-iron-man-announced-for-ps5-xbox-series-and-pc"
   },
   {

@@ -2,613 +2,13 @@
  "sitio": "LANZAMIENTOS.LAT",
  "descripcion": "Calendario de lanzamientos de videojuegos en español para PS5, PS4, Xbox, Switch y Switch 2.",
  "url": "https://lanzamientos.lat",
- "generado": "2026-12-03T13:32:28+00:00",
+ "generado": "2026-12-07T14:40:13+00:00",
  "licencia": "Uso libre citando la fuente con un enlace a lanzamientos.lat",
  "contacto": "contacto@lanzamientos.lat",
- "desde": "2026-12-03",
- "hasta": "2027-01-02",
- "total": 30,
+ "desde": "2026-12-07",
+ "hasta": "2027-01-06",
+ "total": 16,
  "juegos": [
-  {
-   "id": "edge-of-memories",
-   "titulo": "EDGE OF MEMORIES",
-   "fecha": "2026-12-03",
-   "plataformas": [
-    "PS5",
-    "XBOX"
-   ],
-   "genero": [
-    "RPG",
-    "ACCION"
-   ],
-   "desarrollador": "MIDGAR STUDIO",
-   "descripcion": "Un RPG de acción de Midgar Studio, los de Edge of Eternity. Una plaga llamada corrosión arrasó un continente y ahora amenaza a los pueblos nómadas de Avaris. Eline, una susurradora de almas, descubre que puede controlar la corrosión dentro de su propio cuerpo, y con Ysoris, su mentor, y Kanta, un príncipe chamán, sale a frenarla.",
-   "trailer": "https://youtube.com/embed/WsbT4fnsCMU",
-   "metacritic": null,
-   "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2738170/library_600x900.jpg",
-   "gamepass": false,
-   "psplus": false,
-   "alta": "2026-09-17",
-   "url": "https://lanzamientos.lat/juegos/edge-of-memories",
-   "noticias": [
-    {
-     "fecha": "2026-10-15",
-     "titulo": "SE RETRASA AL 3 DE DICIEMBRE",
-     "texto": "Nacon lo movió del 5 de noviembre al 3 de diciembre en PS5, Xbox Series y PC. La tienda de Xbox ya tiene la fecha nueva, y la edición Digital Deluxe deja jugar desde el 1. Midgar Studio, el estudio que lo hizo, cerró a mitad de año por los problemas financieros de Nacon, que siguió adelante con el lanzamiento."
-    }
-   ]
-  },
-  {
-   "id": "rayman-legends-retold",
-   "titulo": "RAYMAN LEGENDS RETOLD",
-   "fecha": "2026-12-03",
-   "plataformas": [
-    "XBOX",
-    "SWITCH2",
-    "PS5"
-   ],
-   "genero": [
-    "ACCION",
-    "AVENTURA",
-    "CASUAL"
-   ],
-   "desarrollador": "UBISOFT",
-   "descripcion": "Un remake del Rayman Legends de 2013, con gráficos nuevos y la historia contada de otra forma. Suma un reino que no estaba y niveles musicales nuevos, y se sigue pudiendo jugar de a cuatro en la misma consola.",
-   "trailer": "https://youtube.com/embed/2_7BQ9hLGkk",
-   "metacritic": 83,
-   "metacriticUsuarios": null,
-   "critica": "Para la mayoría de las reseñas, todas de PS5, mejora un plataformas que ya era de los mejores: gráficos preciosos, niveles musicales y de vuelo nuevos, mucho más contenido y, de regalo, Rayman Origins remasterizado. Una minoría, con Eurogamer y Slant entre ellos, cree que los cambios sobran: la historia agregada y los mundos centrales le quitan la gracia del original, aunque el plataformeo sigue siendo excelente.",
-   "imagen": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/coc5tb.jpg",
-   "gamepass": false,
-   "psplus": false,
-   "alta": "2026-07-24",
-   "url": "https://lanzamientos.lat/juegos/rayman-legends-retold",
-   "noticias": [
-    {
-     "fecha": "2026-12-03",
-     "titulo": "83 EN METACRITIC, CON LA CRÍTICA PARTIDA",
-     "texto": "Son 56 reseñas de la versión de PS5 y la mitad le pone 90 o más, pero hay un grupo que lo baja a 60 o 65, Eurogamer entre ellos, porque cree que los agregados de historia y los mundos centrales arruinan lo que hacía especial al juego de 2013. Nadie discute el plataformeo. Sale hoy y trae de regalo Rayman Origins: Enhanced Edition."
-    },
-    {
-     "fecha": "2026-11-27",
-     "titulo": "TRAE GRATIS RAYMAN ORIGINS: ENHANCED EDITION",
-     "texto": "Cualquier edición de Legends Retold incluye Rayman Origins: Enhanced Edition, la remasterización del juego de 2011 a 4K y 60 cuadros por segundo, con mejoras de comodidad y coleccionables nuevos. También se vende por separado y sale el mismo 3 de diciembre."
-    },
-    {
-     "fecha": "2026-10-28",
-     "titulo": "LA VERSIÓN DE PS5 TRAE UN TRAJE DE ASTRO BOT",
-     "texto": "Ubisoft mostró un traje exclusivo de PS5 basado en Astro Bot. El juego sale el 3 de diciembre."
-    },
-    {
-     "fecha": "2026-09-14",
-     "titulo": "SE RETRASA DOS MESES: SALE EL 3 DE DICIEMBRE",
-     "texto": "Ubisoft movió la salida del 1 de octubre al 3 de diciembre, en las tres consolas a la vez. La PS Store y Steam ya muestran la fecha nueva, y la reserva sigue abierta."
-    }
-   ]
-  },
-  {
-   "id": "xenoblade-chronicles-3-switch-2",
-   "titulo": "XENOBLADE CHRONICLES 3 — NINTENDO SWITCH 2 EDITION",
-   "fecha": "2026-12-03",
-   "relanzamiento": "En Switch desde 2022 — esta fecha corresponde a la edición de Switch 2",
-   "duracion": "≈ 62 h (historia) · 174 h (completo)",
-   "plataformas": [
-    "SWITCH2"
-   ],
-   "genero": [
-    "RPG",
-    "AVENTURA",
-    "ACCION",
-    "ANIME"
-   ],
-   "desarrollador": "MONOLITH SOFT",
-   "descripcion": "La edición de Switch 2 del tercer Xenoblade suma resolución 4K y hasta 60 imágenes por segundo, y trae contenido nuevo: un héroe con su misión, escenas con voces que antes no las tenían y un modo roguelike en el que el grupo aguanta oleadas de enemigos. Quien tenga la versión de Switch puede comprar el pack de mejora.",
-   "trailer": "https://youtube.com/embed/vTaD8maruNs",
-   "metacritic": null,
-   "imagen": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/coc7ms.jpg",
-   "gamepass": false,
-   "psplus": false,
-   "alta": "2026-07-30",
-   "url": "https://lanzamientos.lat/juegos/xenoblade-chronicles-3-switch-2"
-  },
-  {
-   "id": "dragon-quest-monsters-the-withered-world",
-   "titulo": "DRAGON QUEST MONSTERS: EL REINO MARCHITO",
-   "fecha": "2026-12-03",
-   "plataformas": [
-    "SWITCH2",
-    "SWITCH",
-    "PS5",
-    "XBOX"
-   ],
-   "genero": [
-    "RPG",
-    "AVENTURA",
-    "POR TURNOS",
-    "ANIME"
-   ],
-   "desarrollador": "SQUARE ENIX",
-   "descripcion": "Un RPG de la rama de monstruos de Dragon Quest: se hacen amigos monstruos de toda la saga, se los entrena y se combinan de a dos para crear criaturas más fuertes, a veces nunca vistas. Cada monstruo tiene rasgos propios y puede aprender talentos, así que el equipo se ajusta a la forma de jugar de cada uno, y los monstruos acompañan en la exploración. La historia sigue a Bianca y Nera, dos domadoras novatas que salen de aventura por un mundo con un estilo visual propio, donde cada paso descubre algo nuevo.",
-   "trailer": "https://youtube.com/embed/NWngPjqMKUk",
-   "metacritic": 76,
-   "metacriticUsuarios": null,
-   "critica": "Para la mayoría de las reseñas, todas de Switch 2, es una entrega encantadora y la más linda de la rama de monstruos, con cientos de criaturas y una fusión con mucha profundidad. Los reparos se repiten: es demasiado segura, el mundo se siente vacío, el combate es básico y pide mucho grindeo; para GamesRadar+ y Multiplayer.it, una marca así merecía más.",
-   "imagen": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/coc7pv.jpg",
-   "gamepass": false,
-   "psplus": false,
-   "alta": "2026-07-30",
-   "url": "https://lanzamientos.lat/juegos/dragon-quest-monsters-the-withered-world",
-   "noticias": [
-    {
-     "fecha": "2026-12-03",
-     "titulo": "76 EN METACRITIC",
-     "texto": "Son 30 reseñas de la versión de Switch 2, de 60 a 90: la mitad le pone 80 o más y lo considera de lo mejor de la saga Monsters, pero Nintendo Life lo encuentra demasiado básico y GamesRadar+ le pone 60 por un combate que casi se juega solo. Sale hoy en Switch 2, Switch, PS5 y Xbox."
-    },
-    {
-     "fecha": "2026-11-27",
-     "titulo": "TAMBIÉN SALE EN XBOX",
-     "texto": "Xbox lo incluyó entre los lanzamientos de la semana que viene: sale el mismo 3 de diciembre en Xbox Series, con Xbox Play Anywhere. Hasta ahora estaba anunciado para Switch 2, Switch y PS5."
-    },
-    {
-     "fecha": "2026-09-24",
-     "titulo": "MÁS DETALLES: SCOUT RUN, COMBATES EN CONJUNTO Y MONSTRUOS NUEVOS",
-     "texto": "Square Enix y TOSE mostraron el reclutamiento rápido de monstruos (Quick Scouting y Scout Run), los combates en conjunto, el personaje de Almira y un grupo de monstruos nuevos."
-    }
-   ]
-  },
-  {
-   "id": "sombras-negative-frames",
-   "titulo": "SOMBRAS: NEGATIVE FRAMES",
-   "fecha": "2026-12-03",
-   "plataformas": [
-    "SWITCH2",
-    "PS5"
-   ],
-   "genero": [
-    "AVENTURA",
-    "HORROR",
-    "INDIE"
-   ],
-   "desarrollador": "MABOROSHI ARTWORKS",
-   "descripcion": "Un juego narrativo en primera persona, con toques de terror, construido alrededor de la fotografía. Shiomi Alterio, estudiante de fotografía de origen japonés y español, vive con su padre en un barrio tranquilo de Japón después del divorcio de sus padres. Una noche queda atrapada en una dimensión paralela de calles conocidas, sombras hambrientas y chicas que se parecen demasiado a ella. Para volver hay que fotografiar escenas extrañas y juntar los pedazos de su identidad.",
-   "trailer": "https://youtube.com/embed/Tcd3gF2jAVM",
-   "metacritic": null,
-   "imagen": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/coc9g1.jpg",
-   "gamepass": false,
-   "psplus": false,
-   "alta": "2026-07-30",
-   "url": "https://lanzamientos.lat/juegos/sombras-negative-frames"
-  },
-  {
-   "id": "aeterna-lucis",
-   "titulo": "AETERNA LUCIS",
-   "fecha": "2026-12-03",
-   "plataformas": [
-    "SWITCH2",
-    "PS5",
-    "XBOX",
-    "SWITCH"
-   ],
-   "genero": [
-    "ACCION",
-    "AVENTURA",
-    "RPG",
-    "PLATAFORMA",
-    "INDIE"
-   ],
-   "desarrollador": "AETERNUM GAME STUDIOS",
-   "descripcion": "La secuela de Aeterna Noctis, un metroidvania de combate rápido con un mapa grande e interconectado, muchos secretos y desafíos opcionales. Esta vez la protagonista es la Reina de la Luz, la otra monarca maldita por el Dios Supremo Caos. El final del primer juego rompió el equilibrio entre la Luz y la Oscuridad, y ella despierta sola, con habilidades nuevas, en un mundo al borde del abismo: tiene que frenar el fin de todo mientras busca a su antiguo enemigo.",
-   "trailer": "https://youtube.com/embed/Pinhqvy0-Pk",
-   "metacritic": 81,
-   "metacriticUsuarios": null,
-   "critica": "Lo ponen entre los mejores metroidvania del año: plataformas de precisión de primer nivel, jefes bien diseñados, una dirección de arte increíble y opciones de dificultad que lo hacen más accesible que Aeterna Noctis. Los reparos: el control podría ser más fino en los tramos más difíciles y fuera de las plataformas no sobresale tanto.",
-   "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2710920/library_600x900.jpg",
-   "gamepass": false,
-   "psplus": false,
-   "alta": "2026-07-31",
-   "url": "https://lanzamientos.lat/juegos/aeterna-lucis",
-   "noticias": [
-    {
-     "fecha": "2026-12-03",
-     "titulo": "81 EN METACRITIC",
-     "texto": "Las nueve reseñas, de la versión de PS5, van de 70 a 91, y GameBlast lo llama el mejor metroidvania de 2026. IGN Italia destaca que deja atrás los excesos castigadores del primero sin perder el desafío. Sale hoy en PS5, Xbox, Switch y Switch 2."
-    },
-    {
-     "fecha": "2026-11-27",
-     "titulo": "SALE EL 3 DE DICIEMBRE",
-     "texto": "Aeternum Game Studios le puso día: sale el 3 de diciembre. Hasta ahora sólo se sabía que llegaba en el último trimestre del año. La PS Store, la eShop y la tienda de Xbox ya lo tienen."
-    }
-   ]
-  },
-  {
-   "id": "thief-the-dark-project-remastered",
-   "titulo": "THIEF: THE DARK PROJECT REMASTERED",
-   "duracion": "≈ 13 h (historia) · 29 h (completo)",
-   "fecha": "2026-12-03",
-   "relanzamiento": "El original de PC es de 1998",
-   "plataformas": [
-    "PS5",
-    "PS4",
-    "XBOX",
-    "SWITCH"
-   ],
-   "genero": [
-    "ACCION",
-    "AVENTURA",
-    "RETRO",
-    "GOTICO"
-   ],
-   "desarrollador": "NIGHTDIVE STUDIOS",
-   "descripcion": "La remasterización de Nightdive del Thief de Looking Glass, de 1998, el juego de sigilo en primera persona que usó por primera vez la luz y el sonido para esconderse y acercarse sin pelear. Garrett, un huérfano rescatado de la calle por la orden secreta de los Keepers, roba en niveles laberínticos sin un camino fijo, con guardias que oyen, hablan y dan la alarma. Cada misión tiene tres dificultades con objetivos distintos, e incluye las misiones y agregados de Thief Gold, de 1999.",
-   "trailer": "https://youtube.com/embed/QuclsDMslyQ",
-   "metacritic": 89,
-   "metacriticUsuarios": null,
-   "critica": "El puntaje y las reseñas son de la versión de PC. Lo consideran la mejor forma de jugar, o volver a jugar, el clásico de Looking Glass: Nightdive moderniza la imagen con respeto, suma las primeras misiones nuevas en casi treinta años y deja intacto un sigilo que, para varios, todavía nadie superó. El reparo: conserva también las mañas de 1998, y quien ya lo jugó en PC tiene menos motivos para volver.",
-   "imagen": "https://cdn2.steamgriddb.com/grid/7703de3826577efd144f0367e82f3103.jpg",
-   "gamepass": false,
-   "psplus": false,
-   "alta": "2026-07-31",
-   "url": "https://lanzamientos.lat/juegos/thief-the-dark-project-remastered",
-   "noticias": [
-    {
-     "fecha": "2026-12-03",
-     "titulo": "89 EN METACRITIC",
-     "texto": "Es el mejor puntaje del día. Las diez reseñas, de la versión de PC, van de 78 a 100: Eurogamer le pone 100 y lo llama la edición definitiva de un sigilo todavía insuperable, y PC Gamer celebra la expansión nueva. Sale hoy en PS5, PS4, Xbox y Switch."
-    },
-    {
-     "fecha": "2026-11-03",
-     "titulo": "SALE EL 3 DE DICIEMBRE",
-     "texto": "Nightdive y Atari le pusieron fecha a la remasterización. La PS Store y la tienda de Xbox ya la confirman."
-    }
-   ]
-  },
-  {
-   "id": "fall-up",
-   "titulo": "FALL UP",
-   "fecha": "2026-12-03",
-   "plataformas": [
-    "PS5",
-    "XBOX"
-   ],
-   "genero": [
-    "PLATAFORMA",
-    "AVENTURA",
-    "PUZZLE",
-    "INDIE"
-   ],
-   "desarrollador": "UNICELLULAR GAMES",
-   "descripcion": "Un plataformas donde el personaje es un robot al que le instalaron un módulo equivocado: Labi tiene las piernas más cortas y más potentes de toda la fábrica, y se dispara como una bala de cañón. Todo el juego sale de ahí — pisotear enemigos desde el aire, rebotar contra las paredes y encadenar saltos para encontrar la ruta buena. Más adelante aparece una bola que se puede tirar para teletransportarse adonde caiga, y el asunto pasa a ser tanto de planear como de reflejos.",
-   "trailer": "https://youtube.com/embed/nI4grkd3v_E",
-   "metacritic": null,
-   "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1835670/library_600x900.jpg",
-   "gamepass": false,
-   "psplus": false,
-   "alta": "2026-09-03",
-   "url": "https://lanzamientos.lat/juegos/fall-up"
-  },
-  {
-   "id": "freestyle-football-2",
-   "titulo": "FREESTYLE FOOTBALL 2",
-   "fecha": "2026-12-03",
-   "plataformas": [
-    "PS5",
-    "XBOX"
-   ],
-   "genero": [
-    "DEPORTES",
-    "MULTIJUGADOR",
-    "ARCADE"
-   ],
-   "desarrollador": "WOORE",
-   "descripcion": "Fútbol online de cinco contra cinco, con jugadas de lucimiento y personajes con habilidades propias. Cada posición tiene su rol, y el equipo puede salir a presionar con una formación ofensiva o esperar atrás y salir de contra. Las canchas van del centro de una ciudad a lugares famosos del mundo, y cada gol se festeja con una celebración propia. Hay que comprarlo y además tiene compras dentro del juego.",
-   "trailer": "https://youtube.com/embed/EC2ahOJNTGc",
-   "metacritic": null,
-   "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4004820/405c9ccbef4224fa52954a7062f0ce0ff46ef95c/library_capsule_2x.jpg",
-   "gamepass": true,
-   "psplus": false,
-   "alta": "2026-10-14",
-   "url": "https://lanzamientos.lat/juegos/freestyle-football-2",
-   "noticias": [
-    {
-     "fecha": "2026-11-27",
-     "titulo": "ENTRA A GAME PASS EL DÍA QUE SALE",
-     "texto": "Xbox confirmó que FreeStyle Football 2 se suma a Game Pass el 3 de diciembre, el mismo día que sale."
-    },
-    {
-     "fecha": "2026-10-14",
-     "titulo": "SALE EL 3 DE DICIEMBRE",
-     "texto": "Joycity lo puso en preventa en PS5, Xbox Series y PC. Las ediciones Deluxe y Ultimate se pueden jugar desde el 30 de noviembre."
-    }
-   ]
-  },
-  {
-   "id": "remothered-red-nuns-legacy-switch-2",
-   "titulo": "REMOTHERED: RED NUN'S LEGACY",
-   "fecha": "2026-12-03",
-   "relanzamiento": "En PS5, Xbox y PC sale el 27 de octubre — esta fecha corresponde a la edición de Switch 2",
-   "plataformas": [
-    "SWITCH2"
-   ],
-   "genero": [
-    "TERROR",
-    "AVENTURA",
-    "ACCION"
-   ],
-   "desarrollador": "STORMIND GAMES",
-   "descripcion": "La versión de Switch 2 llega cinco semanas después que en PS5, Xbox y PC. Es un survival horror en tercera persona con espíritu clásico y controles modernos: la búsqueda de una hija secuestrada lleva a un convento siciliano, cuna del mito de la Monja Roja, donde hay que esconderse y escapar de los acechadores, resolver acertijos para avanzar y usar la hipnosis para ver recuerdos olvidados y caminos ocultos.",
-   "trailer": "https://youtube.com/embed/PEBcT6E6u6c",
-   "metacritic": null,
-   "imagen": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/cobrbr.jpg",
-   "gamepass": false,
-   "psplus": false,
-   "alta": "2026-10-22",
-   "url": "https://lanzamientos.lat/juegos/remothered-red-nuns-legacy-switch-2",
-   "noticias": [
-    {
-     "fecha": "2026-10-22",
-     "titulo": "LA VERSIÓN DE SWITCH 2 SALE EL 3 DE DICIEMBRE",
-     "texto": "La eShop tiene la versión de Switch 2 para el 3 de diciembre, cinco semanas después que en PS5 y Xbox."
-    }
-   ]
-  },
-  {
-   "id": "the-dark-queen-of-mortholme",
-   "titulo": "THE DARK QUEEN OF MORTHOLME",
-   "fecha": "2026-12-03",
-   "relanzamiento": "En PC desde agosto de 2025",
-   "duracion": "≈ 0,5 h (historia) · 1,1 h (completo)",
-   "plataformas": [
-    "PS5",
-    "XBOX",
-    "SWITCH"
-   ],
-   "genero": [
-    "ACCION",
-    "AVENTURA",
-    "INDIE"
-   ],
-   "desarrollador": "MOSU",
-   "descripcion": "Una aventura de acción de desplazamiento lateral en la que se juega como la jefa final: la Reina Oscura de Mortholme, de un poder sin rival. Un héroe invade su castillo y lo aplasta sin esfuerzo, pero vuelve una y otra vez. Es un juego corto sobre un vínculo inusual, los puntos de vista y la belleza del cambio.",
-   "trailer": "https://youtube.com/embed/qOuyZcc86WU",
-   "metacritic": null,
-   "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3587610/7ff38bdfb57cb5cf90d233ccda91e614b30318e5/library_capsule_2x.jpg",
-   "gamepass": false,
-   "psplus": false,
-   "alta": "2026-10-30",
-   "url": "https://lanzamientos.lat/juegos/the-dark-queen-of-mortholme",
-   "noticias": [
-    {
-     "fecha": "2026-10-30",
-     "titulo": "LLEGA A CONSOLAS EL 3 DE DICIEMBRE",
-     "texto": "Rhine Games lo lanza el 3 de diciembre en PS5, Xbox Series y Switch, con descuento la primera semana."
-    }
-   ]
-  },
-  {
-   "id": "waltz-and-jam",
-   "titulo": "WALTZ AND JAM",
-   "fecha": "2026-12-03",
-   "plataformas": [
-    "PS5",
-    "SWITCH2"
-   ],
-   "genero": [
-    "PLATAFORMA",
-    "AVENTURA",
-    "PUZZLE"
-   ],
-   "desarrollador": "FLYWAY GAMES",
-   "descripcion": "Un plataformas de acción y aventura en el más allá, con Waltz, un alma de buen corazón, y Jam, un perro que cambia de forma. Los siete pecados capitales se convierten en siete mundos con aspecto de libro de cuentos pintado a mano, desde un restaurante caótico hasta un desierto que parece un mar, con puzles metidos en el escenario y jefes enormes. El objetivo es completar el boleto para entrar a Uptown. Lo publica KRAFTON.",
-   "trailer": "https://youtube.com/embed/Dq71PsfFrK4",
-   "metacritic": 82,
-   "metacriticUsuarios": null,
-   "critica": "El puntaje y las reseñas son de la versión de PC. Lo describen como una aventura de acción encantadora y muy linda de ver sobre un chico y su perro en un más allá armado con los siete pecados capitales, con jefes accesibles pero exigentes. Los reparos: un avance algo lento, desafíos repetidos, controles torpes y, para algunos, una historia y unos personajes que no dejan huella.",
-   "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2686570/d8a9dd6859581b42610f16aa076cc502b9df916f/library_capsule_2x.jpg",
-   "gamepass": false,
-   "psplus": false,
-   "alta": "2026-11-05",
-   "url": "https://lanzamientos.lat/juegos/waltz-and-jam",
-   "noticias": [
-    {
-     "fecha": "2026-12-03",
-     "titulo": "82 EN METACRITIC",
-     "texto": "Son sólo cinco reseñas, de la versión de PC, y van de 71 a 95: CGMagazine dice que no lo pudo soltar, mientras This Is Game marca controles torpes y una dificultad despareja. Sale hoy en PS5 y Switch 2."
-    },
-    {
-     "fecha": "2026-11-05",
-     "titulo": "SALE EL 3 DE DICIEMBRE",
-     "texto": "PlayStation y Nintendo publicaron el tráiler con la fecha para PS5 y Switch 2, y la eShop ya lo tiene para el 3. La ficha de la PS Store tiene el día pero todavía no dice qué consola."
-    }
-   ]
-  },
-  {
-   "id": "thysiastery",
-   "titulo": "THYSIASTERY",
-   "fecha": "2026-12-03",
-   "relanzamiento": "En PC desde marzo de 2026",
-   "plataformas": [
-    "PS5",
-    "XBOX",
-    "PS4",
-    "SWITCH"
-   ],
-   "genero": [
-    "RPG",
-    "ROGUELIKE",
-    "POR TURNOS",
-    "RETRO"
-   ],
-   "desarrollador": "DIRGA",
-   "descripcion": "Un dungeon crawler por turnos con alma de roguelike clásico y gráficos de estilo retro. Se maneja un grupo de portadores de la Marca, arrastrados a un Laberinto enorme y misterioso del que hay que encontrar la salida. Mientras se baja, se rescatan y se suman personajes que enseñan habilidades a los demás, y aparecen bosques enterrados y ciudades sumergidas. Tiene muerte permanente, zonas generadas al azar y personajes aleatorios, y el combate premia aprovechar el azar y las debilidades del enemigo.",
-   "trailer": "https://youtube.com/embed/QF-LO21m7fo",
-   "metacritic": null,
-   "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3140180/326a707dea3c67ec9d6fca5f01c8311c32720b70/library_capsule_2x.jpg",
-   "gamepass": false,
-   "psplus": false,
-   "alta": "2026-11-19",
-   "url": "https://lanzamientos.lat/juegos/thysiastery",
-   "noticias": [
-    {
-     "fecha": "2026-11-19",
-     "titulo": "LLEGA A CONSOLAS EL 3 DE DICIEMBRE",
-     "texto": "DIRGA anunció las versiones de PS5, Xbox Series, PS4, Xbox One y Switch para el 3 de diciembre. La tienda de Xbox y la eShop de América ya tienen el día; en PC salió en marzo."
-    }
-   ]
-  },
-  {
-   "id": "rayman-origins-enhanced-edition",
-   "titulo": "RAYMAN ORIGINS: ENHANCED EDITION",
-   "fecha": "2026-12-03",
-   "relanzamiento": "Remasterización del original de 2011",
-   "plataformas": [
-    "XBOX",
-    "SWITCH2"
-   ],
-   "genero": [
-    "PLATAFORMA",
-    "COOP"
-   ],
-   "desarrollador": "UBISOFT",
-   "descripcion": "La remasterización del plataformas 2D de 2011 con el que volvió Rayman. Los Darktoons invaden el Claro de los Sueños y el Consejo de las Hadas convoca a Rayman para salvarlo, a lo largo de más de 60 niveles dibujados a mano que se juegan solo o de a cuatro en cooperativo. Ahora corre a 4K y 60 cuadros por segundo, con mejoras de comodidad y coleccionables nuevos. Viene incluido en cualquier edición de Rayman Legends Retold, que sale el mismo día, y también se vende por separado.",
-   "trailer": "https://youtube.com/embed/qresYv8AuzI",
-   "metacritic": null,
-   "imagen": "https://store-images.s-microsoft.com/image/apps.30166.14235737447858279.df56875e-0fb3-4b0a-9c89-69a8ca9cdbad.0025d212-7481-48bb-bbbe-662bc9dc2ef4",
-   "gamepass": false,
-   "psplus": false,
-   "alta": "2026-11-27",
-   "url": "https://lanzamientos.lat/juegos/rayman-origins-enhanced-edition",
-   "noticias": [
-    {
-     "fecha": "2026-11-27",
-     "titulo": "SALE EL 3 DE DICIEMBRE, JUNTO CON LEGENDS RETOLD",
-     "texto": "Ubisoft lo lanza el mismo día que Rayman Legends Retold, que lo trae de regalo. La tienda de Xbox y la eShop ya lo tienen por separado; la PS Store de Estados Unidos todavía no lo lista solo."
-    }
-   ]
-  },
-  {
-   "id": "arcade-archives-2-tecmo-cup",
-   "titulo": "ARCADE ARCHIVES 2: TECMO CUP",
-   "fecha": "2026-12-03",
-   "relanzamiento": "Arcade de 1986",
-   "plataformas": [
-    "PS5",
-    "PS4",
-    "XBOX",
-    "SWITCH2"
-   ],
-   "genero": [
-    "DEPORTES",
-    "ARCADE",
-    "RETRO"
-   ],
-   "desarrollador": "HAMSTER",
-   "descripcion": "La reedición del fútbol de Tecmo de 1986, que en los salones llamaba la atención por su gabinete y sus controles poco comunes. Hay que ganar siete partidos seguidos para llevarse el campeonato, y contra otra persona es el doble de divertido. Trae las opciones de siempre de la serie, como dificultad, modos de pantalla, rebobinar y tablas de puntaje en línea, y la versión de Arcade Archives 2 suma un modo contrarreloj.",
-   "trailer": "https://youtube.com/embed/KEErJywu9QI",
-   "metacritic": null,
-   "imagen": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2407/08382b475b06b6974f4ae3a33829b993ece69d54f1df8287.jpg",
-   "gamepass": false,
-   "psplus": false,
-   "alta": "2026-12-03",
-   "url": "https://lanzamientos.lat/juegos/arcade-archives-2-tecmo-cup",
-   "noticias": [
-    {
-     "fecha": "2026-12-03",
-     "titulo": "SALIÓ HOY",
-     "texto": "HAMSTER lo sumó a Arcade Archives 2 en PS5, Xbox Series y Switch 2, y la edición clásica de Arcade Archives salió el mismo día en PS4. La eShop todavía no lo lista."
-    }
-   ]
-  },
-  {
-   "id": "console-archives-heavy-barrel",
-   "titulo": "CONSOLE ARCHIVES: HEAVY BARREL",
-   "fecha": "2026-12-03",
-   "relanzamiento": "Versión de NES de 1990",
-   "plataformas": [
-    "PS5",
-    "SWITCH2"
-   ],
-   "genero": [
-    "ACCION",
-    "SHOOTER",
-    "RETRO"
-   ],
-   "desarrollador": "HAMSTER",
-   "descripcion": "La reedición de la versión de consola de 8 bits de HEAVY BARREL, de Data East, de 1990. Un agente de operaciones especiales se abre paso entre soldados enemigos para descubrir el secreto del HEAVY BARREL, el arma definitiva que habría terminado una sociedad secreta que quiere dominar el mundo. Las armas y objetos que se juntan en el camino dan ventaja en los combates. El juego está en inglés, como el original, y los menús y el manual están en español.",
-   "trailer": "https://youtube.com/embed/Ylc7Ikdx2Mk",
-   "metacritic": null,
-   "imagen": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2408/5557116044eba455d57a4b89b857725c4a20f7b2dbf56577.jpg",
-   "gamepass": false,
-   "psplus": false,
-   "alta": "2026-12-03",
-   "url": "https://lanzamientos.lat/juegos/console-archives-heavy-barrel",
-   "noticias": [
-    {
-     "fecha": "2026-12-03",
-     "titulo": "SALIÓ HOY",
-     "texto": "HAMSTER lo sumó a Console Archives en PS5 y Switch 2. La eShop todavía no lo lista."
-    }
-   ]
-  },
-  {
-   "id": "monster-hunter-wilds-switch-2",
-   "titulo": "MONSTER HUNTER WILDS",
-   "relanzamiento": "En PS5, Xbox y PC desde febrero de 2025 — esta fecha corresponde a la edición de Switch 2",
-   "duracion": "≈ 18 h (historia) · 115 h (completo)",
-   "fecha": "2026-12-04",
-   "plataformas": [
-    "SWITCH2"
-   ],
-   "genero": [
-    "ACCION",
-    "RPG",
-    "COOP"
-   ],
-   "desarrollador": "CAPCOM CO., LTD.",
-   "descripcion": "El Monster Hunter de 2025 llega a Switch 2. Lo que lo separa de los anteriores es que el mundo cambia solo: las tormentas y las estaciones alteran el terreno y el comportamiento de los monstruos en medio de la cacería. Se juega en cooperativo de hasta cuatro y el ciclo de siempre sigue intacto — cazar, hacerse el equipo con lo que dejó el monstruo, cazar algo más grande.",
-   "trailer": "https://youtube.com/embed/4vEnGRYRFS4",
-   "metacritic": null,
-   "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2246340/library_600x900.jpg",
-   "gamepass": false,
-   "psplus": false,
-   "alta": "2026-09-09",
-   "url": "https://lanzamientos.lat/juegos/monster-hunter-wilds-switch-2",
-   "noticias": [
-    {
-     "fecha": "2026-10-15",
-     "titulo": "DEMO DEL PRÓLOGO EN SWITCH 2 EL 19 DE OCTUBRE",
-     "texto": "Capcom anunció que la demo del prólogo, que ya estaba en PS5, Xbox y PC, llega a Switch 2 el 19 de octubre."
-    }
-   ]
-  },
-  {
-   "id": "a-game-about-digging-a-hole-together",
-   "titulo": "A GAME ABOUT DIGGING A HOLE TOGETHER",
-   "fecha": "2026-12-04",
-   "plataformas": [
-    "XBOX"
-   ],
-   "genero": [
-    "SIMULACION",
-    "COOP",
-    "INDIE"
-   ],
-   "desarrollador": "MI'PU'MI GAMES",
-   "descripcion": "La secuela de A Game About Digging a Hole, el juego minimalista de cavar un pozo en la playa, ahora con amigos. Se cava, se juntan y venden los recursos que aparecen, se mejora el equipo y se sigue bajando en busca de un tesoro prometido enterrado bajo la arena. Mantiene la fórmula del primero y suma lo que más pedían los jugadores: más para cavar y la posibilidad de hacerlo en grupo, aunque se puede jugar solo.",
-   "trailer": "https://youtube.com/embed/zxUD-JFtaNc",
-   "metacritic": null,
-   "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4018610/23f6608b04c474c2657741e2c067979ed74337aa/library_capsule_2x.jpg",
-   "gamepass": true,
-   "psplus": false,
-   "alta": "2026-10-21",
-   "url": "https://lanzamientos.lat/juegos/a-game-about-digging-a-hole-together",
-   "noticias": [
-    {
-     "fecha": "2026-10-21",
-     "titulo": "SALE EL 4 DE DICIEMBRE, CON GAME PASS",
-     "texto": "Se anunció en el ID@Xbox Showcase: llega a Xbox Series y Game Pass el 4 de diciembre. La PS Store también lo tiene para ese día, pero la ficha no dice para qué consola."
-    }
-   ]
-  },
   {
    "id": "mouse-work",
    "titulo": "MOUSE WORK",
@@ -655,6 +55,8 @@
    "descripcion": "La versión de Switch 2 del simulador de granja del estudio indonesio Stairway Games. Se deja la ciudad de Pokyo para empezar de cero en una isla tropical: se cultiva, se crían animales, se decora la granja y se arman relaciones con más de setenta vecinos, con bodas incluidas. Hay que ayudar a revivir el pueblo y limpiar los arrecifes de coral, bucear y visitar el reino de las sirenas, y se puede jugar con amigos. Sale junto con la actualización 1.4, en la que los hijos crecen.",
    "trailer": "https://youtube.com/embed/Z4V4VGgS7_c",
    "metacritic": 82,
+   "metacriticUsuarios": 7.1,
+   "metacriticVotos": 100,
    "critica": "El puntaje y las reseñas son de la versión de PC de 2023. Lo celebran como un simulador de granja muy cuidado y lleno de detalles, una alternativa fresca para los cansados de Stardew Valley, con una isla viva, buenos personajes y muchísimas cosas para hacer. Los reparos: algunas mecánicas son lentas, los primeros días cuestan y no tiene mucha personalidad propia.",
    "metacriticSlug": "coral-island",
    "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1158160/library_600x900_2x.jpg",
@@ -764,6 +166,38 @@
      "fecha": "2026-11-05",
      "titulo": "LLEGA A SWITCH EL 9 DE DICIEMBRE",
      "texto": "La eShop y Nintendo US lo tienen para el 9. También se anunció para PS5, pero la PS Store todavía no tiene la fecha."
+    }
+   ]
+  },
+  {
+   "id": "ninja-baseball-league-man-bases-loaded",
+   "titulo": "NINJA BASEBALL LEAGUE-MAN: BASES LOADED",
+   "fecha": "2026-12-09",
+   "relanzamiento": "Arcade de 1993",
+   "plataformas": [
+    "PS5",
+    "XBOX",
+    "SWITCH2"
+   ],
+   "genero": [
+    "ACCION",
+    "ARCADE",
+    "COOP"
+   ],
+   "desarrollador": "CITY CONNECTION",
+   "descripcion": "La vuelta en alta definición del beat 'em up de Irem de 1993, el de los ninjas beisbolistas, que en Occidente se conoció como Ninja Baseball Bat Man. Enemigos, aliados y hasta los escenarios son de béisbol, y la misión es recuperar la estatua de la pelota de oro robada del Salón de la Fama. Pink, que en el original era un personaje de apoyo, ahora se puede usar, y se juega de a cuatro en cooperativo. Suma un modo arreglado más difícil con niveles nuevos, minijuegos como un derby de jonrones y carreras de autos, y música nueva de Yousuke Yasui que se puede alternar con la original.",
+   "trailer": "https://youtube.com/embed/r-yjbqC14Iw",
+   "metacritic": null,
+   "imagen": "https://image.api.playstation.com/vulcan/ap/rnd/202610/1410/188fb8171ec53ab41f39d551d3b4b91947de4713d9093a68.jpg",
+   "gamepass": false,
+   "psplus": false,
+   "alta": "2026-12-07",
+   "url": "https://lanzamientos.lat/juegos/ninja-baseball-league-man-bases-loaded",
+   "noticias": [
+    {
+     "fecha": "2026-12-07",
+     "titulo": "SALE EL 9 DE DICIEMBRE",
+     "texto": "City Connection lo lanza el 9 de diciembre en PS5, Xbox Series, Switch 2 y PC; en Japón ya es 10. En PS5 y Switch 2 también sale en caja."
     }
    ]
   },
@@ -900,6 +334,67 @@
    ]
   },
   {
+   "id": "schedule-i",
+   "titulo": "SCHEDULE I",
+   "fecha": "2026-12-10",
+   "relanzamiento": "En PC desde marzo de 2025",
+   "plataformas": [
+    "XBOX"
+   ],
+   "genero": [
+    "SIMULACION",
+    "COOP",
+    "INDIE"
+   ],
+   "desarrollador": "TVGS",
+   "descripcion": "El simulador de narcotráfico que se convirtió en uno de los fenómenos de Steam en 2025. Se llega a Hyland Point, una ciudad venida a menos de la costa oeste, sin plata ni contactos, y desde abajo se arma un imperio: cada droga tiene su proceso de producción, se descubren recetas con efectos especiales, se reparte a pie, en patineta o en auto, y después se contratan vendedores y empleados, se compran propiedades y se automatiza toda la cadena. La policía aprieta cada vez más y los carteles rivales no perdonan. Se juega solo o en cooperativo en línea.",
+   "trailer": "https://youtube.com/embed/dUxiQ1qN0rg",
+   "metacritic": null,
+   "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3164500/library_600x900_2x.jpg",
+   "gamepass": true,
+   "psplus": false,
+   "alta": "2026-12-07",
+   "url": "https://lanzamientos.lat/juegos/schedule-i",
+   "noticias": [
+    {
+     "fecha": "2026-12-07",
+     "titulo": "LLEGA A XBOX EL 10 DE DICIEMBRE, DIRECTO A GAME PASS",
+     "texto": "Sale en Xbox Series como versión preliminar, en acceso anticipado igual que en PC, y entra el mismo día a Game Pass Ultimate, Premium y PC Game Pass."
+    }
+   ]
+  },
+  {
+   "id": "path-of-exile-2",
+   "titulo": "PATH OF EXILE 2",
+   "fecha": "2026-12-11",
+   "relanzamiento": "En acceso anticipado desde diciembre de 2024",
+   "plataformas": [
+    "PS5",
+    "XBOX"
+   ],
+   "genero": [
+    "RPG",
+    "ACCION",
+    "COOP"
+   ],
+   "desarrollador": "GRINDING GEAR GAMES",
+   "descripcion": "El RPG de acción gratuito de Grinding Gear Games, secuela de Path of Exile, ambientado años después en el continente de Wraeclast. La versión 1.0 completa la campaña de seis actos, con doce clases, 240 gemas de habilidad, cientos de tipos de equipo, más de cien jefes únicos y un final de juego profundo. Se juega en cooperativo local o en línea, con juego cruzado y progreso compartido entre todas las plataformas.",
+   "trailer": "https://youtube.com/embed/NVLdP41VBfk",
+   "metacritic": null,
+   "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2694490/library_600x900.jpg",
+   "gamepass": false,
+   "psplus": false,
+   "alta": "2026-12-07",
+   "url": "https://lanzamientos.lat/juegos/path-of-exile-2",
+   "noticias": [
+    {
+     "fecha": "2026-12-07",
+     "titulo": "LA VERSIÓN 1.0 SALE EL 11 DE DICIEMBRE",
+     "texto": "Después de dos años en acceso anticipado, sale completo el 11 de diciembre en PS5, Xbox Series y PC, con los actos 5 y 6 que cierran la campaña. Sigue siendo gratis."
+    }
+   ]
+  },
+  {
    "id": "stardust-wish-of-witch",
    "titulo": "STARDUST: WISH OF WITCH",
    "fecha": "2026-12-14",
@@ -963,6 +458,38 @@
      "fecha": "2026-11-01",
      "titulo": "SALE EL 14 DE DICIEMBRE",
      "texto": "Elementa anunció la salida mundial para el 14 de diciembre en PS5, PC y celulares. Es gratuito."
+    }
+   ]
+  },
+  {
+   "id": "sanitarium-enhanced",
+   "titulo": "SANITARIUM ENHANCED",
+   "fecha": "2026-12-15",
+   "relanzamiento": "Original de PC de 1998",
+   "plataformas": [
+    "PS5",
+    "PS4",
+    "XBOX"
+   ],
+   "genero": [
+    "AVENTURA",
+    "HORROR",
+    "POINT AND CLICK"
+   ],
+   "desarrollador": "QUBYTE INTERACTIVE",
+   "descripcion": "La versión mejorada de Sanitarium, la aventura gráfica de terror psicológico de DreamForge que en 1998 fue elegida aventura del año. Un hombre despierta desfigurado y sin memoria en un manicomio en ruinas, y escapar de la celda es apenas el comienzo: cada capítulo lo hunde en un mundo de pesadilla, de un pueblo de chicos deformes a un circo de lo grotesco, mientras arma la verdad sobre quién es. Por primera vez se juega con control, en pantalla ancha, con un modo de pistas opcional, errores viejos corregidos y una galería con material inédito del equipo original.",
+   "trailer": "https://youtube.com/embed/LZBrSuQNEBU",
+   "metacritic": null,
+   "imagen": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0402/8d4e3e2c0dd632329d473c3b471797d93c8ac5111886088e.jpg",
+   "gamepass": false,
+   "psplus": false,
+   "alta": "2026-12-07",
+   "url": "https://lanzamientos.lat/juegos/sanitarium-enhanced",
+   "noticias": [
+    {
+     "fecha": "2026-12-07",
+     "titulo": "SALE EL 15 DE DICIEMBRE",
+     "texto": "Ziggurat Interactive le puso fecha: 15 de diciembre en PS5, PS4, Xbox Series y PC. En Switch sale poco después, todavía sin día."
     }
    ]
   },

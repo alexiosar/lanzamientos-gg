@@ -322,7 +322,7 @@ const SUSCRIPCIONES = [
   {
     servicio: "gamepass",
     mes: "2026-12",
-    intro: "Game Pass cierra el año con estrenos del primer día: Hela: of Mice & Magic el 1, FreeStyle Football 2 el 3 y A Game About Digging A Hole Together el 4. Además, The Outer Worlds 2 suma Premium el 2, The Grinch 2 y The Precinct entran el 8, Schedule I llega por primera vez a Xbox el 10 y Doki Doki Literature Club Plus! entra el 15.",
+    intro: "Game Pass cierra el año con estrenos del primer día: Hela: of Mice & Magic el 1, FreeStyle Football 2 el 3 y A Game About Digging A Hole Together el 4. Además, The Outer Worlds 2 suma Premium el 2, ARC Raiders entra el 3, The Grinch 2 y The Precinct entran el 8, Schedule I llega por primera vez a Xbox el 10 y Doki Doki Literature Club Plus! entra el 15.",
     tandas: [
       {
         nombre: "PRIMERA TANDA DE DICIEMBRE",
@@ -399,6 +399,14 @@ const SUSCRIPCIONES = [
             imagen: "https://store-images.s-microsoft.com/image/apps.39581.13862545416472195.f9ea3a7d-9298-4be1-a93a-ff6bb4f323f3.92ae24fd-d51f-4006-8fc5-014b53253345?w=600&h=900&format=jpg"
           },
           {
+            titulo: "ARC Raiders",
+            id: null,
+            plataformas: ["XBOX"],
+            entra: "2026-12-03",
+            texto: "El shooter de extracción en tercera persona de Embark Studios: máquinas llamadas ARC dominan la superficie y hay que salir a buscar recursos, pelear contra ellas y contra otros jugadores, y volver con el botín, solo o en equipo. Entra a Ultimate, Premium y PC Game Pass, con Play Anywhere.",
+            imagen: "https://store-images.s-microsoft.com/image/apps.24046.13550041517005289.162a8df2-02cb-474f-8bc8-1eb52f8c5b26.5d411d7a-0d08-43d0-bb5d-84d1957f2cec?w=600&h=900&format=jpg"
+          },
+          {
             titulo: "There Are No Ghosts at the Grand",
             id: null,
             plataformas: ["PC"],
@@ -408,11 +416,9 @@ const SUSCRIPCIONES = [
           },
           {
             titulo: "Schedule I",
-            id: null,
+            id: "schedule-i",
             plataformas: ["XBOX"],
-            entra: "2026-12-10",
-            texto: "El éxito de PC llega a Xbox Series: un vendedor de poca monta arma su imperio de drogas desde cero en Hyland Point, entre la policía y los carteles. Entra a Ultimate, Premium y PC Game Pass.",
-            imagen: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3164500/library_600x900_2x.jpg"
+            entra: "2026-12-10"
           },
           {
             titulo: "Doki Doki Literature Club Plus!",
