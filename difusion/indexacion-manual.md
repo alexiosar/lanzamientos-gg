@@ -62,12 +62,12 @@ Silver Palace, Dark Heresy, Hard West 2 y Hozy.
 
 Fichas nuevas de juegos que salen en las próximas semanas, de más grande a más chica, y una con nota nueva.
 
-- [ ] https://lanzamientos.lat/juegos/path-of-exile-2 (nueva, 11/12)
-- [ ] https://lanzamientos.lat/juegos/schedule-i (nueva, 10/12, Game Pass)
-- [ ] https://lanzamientos.lat/juegos/ninja-baseball-league-man-bases-loaded (nueva, 9/12)
-- [ ] https://lanzamientos.lat/juegos/sanitarium-enhanced (nueva, 15/12)
-- [ ] https://lanzamientos.lat/juegos/kitaria-fables-2 (nueva, 22/4/2027)
-- [ ] https://lanzamientos.lat/juegos/edge-of-memories (salió el 3, 46)
+- [x] https://lanzamientos.lat/juegos/path-of-exile-2 (nueva, 11/12) (07/12)
+- [x] https://lanzamientos.lat/juegos/schedule-i (nueva, 10/12, Game Pass) (07/12)
+- [x] https://lanzamientos.lat/juegos/ninja-baseball-league-man-bases-loaded (nueva, 9/12) (07/12)
+- [x] https://lanzamientos.lat/juegos/sanitarium-enhanced (nueva, 15/12) (07/12)
+- [x] https://lanzamientos.lat/juegos/kitaria-fables-2 (nueva, 22/4/2027) (07/12)
+- [x] https://lanzamientos.lat/juegos/edge-of-memories (salió el 3, 46) (07/12)
 
 ## 03/12
 
