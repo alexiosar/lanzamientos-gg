@@ -6,7 +6,7 @@
     <atom:link href="https://lanzamientos.lat/rss.xml" rel="self" type="application/rss+xml"/>
     <description>Novedades del calendario de lanzamientos de videojuegos en español: debuts, puntajes, retrasos y anuncios para PS5, PS4, Xbox, Switch y Switch 2.</description>
     <language>es</language>
-    <lastBuildDate>Tue, 08 Dec 2026 13:47:36 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 14:22:59 +0000</lastBuildDate>
     <item>
       <title>ONIMUSHA: WAY OF THE SWORD: SUPERA LOS DOS MILLONES DE COPIAS</title>
       <link>https://lanzamientos.lat/juegos/onimusha-way-of-the-sword</link>
@@ -15,11 +15,39 @@
       <description>Pasó los dos millones de unidades vendidas, tres meses después de salir el 4 de septiembre. El primer día había vendido un millón. Ya está cerca de Onimusha 2, de 2002, el más vendido de la saga. — ONIMUSHA: WAY OF THE SWORD para SWITCH 2 / PS5 / XBOX.</description>
     </item>
     <item>
+      <title>FATE/EXTRA RECORD: TAMBIÉN SALE EN SWITCH Y SWITCH 2</title>
+      <link>https://lanzamientos.lat/juegos/fate-extra-record</link>
+      <guid isPermaLink="false">fate-extra-record-2026-12-08</guid>
+      <pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
+      <description>La eShop lo tiene para el 28 de enero en Switch y en Switch 2, el mismo día que en PS5 y PS4. — FATE/EXTRA RECORD para PS5 / PS4 / SWITCH 2 / SWITCH.</description>
+    </item>
+    <item>
+      <title>SPYDER: AGENT 8: TAMBIÉN SALE EN SWITCH Y SWITCH 2</title>
+      <link>https://lanzamientos.lat/juegos/spyder-agent-8</link>
+      <guid isPermaLink="false">spyder-agent-8-2026-12-08</guid>
+      <pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
+      <description>La eShop lo tiene para el 11 de febrero en Switch y en Switch 2, el mismo día que en PS5 y Xbox. — SPYDER: AGENT 8 para PS5 / XBOX / SWITCH 2 / SWITCH.</description>
+    </item>
+    <item>
       <title>GUNS OF ESCHATON: SALE CON 77 EN METACRITIC</title>
       <link>https://lanzamientos.lat/juegos/guns-of-eschaton</link>
       <guid isPermaLink="false">guns-of-eschaton-2026-12-08</guid>
       <pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
       <description>Las primeras doce reseñas, todas de PC, lo dejan con 77. PC Gamer le pone 82 y TheSixthAxis lo llama el mejor soulslike del año; los que le bajan el puntaje apuntan a los errores técnicos y a una dificultad que a veces frustra más de lo que entusiasma. — GUNS OF ESCHATON para PS5 / XBOX.</description>
+    </item>
+    <item>
+      <title>ARMATUS: SALE EL 7 DE ENERO</title>
+      <link>https://lanzamientos.lat/juegos/armatus</link>
+      <guid isPermaLink="false">armatus-2026-12-08</guid>
+      <pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
+      <description>La PS Store y la eShop lo tienen para el 7 de enero de 2027 en PS5 y Switch 2. También sale en Xbox Series, que todavía no tiene día. — ARMATUS para PS5 / SWITCH 2.</description>
+    </item>
+    <item>
+      <title>NUBBY'S NUMBER FACTORY: LLEGA A CONSOLAS EL 14 DE ENERO</title>
+      <link>https://lanzamientos.lat/juegos/nubbys-number-factory</link>
+      <guid isPermaLink="false">nubbys-number-factory-2026-12-08</guid>
+      <pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
+      <description>La tienda de Xbox y la eShop lo tienen para el 14 de enero de 2027. También va a salir en PS5, todavía sin fecha. — NUBBY'S NUMBER FACTORY para XBOX / SWITCH.</description>
     </item>
     <item>
       <title>FIRE EMBLEM: FORTUNE'S WEAVE: LA SEGUNDA TANDA DEL PASE DE EXPANSIÓN SALE EL 16 DE DICIEMBRE</title>
@@ -131,7 +159,7 @@
       <link>https://lanzamientos.lat/juegos/aeterna-lucis</link>
       <guid isPermaLink="false">aeterna-lucis-2026-12-03</guid>
       <pubDate>Thu, 03 Dec 2026 12:00:00 +0000</pubDate>
-      <description>Las nueve reseñas, de la versión de PS5, van de 70 a 91, y GameBlast lo llama el mejor metroidvania de 2026. IGN Italia destaca que deja atrás los excesos castigadores del primero sin perder el desafío. Sale hoy en PS5, Xbox, Switch y Switch 2. — AETERNA LUCIS para SWITCH 2 / PS5 / XBOX / SWITCH.</description>
+      <description>Las nueve reseñas, de la versión de PS5, van de 70 a 91, y GameBlast lo llama el mejor metroidvania de 2026. IGN Italia destaca que deja atrás los excesos castigadores del primero sin perder el desafío. Sale hoy en PS5, Xbox y Switch 2. — AETERNA LUCIS para SWITCH 2 / PS5 / XBOX.</description>
     </item>
     <item>
       <title>THIEF: THE DARK PROJECT REMASTERED: 89 EN METACRITIC</title>
@@ -262,34 +290,6 @@ El juego se había anunciado en 2022 como una aventura de acción en tercera per
       <description>Xbox anunció la primera tanda de diciembre, que también es la última del año. Hoy entran The Outlast Trials y Hela: of Mice &amp; Magic, de estreno; el 2, Crashout Crew, inKonbini y The Outer Worlds 2, que suma Premium; el 3 y el 4, FreeStyle Football 2 y A Game About Digging A Hole Together, los dos el día que salen. El 8 llegan The Grinch 2 y The Precinct, el 10 Schedule I, por primera vez en Xbox, y el 15 Doki Doki Literature Club Plus! y Luna Abyss.
 
 El 17 se suma contenido descargable de Bethesda por sus 40 años, como Starfield: Shattered Space. El 15 se van For The King II, Lost Records: Bloom &amp; Rage y Monster Sanctuary, entre otros.</description>
-    </item>
-    <item>
-      <title>RAYMAN LEGENDS RETOLD: TRAE GRATIS RAYMAN ORIGINS: ENHANCED EDITION</title>
-      <link>https://lanzamientos.lat/juegos/rayman-legends-retold</link>
-      <guid isPermaLink="false">rayman-legends-retold-2026-11-27</guid>
-      <pubDate>Fri, 27 Nov 2026 12:00:00 +0000</pubDate>
-      <description>Cualquier edición de Legends Retold incluye Rayman Origins: Enhanced Edition, la remasterización del juego de 2011 a 4K y 60 cuadros por segundo, con mejoras de comodidad y coleccionables nuevos. También se vende por separado y sale el mismo 3 de diciembre. — RAYMAN LEGENDS RETOLD para XBOX / SWITCH 2 / PS5.</description>
-    </item>
-    <item>
-      <title>DRAGON QUEST MONSTERS: EL REINO MARCHITO: TAMBIÉN SALE EN XBOX</title>
-      <link>https://lanzamientos.lat/juegos/dragon-quest-monsters-the-withered-world</link>
-      <guid isPermaLink="false">dragon-quest-monsters-the-withered-world-2026-11-27</guid>
-      <pubDate>Fri, 27 Nov 2026 12:00:00 +0000</pubDate>
-      <description>Xbox lo incluyó entre los lanzamientos de la semana que viene: sale el mismo 3 de diciembre en Xbox Series, con Xbox Play Anywhere. Hasta ahora estaba anunciado para Switch 2, Switch y PS5. — DRAGON QUEST MONSTERS: EL REINO MARCHITO para SWITCH 2 / SWITCH / PS5 / XBOX.</description>
-    </item>
-    <item>
-      <title>AETERNA LUCIS: SALE EL 3 DE DICIEMBRE</title>
-      <link>https://lanzamientos.lat/juegos/aeterna-lucis</link>
-      <guid isPermaLink="false">aeterna-lucis-2026-11-27</guid>
-      <pubDate>Fri, 27 Nov 2026 12:00:00 +0000</pubDate>
-      <description>Aeternum Game Studios le puso día: sale el 3 de diciembre. Hasta ahora sólo se sabía que llegaba en el último trimestre del año. La PS Store, la eShop y la tienda de Xbox ya lo tienen. — AETERNA LUCIS para SWITCH 2 / PS5 / XBOX / SWITCH.</description>
-    </item>
-    <item>
-      <title>FREESTYLE FOOTBALL 2: ENTRA A GAME PASS EL DÍA QUE SALE</title>
-      <link>https://lanzamientos.lat/juegos/freestyle-football-2</link>
-      <guid isPermaLink="false">freestyle-football-2-2026-11-27</guid>
-      <pubDate>Fri, 27 Nov 2026 12:00:00 +0000</pubDate>
-      <description>Xbox confirmó que FreeStyle Football 2 se suma a Game Pass el 3 de diciembre, el mismo día que sale. — FREESTYLE FOOTBALL 2 para PS5 / XBOX.</description>
     </item>
   </channel>
 </rss>

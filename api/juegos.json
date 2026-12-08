@@ -2,10 +2,10 @@
  "sitio": "LANZAMIENTOS.LAT",
  "descripcion": "Calendario de lanzamientos de videojuegos en español para PS5, PS4, Xbox, Switch y Switch 2.",
  "url": "https://lanzamientos.lat",
- "generado": "2026-12-08T13:47:36+00:00",
+ "generado": "2026-12-08T14:22:59+00:00",
  "licencia": "Uso libre citando la fuente con un enlace a lanzamientos.lat",
  "contacto": "contacto@lanzamientos.lat",
- "total": 692,
+ "total": 700,
  "juegos": [
   {
    "id": "the-necromancers-tale",
@@ -10303,8 +10303,7 @@
    "plataformas": [
     "SWITCH2",
     "PS5",
-    "XBOX",
-    "SWITCH"
+    "XBOX"
    ],
    "genero": [
     "ACCION",
@@ -10329,7 +10328,7 @@
     {
      "fecha": "2026-12-03",
      "titulo": "81 EN METACRITIC",
-     "texto": "Las nueve reseñas, de la versión de PS5, van de 70 a 91, y GameBlast lo llama el mejor metroidvania de 2026. IGN Italia destaca que deja atrás los excesos castigadores del primero sin perder el desafío. Sale hoy en PS5, Xbox, Switch y Switch 2."
+     "texto": "Las nueve reseñas, de la versión de PS5, van de 70 a 91, y GameBlast lo llama el mejor metroidvania de 2026. IGN Italia destaca que deja atrás los excesos castigadores del primero sin perder el desafío. Sale hoy en PS5, Xbox y Switch 2."
     },
     {
      "fecha": "2026-11-27",
@@ -12109,6 +12108,7 @@
    "id": "muchi-muchi-pork-pinksweets-boosted",
    "titulo": "MUCHI MUCHI PORK! & PINKSWEETS BOOSTED",
    "relanzamiento": "Originales de recreativa de Cave (2007)",
+   "duracion": "≈ 0,9 h (historia)",
    "fecha": "2026-10-01",
    "plataformas": [
     "SWITCH",
@@ -14408,7 +14408,9 @@
    "fecha": "2027-01-28",
    "plataformas": [
     "PS5",
-    "PS4"
+    "PS4",
+    "SWITCH2",
+    "SWITCH"
    ],
    "genero": [
     "RPG",
@@ -14423,7 +14425,14 @@
    "gamepass": false,
    "psplus": false,
    "alta": "2026-09-09",
-   "url": "https://lanzamientos.lat/juegos/fate-extra-record"
+   "url": "https://lanzamientos.lat/juegos/fate-extra-record",
+   "noticias": [
+    {
+     "fecha": "2026-12-08",
+     "titulo": "TAMBIÉN SALE EN SWITCH Y SWITCH 2",
+     "texto": "La eShop lo tiene para el 28 de enero en Switch y en Switch 2, el mismo día que en PS5 y PS4."
+    }
+   ]
   },
   {
    "id": "metro-2039",
@@ -16777,7 +16786,9 @@
    "fecha": "2027-02-11",
    "plataformas": [
     "PS5",
-    "XBOX"
+    "XBOX",
+    "SWITCH2",
+    "SWITCH"
    ],
    "genero": [
     "AVENTURA",
@@ -16793,6 +16804,11 @@
    "alta": "2026-10-08",
    "url": "https://lanzamientos.lat/juegos/spyder-agent-8",
    "noticias": [
+    {
+     "fecha": "2026-12-08",
+     "titulo": "TAMBIÉN SALE EN SWITCH Y SWITCH 2",
+     "texto": "La eShop lo tiene para el 11 de febrero en Switch y en Switch 2, el mismo día que en PS5 y Xbox."
+    },
     {
      "fecha": "2026-10-08",
      "titulo": "SALE EL 11 DE FEBRERO DE 2027",
@@ -21704,6 +21720,7 @@
    "titulo": "HOZY",
    "fecha": "2026-11-09",
    "relanzamiento": "En PC desde marzo de 2026",
+   "duracion": "≈ 3,4 h (historia) · 4,2 h (completo)",
    "plataformas": [
     "PS5",
     "XBOX"
@@ -21864,6 +21881,7 @@
    "titulo": "STATION TO STATION",
    "fecha": "2026-11-26",
    "relanzamiento": "En PC desde octubre de 2023",
+   "duracion": "≈ 9,6 h (historia) · 20 h (completo)",
    "plataformas": [
     "PS5"
    ],
@@ -21904,6 +21922,7 @@
    "titulo": "THE SPECTRUM RETREAT: REDUX",
    "fecha": "2026-11-26",
    "relanzamiento": "Remasterización del original de 2018",
+   "duracion": "≈ 5,1 h (historia) · 5,9 h (completo)",
    "plataformas": [
     "PS5",
     "XBOX"
@@ -21935,6 +21954,7 @@
    "titulo": "THE SPECTRUM RETREAT: REDUX",
    "fecha": "2026-10-29",
    "relanzamiento": "Remasterización del original de 2018",
+   "duracion": "≈ 5,1 h (historia) · 5,9 h (completo)",
    "plataformas": [
     "SWITCH2"
    ],
@@ -22026,6 +22046,7 @@
    "titulo": "GOD OF WAR SONS OF SPARTA",
    "fecha": "2026-11-16",
    "relanzamiento": "En PS5 desde febrero de 2026 — esta fecha corresponde a la versión de PS4",
+   "duracion": "≈ 21 h (historia) · 34 h (completo)",
    "plataformas": [
     "PS4"
    ],
@@ -22061,6 +22082,7 @@
    "titulo": "HERDLING",
    "fecha": "2026-11-12",
    "relanzamiento": "En PC, PS5, Xbox y Switch desde agosto de 2025 — esta fecha corresponde a la edición de Switch 2",
+   "duracion": "≈ 3,4 h (historia) · 4,7 h (completo)",
    "plataformas": [
     "SWITCH2"
    ],
@@ -22095,6 +22117,7 @@
    "titulo": "SHIKHONDO: BLUE PIETA",
    "fecha": "2026-12-10",
    "relanzamiento": "En PC desde mayo de 2026",
+   "duracion": "≈ 0,7 h (historia)",
    "plataformas": [
     "PS5",
     "SWITCH2",
@@ -22129,6 +22152,7 @@
    "estimado": true,
    "fechaEstimada": "MAYO 2027",
    "relanzamiento": "En PC desde octubre de 2024",
+   "duracion": "≈ 8 h (historia)",
    "plataformas": [
     "PS5"
    ],
@@ -22160,6 +22184,7 @@
    "titulo": "MACHINE PARTY",
    "fecha": "2026-11-26",
    "relanzamiento": "En PC desde julio de 2026",
+   "duracion": "≈ 1 h (historia) · 6,8 h (completo)",
    "plataformas": [
     "PS5",
     "XBOX"
@@ -22222,6 +22247,7 @@
    "titulo": "THYSIASTERY",
    "fecha": "2026-12-03",
    "relanzamiento": "En PC desde marzo de 2026",
+   "duracion": "≈ 6 h (historia) · 100 h (completo)",
    "plataformas": [
     "PS5",
     "XBOX",
@@ -22256,6 +22282,7 @@
    "titulo": "CORAL ISLAND",
    "fecha": "2026-12-07",
    "relanzamiento": "En PC, PS5 y Xbox desde noviembre de 2023 — esta fecha corresponde a la edición de Switch 2",
+   "duracion": "≈ 57 h (historia) · 183 h (completo)",
    "plataformas": [
     "SWITCH2"
    ],
@@ -22349,6 +22376,7 @@
    "titulo": "THE WOLF AMONG US REMASTERED",
    "fecha": "2026-11-29",
    "relanzamiento": "En PS5, Xbox y PC desde el 29 de octubre de 2026 — esta fecha corresponde a la versión de Switch",
+   "duracion": "≈ 8,1 h (historia) · 10 h (completo)",
    "plataformas": [
     "SWITCH"
    ],
@@ -22383,6 +22411,7 @@
    "titulo": "DEMON TIDES",
    "fecha": "2027-01-21",
    "relanzamiento": "En PC desde febrero de 2026",
+   "duracion": "≈ 17 h (historia) · 22 h (completo)",
    "plataformas": [
     "PS5",
     "SWITCH2",
@@ -22418,6 +22447,7 @@
    "titulo": "NIOH 3",
    "fecha": "2027-01-28",
    "relanzamiento": "En PS5 y PC desde febrero de 2026 — esta fecha corresponde a la versión de Xbox",
+   "duracion": "≈ 30 h (historia) · 64 h (completo)",
    "plataformas": [
     "XBOX"
    ],
@@ -22482,6 +22512,7 @@
    "titulo": "THRIFTY BUSINESS",
    "fecha": "2026-11-26",
    "relanzamiento": "En PC desde mayo de 2026",
+   "duracion": "≈ 3,9 h (historia) · 9,5 h (completo)",
    "plataformas": [
     "SWITCH"
    ],
@@ -22519,6 +22550,7 @@
    "titulo": "ORIGAMENT: A PAPER ADVENTURE",
    "fecha": "2026-11-26",
    "relanzamiento": "En PC desde abril de 2026",
+   "duracion": "≈ 2,6 h (historia) · 3 h (completo)",
    "plataformas": [
     "PS5",
     "SWITCH"
@@ -22870,6 +22902,7 @@
    "titulo": "SCHEDULE I",
    "fecha": "2026-12-10",
    "relanzamiento": "En PC desde marzo de 2025",
+   "duracion": "≈ 18 h (historia) · 50 h (completo)",
    "plataformas": [
     "XBOX"
    ],
@@ -22900,6 +22933,7 @@
    "titulo": "PATH OF EXILE 2",
    "fecha": "2026-12-11",
    "relanzamiento": "En acceso anticipado desde diciembre de 2024",
+   "duracion": "≈ 38 h (historia) · 195 h (completo)",
    "plataformas": [
     "PS5",
     "XBOX"
@@ -23024,6 +23058,7 @@
    "titulo": "NITRO KID",
    "fecha": "2027-01-19",
    "relanzamiento": "En PC desde octubre de 2022",
+   "duracion": "≈ 6,8 h (historia) · 53 h (completo)",
    "plataformas": [
     "PS5",
     "XBOX"
@@ -23048,6 +23083,212 @@
      "fecha": "2026-12-07",
      "titulo": "LLEGA A CONSOLAS EL 19 DE ENERO",
      "texto": "tinyBuild confirmó la versión de consolas para el 19 de enero de 2027. Sale en PS5 y Xbox Series, y también en Switch, que todavía no figura en la eShop."
+    }
+   ]
+  },
+  {
+   "id": "ancestors-the-humankind-odyssey-switch-2",
+   "titulo": "ANCESTORS: THE HUMANKIND ODYSSEY",
+   "fecha": "2026-12-08",
+   "relanzamiento": "Original de 2019 — esta fecha corresponde a la edición de Switch 2",
+   "plataformas": [
+    "SWITCH2"
+   ],
+   "genero": [
+    "SUPERVIVENCIA",
+    "MUNDO ABIERTO",
+    "AVENTURA"
+   ],
+   "desarrollador": "PANACHE DIGITAL GAMES",
+   "descripcion": "La versión de Switch 2 del juego de supervivencia de Patrice Désilets, el creador de Assassin's Creed. Se lidera un clan de homínidos en la África de hace diez millones de años y se lo hace evolucionar, generación tras generación, durante ocho millones. Hay que saltar entre los árboles de la selva, acechar presas en la sabana, aprender a fabricar herramientas y escapar de los depredadores, sin que nadie explique cómo: lo que se aprende se le pasa a la generación siguiente.",
+   "trailer": "https://youtube.com/embed/G1Dg38yZuYg",
+   "metacritic": null,
+   "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/536270/library_600x900_2x.jpg",
+   "gamepass": false,
+   "psplus": false,
+   "alta": "2026-12-08",
+   "url": "https://lanzamientos.lat/juegos/ancestors-the-humankind-odyssey-switch-2"
+  },
+  {
+   "id": "palia-switch-2",
+   "titulo": "PALIA",
+   "fecha": "2026-12-08",
+   "relanzamiento": "En PC desde 2023 y en Switch desde diciembre de 2023 — esta fecha corresponde a la edición de Switch 2",
+   "plataformas": [
+    "SWITCH2"
+   ],
+   "genero": [
+    "SIMULACION",
+    "RELAX",
+    "MULTIJUGADOR"
+   ],
+   "desarrollador": "SINGULARITY 6",
+   "descripcion": "La versión de Switch 2 del simulador de vida gratuito y en línea. Se llega a un mundo de fantasía donde los humanos habían desaparecido y se arma una vida desde cero: se cultiva, se cocina, se pesca, se caza, se fabrican objetos y se construye y decora la casa con libertad casi total. Los aldeanos tienen sus historias y se puede trabar amistad o romance con ellos, mientras se va revelando el misterio de los antiguos humanos. Se juega con amigos y con otros jugadores del mismo servidor.",
+   "trailer": "https://youtube.com/embed/S5H5wH8dL00",
+   "metacritic": null,
+   "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2707930/library_600x900_2x.jpg",
+   "gamepass": false,
+   "psplus": false,
+   "alta": "2026-12-08",
+   "url": "https://lanzamientos.lat/juegos/palia-switch-2"
+  },
+  {
+   "id": "riders-republic-switch-2",
+   "titulo": "RIDERS REPUBLIC",
+   "fecha": "2026-12-09",
+   "relanzamiento": "Original de 2021 — esta fecha corresponde a la edición de Switch 2",
+   "plataformas": [
+    "SWITCH2"
+   ],
+   "genero": [
+    "DEPORTES",
+    "MULTIJUGADOR",
+    "MUNDO ABIERTO"
+   ],
+   "desarrollador": "UBISOFT ANNECY",
+   "descripcion": "La versión de Switch 2 del juego de deportes extremos de Ubisoft en mundo abierto. Se pasa sin cortes de la bici a los esquíes, la tabla de snow y el traje de alas por un mapa enorme armado con parques nacionales de Estados Unidos: Yosemite, Zion, Bryce Canyon, Yellowstone y el Gran Cañón. Hay carreras masivas de más de 50 jugadores, competencias de trucos y paseos con amigos, y la cantidad de ropa y equipo para personalizar es enorme.",
+   "trailer": "https://youtube.com/embed/jVJoNF8RRqE",
+   "metacritic": null,
+   "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2290180/library_600x900_2x.jpg",
+   "gamepass": false,
+   "psplus": false,
+   "alta": "2026-12-08",
+   "url": "https://lanzamientos.lat/juegos/riders-republic-switch-2"
+  },
+  {
+   "id": "yooka-laylee-and-the-impossible-lair-definitive-edition",
+   "titulo": "YOOKA-LAYLEE AND THE IMPOSSIBLE LAIR: DEFINITIVE EDITION",
+   "fecha": "2026-12-15",
+   "relanzamiento": "Original de 2019",
+   "plataformas": [
+    "SWITCH2"
+   ],
+   "genero": [
+    "PLATAFORMA",
+    "AVENTURA",
+    "INDIE"
+   ],
+   "desarrollador": "PLAYTONIC GAMES",
+   "descripcion": "La edición definitiva del plataformas en 2.5D de Playtonic, el estudio de ex Rare que heredó el espíritu de Donkey Kong Country. El camaleón Yooka y la murciélago Laylee tienen que entrar a la guarida imposible de Capital B, que quiere esclavizar a un reino entero de abejas con un aparato de control mental. Los niveles laterales se conectan con un mapa en 3D lleno de acertijos que los transforman, y cada abeja rescatada ayuda a sobrevivir a la guarida final.",
+   "trailer": "https://youtube.com/embed/bMUMhk3fP4g",
+   "metacritic": null,
+   "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/846870/library_600x900_2x.jpg",
+   "gamepass": false,
+   "psplus": false,
+   "alta": "2026-12-08",
+   "url": "https://lanzamientos.lat/juegos/yooka-laylee-and-the-impossible-lair-definitive-edition"
+  },
+  {
+   "id": "armatus",
+   "titulo": "ARMATUS",
+   "fecha": "2027-01-07",
+   "plataformas": [
+    "PS5",
+    "SWITCH2"
+   ],
+   "genero": [
+    "SHOOTER",
+    "ROGUELIKE",
+    "ACCION"
+   ],
+   "desarrollador": "COUNTERPLAY GAMES",
+   "descripcion": "Un shooter roguelite en tercera persona en las ruinas de un París tomado por demonios. Se juega con el último guerrero de una orden antigua, con armas de fuego y poderes celestiales, buscando un portal perdido hacia el cielo, el Portal Sin Sol, mientras los últimos humanos resisten detrás de protecciones sagradas. Cada partida arranca con una guadaña y un arma a elección, y la muerte no es el final: lo aprendido sirve para la próxima vuelta, en paisajes infernales con monstruos cada vez más grotescos.",
+   "trailer": "https://youtube.com/embed/MdC405c2JE0",
+   "metacritic": null,
+   "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3660710/5e7034cc5e1aa7a078f55c875ca5abdb44648a0a/library_capsule_2x.jpg",
+   "gamepass": false,
+   "psplus": false,
+   "alta": "2026-12-08",
+   "url": "https://lanzamientos.lat/juegos/armatus",
+   "noticias": [
+    {
+     "fecha": "2026-12-08",
+     "titulo": "SALE EL 7 DE ENERO",
+     "texto": "La PS Store y la eShop lo tienen para el 7 de enero de 2027 en PS5 y Switch 2. También sale en Xbox Series, que todavía no tiene día."
+    }
+   ]
+  },
+  {
+   "id": "nubbys-number-factory",
+   "titulo": "NUBBY'S NUMBER FACTORY",
+   "fecha": "2027-01-14",
+   "relanzamiento": "En PC desde marzo de 2025",
+   "plataformas": [
+    "XBOX",
+    "SWITCH"
+   ],
+   "genero": [
+    "ROGUELIKE",
+    "ARCADE",
+    "INDIE"
+   ],
+   "desarrollador": "MOGDOGBLOG PRODUCTIONS",
+   "descripcion": "Un roguelike al estilo plinko en el que se trabaja en una fábrica de números. Se lanza a Nubby, un colega con forma de pelota, sobre un tablero de clavos para producir números cada vez más grandes, con más de 50 objetos que cambian las reglas y se combinan entre sí. Hay que cumplir una cuota de producción que no para de subir, y la cosa es seria: si no se llega, explota el sol.",
+   "trailer": "https://youtube.com/embed/ddGGesQ_C0M",
+   "metacritic": null,
+   "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3191030/library_600x900_2x.jpg",
+   "gamepass": false,
+   "psplus": false,
+   "alta": "2026-12-08",
+   "url": "https://lanzamientos.lat/juegos/nubbys-number-factory",
+   "noticias": [
+    {
+     "fecha": "2026-12-08",
+     "titulo": "LLEGA A CONSOLAS EL 14 DE ENERO",
+     "texto": "La tienda de Xbox y la eShop lo tienen para el 14 de enero de 2027. También va a salir en PS5, todavía sin fecha."
+    }
+   ]
+  },
+  {
+   "id": "temtem-swarm-switch",
+   "titulo": "TEMTEM: SWARM",
+   "fecha": "2027-01-21",
+   "relanzamiento": "En PC y PS5 desde abril de 2026 — esta fecha corresponde a la edición de Switch",
+   "plataformas": [
+    "SWITCH"
+   ],
+   "genero": [
+    "ROGUELIKE",
+    "COOP",
+    "ACCION"
+   ],
+   "desarrollador": "CREMA",
+   "descripcion": "La versión de Switch del survivors con las criaturas de Temtem. Se aguantan oleadas interminables de Temtem salvajes mientras se desbloquean habilidades y mejoras, se capturan y evolucionan criaturas propias y se arman combinaciones para vencer a jefes enormes como Gharunder, Yowlar y Nessla. Se puede jugar solo o en cooperativo de hasta tres, con amigos o con desconocidos.",
+   "trailer": "https://youtube.com/embed/HTJG447B4ak",
+   "metacritic": null,
+   "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2510960/library_600x900_2x.jpg",
+   "gamepass": false,
+   "psplus": false,
+   "alta": "2026-12-08",
+   "url": "https://lanzamientos.lat/juegos/temtem-swarm-switch"
+  },
+  {
+   "id": "the-eminence-in-shadow-phantom-echoes",
+   "titulo": "THE EMINENCE IN SHADOW: PHANTOM ECHOES",
+   "fecha": "2027-05-13",
+   "plataformas": [
+    "PS5",
+    "SWITCH2"
+   ],
+   "genero": [
+    "ACCION",
+    "ROGUELIKE",
+    "ANIME"
+   ],
+   "desarrollador": "AIMING / TEAM CARAVAN",
+   "descripcion": "Un roguelite de acción basado en el anime The Eminence in Shadow, la primera incursión de la serie en el género. Alpha por fin encuentra a Shadow, pero no está solo: lo acompaña Delta, ensangrentada y malherida, y la pregunta es qué llevó al líder de las Siete Sombras a traicionarlas. Se controla a Alpha a puro espadazo, con mejoras al azar en cada partida y habilidades, magia incluida, para armar distintas formas de pelear.",
+   "trailer": "https://youtube.com/embed/F6-8-Re1pCw",
+   "metacritic": null,
+   "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4900380/b4ee2a9a8ab33bc457b9cc98b4351461b04a1581/library_capsule_2x.jpg",
+   "gamepass": false,
+   "psplus": false,
+   "alta": "2026-12-08",
+   "url": "https://lanzamientos.lat/juegos/the-eminence-in-shadow-phantom-echoes",
+   "noticias": [
+    {
+     "fecha": "2026-11-28",
+     "titulo": "SALE EL 13 DE MAYO",
+     "texto": "NIS America le puso fecha: sale el 13 de mayo de 2027 en PS5, Switch 2 y PC. En la PS Store ya se puede reservar a 59,99 dólares, o a 69,99 la edición Digital Deluxe."
     }
    ]
   }

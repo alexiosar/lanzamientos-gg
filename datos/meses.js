@@ -47,7 +47,7 @@ const MESES_INTRO = [
   },
   {
     mes: "2027-01",
-    intro: "Enero de 2027 tiene su semana fuerte a mitad de mes: el 14 sale Danganronpa 2x2 y el 15 Stranger Than Heaven, lo nuevo del estudio de Like a Dragon. El cierre es el 28, con Until Dawn 2 en PS5, Metroid Ravenous en Switch 2, Tropico 7 y Fate/EXTRA Record."
+    intro: "Enero de 2027 tiene su semana fuerte a mitad de mes: el 14 sale Danganronpa 2x2 y el 15 Stranger Than Heaven, lo nuevo del estudio de Like a Dragon, y Ananta, el mundo abierto gratuito de NetEase. El cierre es el 28, con Until Dawn 2 en PS5, Metroid Ravenous en Switch 2, Tropico 7 y Fate/EXTRA Record."
   },
   {
     mes: "2027-02",
@@ -60,6 +60,10 @@ const MESES_INTRO = [
   {
     mes: "2027-04",
     intro: "Abril de 2027 tiene dos días marcados: el 7 sale EXODUS, el RPG de ciencia ficción de Archetype Entertainment, y el 8 Final Fantasy VII Revelation en PS5, Xbox y Switch 2. El 21 llega Melty Blood: Twi-Lumina."
+  },
+  {
+    mes: "2027-05",
+    intro: "Mayo de 2027 gira alrededor del 20, cuando sale God of War: Laufey en PS5, con la madre de Atreus como protagonista. Antes, el 13, llegan dos de Nippon Ichi y NIS America: The Grimm Reapress and the Drearytale Monster y The Eminence in Shadow: Phantom Echoes, el roguelite del anime."
   }
 ];
 

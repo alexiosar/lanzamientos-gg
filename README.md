@@ -1968,6 +1968,31 @@ ampliarlas**: si en un mes no reciben impresiones, se revisa si valen la pena.
    Monsters (1/12) es la del acceso anticipado de la Deluxe; la normal sigue el 3/12. **PS Store
    y Xbox quedaron sin barrer: repetir el barrido completo en la semanal del 12/11.**
 
+   **Barrido del 08/12/2026: releases.com detrás de una verificación de Cloudflare** que el
+   navegador no pasó sola (y que no se saltea). Era la primera semanal desde el 05/11. Se hizo
+   otra vez por la eShop europea, del 8/12 al 30/06/2027 (91 filas), cotejando a mano los que el
+   cruce por nombre daba por faltantes (Layton y Attack on Titan 3 están con su nombre en
+   español). **Se cargaron 8**, todos verificados en tienda: las ediciones de Switch 2 de
+   Ancestors (8/12), Palia (8/12), Riders Republic (9/12) y Yooka-Laylee and the Impossible
+   Lair: Definitive Edition (15/12; la PS Store no tiene la de PS5), Armatus (PS5 y Switch 2,
+   7/1; Xbox sin día), Nubby's Number Factory (Xbox y Switch, 14/1; PS5 sin fecha), Temtem:
+   Swarm en Switch (21/1) y The Eminence in Shadow: Phantom Echoes (PS5 y Switch 2, 13/5).
+   **Corregidos:** Switch y Switch 2 sumados a Fate/EXTRA Record y a Spyder: Agent 8, y Switch
+   sacado de Aeterna Lucis (ni la eShop europea ni Nintendo US tienen versión de Switch 1; la
+   de Switch 2 salió el 3/12 en América y sale el 14/12 en Europa). **No se cargaron**, por
+   relleno o por ser muy chicos: Parcel Simulator, Guidus Zero, Farm Love Legend, Royal Secret
+   Love, Play-Doh Create ABCs, Mombo Combo Legacy, Twigs Adventure 64, Cat Me If You Can, United
+   Skies, Brew & Dash, Full Throttle, Liquid Cat, Vector Trek, Seedbo, Clovalia, Forgotten
+   Treasures, Polarity War, Miracles of Jesus, Battle Toy Cars, Egypt Farm, Phel the Penguin,
+   Climb the Tsunami Obby, Mars Clicker, Breaking Gates, Deck of Robin Hood, Heidi's Legacy,
+   Gloomgrave, CODE Bunny, Sokobomb, Feed the Deep, The Golden Seam y Dragon Dragon Fire Fire
+   Deluxe. Quedan para mirar: Orpheus: To Hell and Back (Switch, 10/12), PICROSS S CLIMAX
+   (Switch 2, 10/12), YAMIGATARI: FOR3ST (Switch, 9/12), Elements Destiny (Switch, 15/12),
+   Sovereign Tower (Switch, 14/1), StarVaders (Switch, 14/1; en la PS Store sólo aparece su pack
+   de apoyo, del 2/12) y Ooe (Switch, 24/12). Las diferencias de un día con la eShop europea
+   (Layton, Tomb Raider: Legacy of Atlantis, Final Fantasy VII Revelation) son de huso horario o
+   de región. **PS Store y Xbox quedaron otra vez sin barrer.**
+
    **Las reediciones de HAMSTER que faltaban** (unas cuarenta entre junio y septiembre, con
    cuatro cargadas) **no se van a buscar**: el usuario decidió el 24/09 cargarlas sólo de
    ahí en adelante. Está explicado en "Fuentes de datos habituales".
