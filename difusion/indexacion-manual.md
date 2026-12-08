@@ -62,9 +62,9 @@ Silver Palace, Dark Heresy, Hard West 2 y Hozy.
 
 Dos fichas nuevas de enero y el debut del día con su nota.
 
-- [ ] https://lanzamientos.lat/juegos/ananta (nueva, 15/1/2027, gratis)
-- [ ] https://lanzamientos.lat/juegos/guns-of-eschaton (salió hoy, 77)
-- [ ] https://lanzamientos.lat/juegos/nitro-kid (nueva, 19/1/2027)
+- [x] https://lanzamientos.lat/juegos/ananta (nueva, 15/1/2027, gratis) (08/12)
+- [x] https://lanzamientos.lat/juegos/guns-of-eschaton (salió hoy, 77) (08/12)
+- [x] https://lanzamientos.lat/juegos/nitro-kid (nueva, 19/1/2027) (08/12)
 
 ## 07/12
 
