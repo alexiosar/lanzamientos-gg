@@ -58,6 +58,14 @@ un día sin pedir es cupo perdido. Lo que se mide (si salen de "sin indexar" las
 cambia por pedir otras. **Pedidas el 11/11:** las once primeras (de PS Plus a Aeruta); quedan
 Silver Palace, Dark Heresy, Hard West 2 y Hozy.
 
+## 08/12
+
+Dos fichas nuevas de enero y el debut del día con su nota.
+
+- [ ] https://lanzamientos.lat/juegos/ananta (nueva, 15/1/2027, gratis)
+- [ ] https://lanzamientos.lat/juegos/guns-of-eschaton (salió hoy, 77)
+- [ ] https://lanzamientos.lat/juegos/nitro-kid (nueva, 19/1/2027)
+
 ## 07/12
 
 Fichas nuevas de juegos que salen en las próximas semanas, de más grande a más chica, y una con nota nueva.
