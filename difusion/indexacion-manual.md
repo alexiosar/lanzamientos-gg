@@ -62,8 +62,8 @@ Silver Palace, Dark Heresy, Hard West 2 y Hozy.
 
 Fichas nuevas del día. Con el límite de cinco por día, el orden para el 09/12 es: Ancestors, Armatus, Storyteller, Talaka y Yooka-Laylee (de la lista del 08/12 y de esta); el resto queda para el 10/12.
 
-- [ ] https://lanzamientos.lat/juegos/storyteller-special-edition (nueva, 20/1/2027)
-- [ ] https://lanzamientos.lat/juegos/talaka (nueva, 21/1/2027)
+- [x] https://lanzamientos.lat/juegos/storyteller-special-edition (nueva, 20/1/2027) (09/12)
+- [x] https://lanzamientos.lat/juegos/talaka (nueva, 21/1/2027) (09/12)
 - [ ] https://lanzamientos.lat/juegos/arcade-archives-2-space-chaser (nueva, 10/12)
 
 ## 08/12 (semanal)
@@ -72,11 +72,11 @@ Fichas nuevas del barrido de la eShop, de más grande a más chica. El 08/12 Sea
 
 - [x] https://lanzamientos.lat/juegos/riders-republic-switch-2 (nueva, 9/12) (08/12)
 - [x] https://lanzamientos.lat/juegos/the-eminence-in-shadow-phantom-echoes (nueva, 13/5/2027) (08/12)
-- [ ] https://lanzamientos.lat/juegos/armatus (nueva, 7/1/2027)
+- [x] https://lanzamientos.lat/juegos/armatus (nueva, 7/1/2027) (09/12)
 - [ ] https://lanzamientos.lat/juegos/palia-switch-2 (nueva, salió hoy)
-- [ ] https://lanzamientos.lat/juegos/yooka-laylee-and-the-impossible-lair-definitive-edition (nueva, 15/12)
+- [x] https://lanzamientos.lat/juegos/yooka-laylee-and-the-impossible-lair-definitive-edition (nueva, 15/12) (09/12)
 - [ ] https://lanzamientos.lat/juegos/nubbys-number-factory (nueva, 14/1/2027)
-- [ ] https://lanzamientos.lat/juegos/ancestors-the-humankind-odyssey (nueva, salió el 8/12; el 09/12 se le sumó PS5 y cambió de dirección)
+- [x] https://lanzamientos.lat/juegos/ancestors-the-humankind-odyssey (nueva, salió el 8/12; el 09/12 se le sumó PS5 y cambió de dirección) (09/12)
 - [ ] https://lanzamientos.lat/mayo-2027 (página nueva)
 - [ ] https://lanzamientos.lat/juegos/temtem-swarm-switch (nueva, 21/1/2027)
 
