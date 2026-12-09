@@ -2,132 +2,13 @@
  "sitio": "LANZAMIENTOS.LAT",
  "descripcion": "Calendario de lanzamientos de videojuegos en español para PS5, PS4, Xbox, Switch y Switch 2.",
  "url": "https://lanzamientos.lat",
- "generado": "2026-12-08T14:22:59+00:00",
+ "generado": "2026-12-09T16:22:14+00:00",
  "licencia": "Uso libre citando la fuente con un enlace a lanzamientos.lat",
  "contacto": "contacto@lanzamientos.lat",
- "desde": "2026-12-08",
- "hasta": "2027-01-07",
- "total": 19,
+ "desde": "2026-12-09",
+ "hasta": "2027-01-08",
+ "total": 16,
  "juegos": [
-  {
-   "id": "dont-fret",
-   "titulo": "DON'T FRET",
-   "fecha": "2026-12-08",
-   "plataformas": [
-    "PS5",
-    "XBOX"
-   ],
-   "genero": [
-    "HORROR",
-    "AVENTURA",
-    "PUZZLE",
-    "INDIE"
-   ],
-   "desarrollador": "SCARY KID STUDIOS",
-   "descripcion": "Sos una guitarra con conciencia atrapada en una escuela de música que se volvió pesadilla. Hay que esconderse, distraer a lo que anda suelto y resolver puzzles musicales para ir juntando los pedazos de una memoria rota y entender qué pasó ahí adentro.",
-   "trailer": "https://youtube.com/embed/H1yn3lkikFQ",
-   "metacritic": null,
-   "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2716830/library_600x900.jpg",
-   "gamepass": false,
-   "psplus": false,
-   "alta": "2026-08-19",
-   "url": "https://lanzamientos.lat/juegos/dont-fret",
-   "noticias": [
-    {
-     "fecha": "2026-11-12",
-     "titulo": "SALE EL 8 DE DICIEMBRE",
-     "texto": "Scary Kid Studios puso fecha con un tráiler: sale el 8 de diciembre en PS5, Xbox Series y PC. Hasta ahora sólo se sabía que llegaba en el último trimestre del año."
-    },
-    {
-     "fecha": "2026-08-12",
-     "titulo": "SE RETRASÓ: AHORA SALE EN EL INVIERNO DE 2026",
-     "texto": "Digital Pajamas lo retrasó el 12 de agosto, siete semanas antes del 1 de octubre que tenía anunciado. La nueva ventana es el invierno de 2026, sin día: la PS Store dice «por determinar» y Xbox no muestra fecha."
-    }
-   ]
-  },
-  {
-   "id": "guns-of-eschaton",
-   "titulo": "GUNS OF ESCHATON",
-   "fecha": "2026-12-08",
-   "plataformas": [
-    "PS5",
-    "XBOX"
-   ],
-   "genero": [
-    "SHOOTER",
-    "ACCION",
-    "HORROR"
-   ],
-   "desarrollador": "ESCHATOLOGY ENTERTAINMENT",
-   "descripcion": "Un shooter en primera persona con estructura de soulslike, en un western apocalíptico con terror ocultista, con dirección de arte de Viktor Antonov, el de Half-Life 2 y Dishonored. El viejo Sur arde y sus leyendas no terminan de morir. Se juega con alguien casi común, frágil y superado por un mundo moribundo lleno de monstruos, con un Colt, instinto de supervivencia y la voluntad de volver a casa. No gana el más rápido: cada bala cuenta y cada arma tiene su propia forma de manejarse.",
-   "trailer": "https://youtube.com/embed/dBURYuEi8ss",
-   "metacritic": 77,
-   "metacriticUsuarios": null,
-   "critica": "Con doce reseñas, todas de la versión de PC, lo aprueban todas: van de 65 a 100. Lo celebran como un soulslike distinto, un western ocultista que mezcla el lejano oeste con Lovecraft, con una dirección de arte impresionante, muchas formas de armar al personaje y tiroteos lentos y metódicos en los que cada recarga pesa. Los reparos: problemas técnicos, un movimiento tosco, mal equilibrio y una segunda mitad que pierde el rumbo; para CGMagazine, no vale lo que cuesta.",
-   "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/e2af117fbe358809b6c01677796c3e2ddc870912/library_capsule_2x.jpg",
-   "gamepass": false,
-   "psplus": false,
-   "alta": "2026-10-22",
-   "url": "https://lanzamientos.lat/juegos/guns-of-eschaton",
-   "noticias": [
-    {
-     "fecha": "2026-12-08",
-     "titulo": "SALE CON 77 EN METACRITIC",
-     "texto": "Las primeras doce reseñas, todas de PC, lo dejan con 77. PC Gamer le pone 82 y TheSixthAxis lo llama el mejor soulslike del año; los que le bajan el puntaje apuntan a los errores técnicos y a una dificultad que a veces frustra más de lo que entusiasma."
-    },
-    {
-     "fecha": "2026-10-22",
-     "titulo": "SALE EL 8 DE DICIEMBRE",
-     "texto": "La PS Store lo tiene para el 8 de diciembre; en Xbox, la edición de reserva habilita el juego desde el 6."
-    }
-   ]
-  },
-  {
-   "id": "ancestors-the-humankind-odyssey-switch-2",
-   "titulo": "ANCESTORS: THE HUMANKIND ODYSSEY",
-   "fecha": "2026-12-08",
-   "relanzamiento": "Original de 2019 — esta fecha corresponde a la edición de Switch 2",
-   "plataformas": [
-    "SWITCH2"
-   ],
-   "genero": [
-    "SUPERVIVENCIA",
-    "MUNDO ABIERTO",
-    "AVENTURA"
-   ],
-   "desarrollador": "PANACHE DIGITAL GAMES",
-   "descripcion": "La versión de Switch 2 del juego de supervivencia de Patrice Désilets, el creador de Assassin's Creed. Se lidera un clan de homínidos en la África de hace diez millones de años y se lo hace evolucionar, generación tras generación, durante ocho millones. Hay que saltar entre los árboles de la selva, acechar presas en la sabana, aprender a fabricar herramientas y escapar de los depredadores, sin que nadie explique cómo: lo que se aprende se le pasa a la generación siguiente.",
-   "trailer": "https://youtube.com/embed/G1Dg38yZuYg",
-   "metacritic": null,
-   "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/536270/library_600x900_2x.jpg",
-   "gamepass": false,
-   "psplus": false,
-   "alta": "2026-12-08",
-   "url": "https://lanzamientos.lat/juegos/ancestors-the-humankind-odyssey-switch-2"
-  },
-  {
-   "id": "palia-switch-2",
-   "titulo": "PALIA",
-   "fecha": "2026-12-08",
-   "relanzamiento": "En PC desde 2023 y en Switch desde diciembre de 2023 — esta fecha corresponde a la edición de Switch 2",
-   "plataformas": [
-    "SWITCH2"
-   ],
-   "genero": [
-    "SIMULACION",
-    "RELAX",
-    "MULTIJUGADOR"
-   ],
-   "desarrollador": "SINGULARITY 6",
-   "descripcion": "La versión de Switch 2 del simulador de vida gratuito y en línea. Se llega a un mundo de fantasía donde los humanos habían desaparecido y se arma una vida desde cero: se cultiva, se cocina, se pesca, se caza, se fabrican objetos y se construye y decora la casa con libertad casi total. Los aldeanos tienen sus historias y se puede trabar amistad o romance con ellos, mientras se va revelando el misterio de los antiguos humanos. Se juega con amigos y con otros jugadores del mismo servidor.",
-   "trailer": "https://youtube.com/embed/S5H5wH8dL00",
-   "metacritic": null,
-   "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2707930/library_600x900_2x.jpg",
-   "gamepass": false,
-   "psplus": false,
-   "alta": "2026-12-08",
-   "url": "https://lanzamientos.lat/juegos/palia-switch-2"
-  },
   {
    "id": "aeruta",
    "titulo": "AERUTA",
@@ -377,6 +258,28 @@
      "texto": "Sale en Xbox Series como versión preliminar, en acceso anticipado igual que en PC, y entra el mismo día a Game Pass Ultimate, Premium y PC Game Pass."
     }
    ]
+  },
+  {
+   "id": "arcade-archives-2-space-chaser",
+   "titulo": "ARCADE ARCHIVES 2: SPACE CHASER",
+   "fecha": "2026-12-10",
+   "relanzamiento": "Original de recreativa de Taito, 1979",
+   "plataformas": [
+    "XBOX"
+   ],
+   "genero": [
+    "ARCADE",
+    "RETRO"
+   ],
+   "desarrollador": "HAMSTER",
+   "descripcion": "El juego de recreativa de Taito de 1979. Se maneja una nave por un laberinto que hay que limpiar de puntos mientras persiguen misiles enemigos: se los puede esquivar aprovechando el terreno del centro o gastar combustible para acelerar y sacárselos de encima, que es donde está la gracia. Como el resto de Arcade Archives 2, suma un modo contrarreloj a los de siempre.",
+   "trailer": "https://youtube.com/embed/hvyMvqtjzsM",
+   "metacritic": null,
+   "imagen": "https://store-images.s-microsoft.com/image/apps.9070.13794526364673471.52992a3b-a05d-42db-9c7b-4362c3a2fd4a.ca43034a-f2c0-456f-bd88-25b01ef5682f?w=600&h=900&format=jpg",
+   "gamepass": false,
+   "psplus": false,
+   "alta": "2026-12-09",
+   "url": "https://lanzamientos.lat/juegos/arcade-archives-2-space-chaser"
   },
   {
    "id": "path-of-exile-2",
