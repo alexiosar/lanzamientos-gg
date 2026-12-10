@@ -38,7 +38,7 @@ const SUSCRIPCIONES = [
   {
     servicio: "psplus",
     mes: "2026-12",
-    intro: "Los juegos mensuales de PS Plus de diciembre son Tony Hawk's Pro Skater 3+4, Dragon Ball Xenoverse 2 y Amnesia: The Bunker, para reclamar del martes 1 de diciembre al lunes 4 de enero con cualquier plan.",
+    intro: "Los juegos mensuales de PS Plus de diciembre son Tony Hawk's Pro Skater 3+4, Dragon Ball Xenoverse 2 y Amnesia: The Bunker, para reclamar del martes 1 de diciembre al lunes 4 de enero con cualquier plan. El catálogo de Extra y Deluxe suma desde el martes 15 Astro Bot, Mass Effect Legendary Edition y Dynasty Warriors: Origins; The Alters ya entró el 9, y el 22 llegan LEGO Party!, Marvel Cosmic Invasion y Tales of the Shire. Deluxe agrega Ratchet & Clank y Tetris Forever.",
     tandas: [
       {
         nombre: "JUEGOS MENSUALES",
@@ -69,6 +69,86 @@ const SUSCRIPCIONES = [
             entra: null,
             texto: "Terror en primera persona de los creadores de SOMA: un soldado francés atrapado en un búnker de la Primera Guerra Mundial, con un revólver, una linterna que hace ruido y una criatura que reacciona a cada sonido. Cada partida cambia.",
             imagen: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1944430/library_600x900_2x.jpg"
+          }
+        ]
+      },
+      {
+        nombre: "CATÁLOGO EXTRA Y DELUXE",
+        detalle: "Desde el martes 15 de diciembre, con PS Plus Extra o Deluxe, salvo los que tienen otra fecha; los dos últimos son sólo para Deluxe. The Alters ya entró el 9, y LEGO Party!, Marvel Cosmic Invasion y Tales of the Shire entran el martes 22: son las fechas que Sony da para Estados Unidos, y avisa que la lista puede cambiar según la región.",
+        anunciado: "2026-12-09",
+        fuente: "https://blog.latam.playstation.com/2026/12/09/catalogo-de-juegos-de-playstation-plus-para-diciembre-astro-bot-mass-effect-legendary-edition-dynasty-warriors-origins-y-mas/",
+        juegos: [
+          {
+            titulo: "Astro Bot",
+            id: null,
+            plataformas: ["PS5"],
+            entra: null,
+            texto: "El plataformas de Team Asobi que ganó el Juego del Año en The Game Awards 2024: Astro recorre más de cincuenta planetas para rescatar a su tripulación, con poderes nuevos y cameos de héroes de PlayStation.",
+            imagen: "https://image.api.playstation.com/vulcan/ap/rnd/202406/0500/0d05cb43413f28a641ac0c40fc272c70bbe194f6ade4b175.png"
+          },
+          {
+            titulo: "Mass Effect Legendary Edition",
+            id: null,
+            plataformas: ["PS4"],
+            entra: null,
+            texto: "La trilogía del comandante Shepard remasterizada, con más de cuarenta contenidos descargables incluidos. Las decisiones de cada juego pasan al siguiente y deciden el destino de la galaxia.",
+            imagen: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1328670/library_600x900_2x.jpg"
+          },
+          {
+            titulo: "Dynasty Warriors: Origins",
+            id: null,
+            plataformas: ["PS5"],
+            entra: null,
+            texto: "La saga vuelve a los Tres Reinos con un héroe sin nombre y los ejércitos más grandes que se vieron en ella: peleas de uno contra mil y tácticas en tiempo real junto a las tropas aliadas.",
+            imagen: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2384580/library_600x900_2x.jpg"
+          },
+          {
+            titulo: "LEGO Party!",
+            id: null,
+            plataformas: ["PS5", "PS4"],
+            entra: "2026-12-22",
+            texto: "Entra el 22. Un juego de fiesta de LEGO para cuatro, con minijuegos como Rocketball o Dance Off, en el mismo sillón o en línea con juego cruzado.",
+            imagen: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1969370/c63c47363a0624867ba5ffcea865b449911b5cad/library_600x900_2x.jpg"
+          },
+          {
+            titulo: "Marvel Cosmic Invasion",
+            id: null,
+            plataformas: ["PS5", "PS4"],
+            entra: "2026-12-22",
+            texto: "Entra el 22. Un beat 'em up de Tribute Games, los de TMNT: Shredder's Revenge, con pixel art y héroes de Marvel que pelean desde Nueva York hasta la Zona Negativa.",
+            imagen: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2753970/4fd0a29f987b2827866ef8a03f5ca8ed4f23b8ce/library_capsule_2x.jpg"
+          },
+          {
+            titulo: "The Alters",
+            id: null,
+            plataformas: ["PS5"],
+            entra: "2026-12-09",
+            texto: "Ya entró, el 9. De 11 bit studios, los de Frostpunk: Jan Dolski, único sobreviviente de una expedición en un planeta hostil, crea versiones alternativas de sí mismo, cada una nacida de una decisión distinta de su pasado, para formar la tripulación de su base.",
+            imagen: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1601570/library_600x900_2x.jpg"
+          },
+          {
+            titulo: "Tales of the Shire: A The Lord of The Rings Game",
+            id: null,
+            plataformas: ["PS5"],
+            entra: "2026-12-22",
+            texto: "Entra el 22. Vida tranquila de hobbit en Bywater: se decora la casa, se cuida la huerta, se pesca y se cocina para los vecinos.",
+            imagen: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2016460/library_600x900_2x.jpg"
+          },
+          {
+            titulo: "Ratchet & Clank",
+            id: null,
+            plataformas: ["PS5", "PS4"],
+            entra: null,
+            texto: "Sólo Deluxe. El primer Ratchet & Clank, el de PS2, con resolución mejorada, rebobinado y guardado rápido: decenas de armas y artefactos para volar enemigos por toda la galaxia.",
+            imagen: "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/co1oym.jpg"
+          },
+          {
+            titulo: "Tetris Forever",
+            id: null,
+            plataformas: ["PS5", "PS4"],
+            entra: null,
+            texto: "Sólo Deluxe. Más de quince juegos de la historia de Tetris, varios nunca editados fuera de Japón, como Tetris Battle Gaiden y Super Bombliss, y una recreación del original de 1984.",
+            imagen: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3180240/library_600x900_2x.jpg"
           }
         ]
       }

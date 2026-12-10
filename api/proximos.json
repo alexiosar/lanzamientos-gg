@@ -2,99 +2,13 @@
  "sitio": "LANZAMIENTOS.LAT",
  "descripcion": "Calendario de lanzamientos de videojuegos en español para PS5, PS4, Xbox, Switch y Switch 2.",
  "url": "https://lanzamientos.lat",
- "generado": "2026-12-09T16:22:14+00:00",
+ "generado": "2026-12-10T16:44:09+00:00",
  "licencia": "Uso libre citando la fuente con un enlace a lanzamientos.lat",
  "contacto": "contacto@lanzamientos.lat",
- "desde": "2026-12-09",
- "hasta": "2027-01-08",
- "total": 16,
+ "desde": "2026-12-10",
+ "hasta": "2027-01-09",
+ "total": 13,
  "juegos": [
-  {
-   "id": "aeruta",
-   "titulo": "AERUTA",
-   "fecha": "2026-12-09",
-   "relanzamiento": "En PC desde noviembre de 2025",
-   "duracion": "≈ 14 h (historia) · 28 h (completo)",
-   "plataformas": [
-    "SWITCH"
-   ],
-   "genero": [
-    "ACCION",
-    "RPG",
-    "INDIE"
-   ],
-   "desarrollador": "FROMDAWN GAMES",
-   "descripcion": "Un RPG de acción en 2D mezclado con la administración de una panadería, en un mundo donde el pan se está olvidando. Chaya queda varada en un pueblo venido abajo y, después de una explosión accidental en un horno, se pone a reconstruir la panadería de Effie. De día sale a juntar ingredientes peleando con varias armas, cada una con su árbol de habilidades; después hornea, arma los estantes y atiende a los clientes, y con lo que gana va levantando el pueblo.",
-   "trailer": "https://youtube.com/embed/8JngoFe9LA8",
-   "metacritic": null,
-   "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2286780/d176505507c0f03bcc32c058e260c5c44679be34/library_capsule_2x.jpg",
-   "gamepass": false,
-   "psplus": false,
-   "alta": "2026-11-05",
-   "url": "https://lanzamientos.lat/juegos/aeruta",
-   "noticias": [
-    {
-     "fecha": "2026-11-05",
-     "titulo": "LLEGA A SWITCH EL 9 DE DICIEMBRE",
-     "texto": "La eShop y Nintendo US lo tienen para el 9. También se anunció para PS5, pero la PS Store todavía no tiene la fecha."
-    }
-   ]
-  },
-  {
-   "id": "ninja-baseball-league-man-bases-loaded",
-   "titulo": "NINJA BASEBALL LEAGUE-MAN: BASES LOADED",
-   "fecha": "2026-12-09",
-   "relanzamiento": "Arcade de 1993",
-   "plataformas": [
-    "PS5",
-    "XBOX",
-    "SWITCH2"
-   ],
-   "genero": [
-    "ACCION",
-    "ARCADE",
-    "COOP"
-   ],
-   "desarrollador": "CITY CONNECTION",
-   "descripcion": "La vuelta en alta definición del beat 'em up de Irem de 1993, el de los ninjas beisbolistas, que en Occidente se conoció como Ninja Baseball Bat Man. Enemigos, aliados y hasta los escenarios son de béisbol, y la misión es recuperar la estatua de la pelota de oro robada del Salón de la Fama. Pink, que en el original era un personaje de apoyo, ahora se puede usar, y se juega de a cuatro en cooperativo. Suma un modo arreglado más difícil con niveles nuevos, minijuegos como un derby de jonrones y carreras de autos, y música nueva de Yousuke Yasui que se puede alternar con la original.",
-   "trailer": "https://youtube.com/embed/r-yjbqC14Iw",
-   "metacritic": null,
-   "imagen": "https://image.api.playstation.com/vulcan/ap/rnd/202610/1410/188fb8171ec53ab41f39d551d3b4b91947de4713d9093a68.jpg",
-   "gamepass": false,
-   "psplus": false,
-   "alta": "2026-12-07",
-   "url": "https://lanzamientos.lat/juegos/ninja-baseball-league-man-bases-loaded",
-   "noticias": [
-    {
-     "fecha": "2026-12-07",
-     "titulo": "SALE EL 9 DE DICIEMBRE",
-     "texto": "City Connection lo lanza el 9 de diciembre en PS5, Xbox Series, Switch 2 y PC; en Japón ya es 10. En PS5 y Switch 2 también sale en caja."
-    }
-   ]
-  },
-  {
-   "id": "riders-republic-switch-2",
-   "titulo": "RIDERS REPUBLIC",
-   "fecha": "2026-12-09",
-   "relanzamiento": "Original de 2021 — esta fecha corresponde a la edición de Switch 2",
-   "plataformas": [
-    "SWITCH2"
-   ],
-   "genero": [
-    "DEPORTES",
-    "MULTIJUGADOR",
-    "MUNDO ABIERTO"
-   ],
-   "desarrollador": "UBISOFT ANNECY",
-   "descripcion": "La versión de Switch 2 del juego de deportes extremos de Ubisoft en mundo abierto. Se pasa sin cortes de la bici a los esquíes, la tabla de snow y el traje de alas por un mapa enorme armado con parques nacionales de Estados Unidos: Yosemite, Zion, Bryce Canyon, Yellowstone y el Gran Cañón. Hay carreras masivas de más de 50 jugadores, competencias de trucos y paseos con amigos, y la cantidad de ropa y equipo para personalizar es enorme.",
-   "trailer": "https://youtube.com/embed/jVJoNF8RRqE",
-   "metacritic": null,
-   "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2290180/library_600x900_2x.jpg",
-   "gamepass": false,
-   "psplus": false,
-   "alta": "2026-12-08",
-   "url": "https://lanzamientos.lat/juegos/riders-republic-switch-2"
-  },
   {
    "id": "professor-layton-nuevo-mundo-a-vapor",
    "titulo": "EL PROFESOR LAYTON Y EL NUEVO MUNDO A VAPOR",
@@ -119,6 +33,11 @@
    "alta": "2026-07-31",
    "url": "https://lanzamientos.lat/juegos/professor-layton-nuevo-mundo-a-vapor",
    "noticias": [
+    {
+     "fecha": "2026-12-10",
+     "titulo": "SUPERA LAS 500.000 COPIAS",
+     "texto": "El día de su salida en Switch 2, Switch y PS5, las ventas totales ya pasan las 500.000 copias."
+    },
     {
      "fecha": "2026-11-19",
      "titulo": "YA SE PUEDE RESERVAR EN SWITCH 2 Y SWITCH",
@@ -153,12 +72,21 @@
    "desarrollador": "KOEI TECMO",
    "descripcion": "Una recopilación de la serie de juegos de Attack on Titan que cuenta la historia de principio a fin, con escenas de los juegos anteriores rehechas, partes nuevas de la trama y combates contra los Nueve Titanes, que aparecen por primera vez. El equipo de maniobras tridimensionales da más libertad en el aire y los titanes se mueven de formas nuevas, menos previsibles. Suma expediciones fuera de los muros donde, como líder, se decide si pelear o retirarse, y controles simples para quien recién empieza.",
    "trailer": "https://youtube.com/embed/1iqQUnT7nHw",
-   "metacritic": null,
+   "metacritic": 72,
+   "metacriticUsuarios": null,
+   "critica": "Con veinte reseñas, todas de PS5, lo aprueban con matices: van de 60 a 90. Coinciden en que es el juego más ambicioso de la saga y el primero que cuenta la historia completa del anime, con un combate con el equipo de maniobras tridimensionales que engancha, un mundo abierto que se disfruta y la mirada nueva del líder de escuadrón. Los reparos: arranca muy lento, el ritmo es desparejo, los menús cansan, el combate se repite y arrastra problemas de los juegos anteriores.",
    "imagen": "https://cdn2.steamgriddb.com/grid/cb07accc409bbb4c0adc6afb26cf351b.png",
    "gamepass": false,
    "psplus": false,
    "alta": "2026-07-31",
-   "url": "https://lanzamientos.lat/juegos/attack-on-titan-3"
+   "url": "https://lanzamientos.lat/juegos/attack-on-titan-3",
+   "noticias": [
+    {
+     "fecha": "2026-12-10",
+     "titulo": "SALE CON 72 EN METACRITIC",
+     "texto": "Veinte reseñas de PS5 lo dejan con 72. MonsterVine le pone 90 y lo llama un gran salto respecto de los dos anteriores; IGN, 70: le reconoce las peleas colgado de los ganchos, pero no el ritmo."
+    }
+   ]
   },
   {
    "id": "stage-tour",
@@ -176,13 +104,20 @@
    "desarrollador": "REDOCTANE GAMES",
    "descripcion": "El regreso de los juegos de instrumentos de plástico, hecho por RedOctane, el estudio que creó Guitar Hero. Se toca guitarra, bajo, batería o voz sobre la autopista de notas de siempre, con más de noventa canciones con licencia y la posibilidad de armar banda de a varios, en la misma consola o por internet. La novedad es un modo gira con estructura roguelite, donde cada recorrido cambia, y un modo arcade para jugar con el joystick común, sin instrumento.",
    "trailer": "https://youtube.com/embed/xU-qK6FyUoM",
-   "metacritic": null,
+   "metacritic": 83,
+   "metacriticUsuarios": null,
+   "critica": "Con cinco reseñas, todas de PS5, lo reciben bien: las que tienen nota van de 70 a 90. Lo celebran como la vuelta de los juegos de instrumentos de plástico, con 95 canciones desde el arranque, la emoción de los primeros Guitar Hero y una buena puerta de entrada para quien nunca los jugó. Los reparos: el modo gira roguelite necesita ajustes, los menús y el rendimiento flojean y, para Kotaku, las dificultades media y difícil se pasan de exigentes.",
    "imagen": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/cocriy.jpg",
    "gamepass": false,
    "psplus": false,
    "alta": "2026-07-31",
    "url": "https://lanzamientos.lat/juegos/stage-tour",
    "noticias": [
+    {
+     "fecha": "2026-12-10",
+     "titulo": "SALE CON 83 EN METACRITIC",
+     "texto": "Las primeras reseñas con nota, todas de PS5, lo dejan con 83: TheGamer y Screen Rant le ponen 90 y hablan de recuperar la emoción de los primeros Guitar Hero. Kotaku, sin nota, le pide arreglos en los menús, el rendimiento y la dificultad."
+    },
     {
      "fecha": "2026-08-25",
      "titulo": "SALE EL 10 DE DICIEMBRE, CON METALLICA Y LOS ROLLING STONES EN LA LISTA",

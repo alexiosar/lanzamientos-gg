@@ -58,6 +58,16 @@ un día sin pedir es cupo perdido. Lo que se mide (si salen de "sin indexar" las
 cambia por pedir otras. **Pedidas el 11/11:** las once primeras (de PS Plus a Aeruta); quedan
 Silver Palace, Dark Heresy, Hard West 2 y Hozy.
 
+## 10/12
+
+Salt and Sacrilege no va: es de 2027 sin día. Primero la página de PS Plus del mes (sumó el catálogo) y la ficha que cambió de fecha; después los tres estrenos de hoy que debutaron en Metacritic.
+
+- [ ] https://lanzamientos.lat/ps-plus-diciembre-2026 (suma el catálogo Extra y Deluxe)
+- [ ] https://lanzamientos.lat/juegos/mr-records (cambió de fecha: 25/3/2027)
+- [ ] https://lanzamientos.lat/juegos/stage-tour (sale hoy, 83 en Metacritic)
+- [ ] https://lanzamientos.lat/juegos/attack-on-titan-3 (sale hoy, 72 en Metacritic)
+- [ ] https://lanzamientos.lat/juegos/mouse-work (80 en Metacritic)
+
 ## 09/12
 
 Fichas nuevas del día. Con el límite de cinco por día, el orden para el 09/12 es: Ancestors, Armatus, Storyteller, Talaka y Yooka-Laylee (de la lista del 08/12 y de esta); el resto queda para el 10/12.

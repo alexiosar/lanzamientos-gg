@@ -55,6 +55,16 @@
 
 const NOTICIAS = [
   {
+    id: "ps-plus-catalogo-diciembre-2026",
+    fecha: "2026-12-09",
+    categoria: "SUSCRIPCIONES",
+    titulo: "EL CATÁLOGO DE PS PLUS DE DICIEMBRE TRAE ASTRO BOT, MASS EFFECT LEGENDARY EDITION Y DYNASTY WARRIORS: ORIGINS",
+    texto: "Sony anunció la tanda de diciembre para los planes Extra y Deluxe, que se juega desde el martes 15. Entran Astro Bot, el Juego del Año de 2024, la trilogía remasterizada de Mass Effect y Dynasty Warriors: Origins. The Alters ya está desde el 9, y el 22 se suman LEGO Party!, Marvel Cosmic Invasion y Tales of the Shire.\n\nDeluxe agrega dos más: el primer Ratchet & Clank, el de PS2, y Tetris Forever.",
+    fuente: "https://blog.latam.playstation.com/2026/12/09/catalogo-de-juegos-de-playstation-plus-para-diciembre-astro-bot-mass-effect-legendary-edition-dynasty-warriors-origins-y-mas/",
+    imagen: "https://image.api.playstation.com/vulcan/ap/rnd/202406/0500/0d05cb43413f28a641ac0c40fc272c70bbe194f6ade4b175.png",
+    pagina: "/ps-plus-diciembre-2026"
+  },
+  {
     id: "marvels-iron-man-anunciado",
     fecha: "2026-12-03",
     categoria: "ANUNCIOS",
