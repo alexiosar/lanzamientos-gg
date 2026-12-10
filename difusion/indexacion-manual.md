@@ -60,10 +60,10 @@ Silver Palace, Dark Heresy, Hard West 2 y Hozy.
 
 ## 10/12
 
-Salt and Sacrilege no va: es de 2027 sin día. Primero la página de PS Plus del mes (sumó el catálogo) y la ficha que cambió de fecha; después los tres estrenos de hoy que debutaron en Metacritic.
+Salt and Sacrilege no va: es de 2027 sin día. Primero la página de PS Plus del mes (sumó el catálogo) y la ficha que cambió de fecha; después los tres estrenos de hoy que debutaron en Metacritic. El 10/12 la cuota se terminó después de MR. RECORDS: las otras cuatro quedan para más tarde o para el 11/12.
 
 - [ ] https://lanzamientos.lat/ps-plus-diciembre-2026 (suma el catálogo Extra y Deluxe)
-- [ ] https://lanzamientos.lat/juegos/mr-records (cambió de fecha: 25/3/2027)
+- [x] https://lanzamientos.lat/juegos/mr-records (cambió de fecha: 25/3/2027) (10/12)
 - [ ] https://lanzamientos.lat/juegos/stage-tour (sale hoy, 83 en Metacritic)
 - [ ] https://lanzamientos.lat/juegos/attack-on-titan-3 (sale hoy, 72 en Metacritic)
 - [ ] https://lanzamientos.lat/juegos/mouse-work (80 en Metacritic)

@@ -332,6 +332,30 @@ impresiones por semana, con la posición entre 40 y 60.
 - **España da más impresiones que Latinoamérica** (8.439 contra 3.968 de México y 1.020 de
   Argentina) y el móvil rinde mejor que la computadora (posición 11,9 contra 24,1).
 
+### Lectura del 10/12/2026: tres fichas nuevas aparecen en Google por primera vez
+
+CSV de Rendimiento del 10/12, últimos 7 días contra los 7 anteriores (Search Console va dos o
+tres días atrasado).
+
+- **La semana subió un 22%:** 265 impresiones contra 218, todavía sin clics. Es la tercera semana
+  seguida en alza (al 03/12 eran unas 150). La posición media ponderada por impresiones no se
+  movió: 67, contra 66. La portada se lleva 197 de las 265.
+- **Contra la vara de enero** (más de 1.000 impresiones por semana o posición media mejor que 30):
+  falta casi cuatro veces el volumen, y la posición no se acerca.
+- **El dato nuevo:** tres fichas creadas después del 24/09 tienen impresiones por primera vez:
+  Grimkeep (posición 5), Baptiste (9) y Shrek 2 Remastered (56,5). Las tres se habían pedido a
+  mano. Al 13/11, de 208 fichas nuevas sólo una había tenido alguna impresión en tres meses. Es
+  poco volumen, pero es la primera señal de que Google vuelve a mostrar fichas nuevas, y las
+  muestra en el top 10 cuando alguien busca el nombre del juego.
+- Las búsquedas por nombre de juego (más consola) salen arriba: Mariachi Legends PS5 en 1,7,
+  Don't Fret en 5,5, Fall Up PS5 en 7, Train Sim World 7 PS5 en 18 a 27. Las genéricas
+  ("próximos lanzamientos videojuegos", "juegos lanzamientos") traen el volumen pero siguen en
+  72 a 85. `/archivo` aparece en 7,8.
+- España trae 114 impresiones y México 62. Por dispositivo: 163 de computadora y 91 de celular.
+- Medir el 17/12 si las fichas pedidas esta semana (Riders Republic, The Eminence in Shadow,
+  Armatus, Palia, Yooka-Laylee, Storyteller, Talaka, Space Chaser) siguen el camino de Grimkeep
+  y Baptiste.
+
 ### Lectura del 13/11/2026: las fichas nuevas no reciben ni una impresión
 
 CSV de Rendimiento del 13/11, que llega hasta el 10/11 (Search Console va dos o tres días
