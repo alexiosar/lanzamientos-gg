@@ -2,220 +2,13 @@
  "sitio": "LANZAMIENTOS.LAT",
  "descripcion": "Calendario de lanzamientos de videojuegos en español para PS5, PS4, Xbox, Switch y Switch 2.",
  "url": "https://lanzamientos.lat",
- "generado": "2026-12-10T16:44:09+00:00",
+ "generado": "2026-12-11T14:34:14+00:00",
  "licencia": "Uso libre citando la fuente con un enlace a lanzamientos.lat",
  "contacto": "contacto@lanzamientos.lat",
- "desde": "2026-12-10",
- "hasta": "2027-01-09",
- "total": 13,
+ "desde": "2026-12-11",
+ "hasta": "2027-01-10",
+ "total": 9,
  "juegos": [
-  {
-   "id": "professor-layton-nuevo-mundo-a-vapor",
-   "titulo": "EL PROFESOR LAYTON Y EL NUEVO MUNDO A VAPOR",
-   "fecha": "2026-12-10",
-   "plataformas": [
-    "SWITCH2",
-    "SWITCH",
-    "PS5"
-   ],
-   "genero": [
-    "PUZZLE",
-    "AVENTURA",
-    "ANIME"
-   ],
-   "desarrollador": "LEVEL-5",
-   "descripcion": "El regreso del profesor Layton después de más de una década. Puzles, misterio y una historia nueva ambientada en un mundo movido a vapor, con la estética y la música que definieron la saga.",
-   "trailer": "https://youtube.com/embed/9Sj0BXBNugQ",
-   "metacritic": null,
-   "imagen": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/co66va.jpg",
-   "gamepass": false,
-   "psplus": false,
-   "alta": "2026-07-31",
-   "url": "https://lanzamientos.lat/juegos/professor-layton-nuevo-mundo-a-vapor",
-   "noticias": [
-    {
-     "fecha": "2026-12-10",
-     "titulo": "SUPERA LAS 500.000 COPIAS",
-     "texto": "El día de su salida en Switch 2, Switch y PS5, las ventas totales ya pasan las 500.000 copias."
-    },
-    {
-     "fecha": "2026-11-19",
-     "titulo": "YA SE PUEDE RESERVAR EN SWITCH 2 Y SWITCH",
-     "texto": "Después de PS5 y PC, abrieron las reservas digitales en la eShop. Sale el 10 de diciembre."
-    },
-    {
-     "fecha": "2026-11-12",
-     "titulo": "YA SE PUEDE RESERVAR EN LA PS STORE",
-     "texto": "Desde hoy se puede comprar por adelantado la versión digital de PS5, y Level-5 presentó las voces del doblaje en inglés. Sale el 10 de diciembre."
-    },
-    {
-     "fecha": "2026-09-09",
-     "titulo": "YA TIENE DÍA: 10 DE DICIEMBRE",
-     "texto": "Nintendo lo confirmó en el Direct. Venía anunciado para fin de 2026 sin día, y ahora la eShop lo lista para el 10 de diciembre. Es el regreso de Layton después de más de una década."
-    }
-   ]
-  },
-  {
-   "id": "attack-on-titan-3",
-   "titulo": "ATTACK ON TITAN 3",
-   "fecha": "2026-12-10",
-   "plataformas": [
-    "XBOX",
-    "SWITCH2",
-    "PS5"
-   ],
-   "genero": [
-    "ACCION",
-    "ANIME",
-    "HACK AND SLASH"
-   ],
-   "desarrollador": "KOEI TECMO",
-   "descripcion": "Una recopilación de la serie de juegos de Attack on Titan que cuenta la historia de principio a fin, con escenas de los juegos anteriores rehechas, partes nuevas de la trama y combates contra los Nueve Titanes, que aparecen por primera vez. El equipo de maniobras tridimensionales da más libertad en el aire y los titanes se mueven de formas nuevas, menos previsibles. Suma expediciones fuera de los muros donde, como líder, se decide si pelear o retirarse, y controles simples para quien recién empieza.",
-   "trailer": "https://youtube.com/embed/1iqQUnT7nHw",
-   "metacritic": 72,
-   "metacriticUsuarios": null,
-   "critica": "Con veinte reseñas, todas de PS5, lo aprueban con matices: van de 60 a 90. Coinciden en que es el juego más ambicioso de la saga y el primero que cuenta la historia completa del anime, con un combate con el equipo de maniobras tridimensionales que engancha, un mundo abierto que se disfruta y la mirada nueva del líder de escuadrón. Los reparos: arranca muy lento, el ritmo es desparejo, los menús cansan, el combate se repite y arrastra problemas de los juegos anteriores.",
-   "imagen": "https://cdn2.steamgriddb.com/grid/cb07accc409bbb4c0adc6afb26cf351b.png",
-   "gamepass": false,
-   "psplus": false,
-   "alta": "2026-07-31",
-   "url": "https://lanzamientos.lat/juegos/attack-on-titan-3",
-   "noticias": [
-    {
-     "fecha": "2026-12-10",
-     "titulo": "SALE CON 72 EN METACRITIC",
-     "texto": "Veinte reseñas de PS5 lo dejan con 72. MonsterVine le pone 90 y lo llama un gran salto respecto de los dos anteriores; IGN, 70: le reconoce las peleas colgado de los ganchos, pero no el ritmo."
-    }
-   ]
-  },
-  {
-   "id": "stage-tour",
-   "titulo": "STAGE TOUR",
-   "fecha": "2026-12-10",
-   "plataformas": [
-    "XBOX",
-    "PS5"
-   ],
-   "genero": [
-    "MUSICA",
-    "ARCADE",
-    "MULTIJUGADOR"
-   ],
-   "desarrollador": "REDOCTANE GAMES",
-   "descripcion": "El regreso de los juegos de instrumentos de plástico, hecho por RedOctane, el estudio que creó Guitar Hero. Se toca guitarra, bajo, batería o voz sobre la autopista de notas de siempre, con más de noventa canciones con licencia y la posibilidad de armar banda de a varios, en la misma consola o por internet. La novedad es un modo gira con estructura roguelite, donde cada recorrido cambia, y un modo arcade para jugar con el joystick común, sin instrumento.",
-   "trailer": "https://youtube.com/embed/xU-qK6FyUoM",
-   "metacritic": 83,
-   "metacriticUsuarios": null,
-   "critica": "Con cinco reseñas, todas de PS5, lo reciben bien: las que tienen nota van de 70 a 90. Lo celebran como la vuelta de los juegos de instrumentos de plástico, con 95 canciones desde el arranque, la emoción de los primeros Guitar Hero y una buena puerta de entrada para quien nunca los jugó. Los reparos: el modo gira roguelite necesita ajustes, los menús y el rendimiento flojean y, para Kotaku, las dificultades media y difícil se pasan de exigentes.",
-   "imagen": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/cocriy.jpg",
-   "gamepass": false,
-   "psplus": false,
-   "alta": "2026-07-31",
-   "url": "https://lanzamientos.lat/juegos/stage-tour",
-   "noticias": [
-    {
-     "fecha": "2026-12-10",
-     "titulo": "SALE CON 83 EN METACRITIC",
-     "texto": "Las primeras reseñas con nota, todas de PS5, lo dejan con 83: TheGamer y Screen Rant le ponen 90 y hablan de recuperar la emoción de los primeros Guitar Hero. Kotaku, sin nota, le pide arreglos en los menús, el rendimiento y la dificultad."
-    },
-    {
-     "fecha": "2026-08-25",
-     "titulo": "SALE EL 10 DE DICIEMBRE, CON METALLICA Y LOS ROLLING STONES EN LA LISTA",
-     "texto": "RedOctane puso fecha en la gamescom: el 10 de diciembre en PS5 y Xbox. La lista arranca con más de noventa canciones de seis décadas, entre ellas temas de Metallica, The Rolling Stones, Red Hot Chili Peppers, Olivia Rodrigo, blink-182, Paramore, Slipknot y Muse, y el estudio avisó que va a seguir anunciando más antes del estreno. También hay más de 180 guitarras reales de Gibson, Epiphone y Kramer para coleccionar dentro del juego, y una línea propia de instrumentos que ya se puede reservar en la web oficial."
-    },
-    {
-     "fecha": "2026-08-25",
-     "titulo": "UN MODO GIRA ROGUELITE, KARAOKE Y SE PUEDE JUGAR SIN INSTRUMENTO",
-     "texto": "La novedad es el modo gira: una campaña roguelite donde cada recorrido trae decisiones y desafíos distintos para la banda. Aparte están la partida rápida, la práctica y el karaoke. Se juega con guitarra, bajo, batería o micrófono en cuatro dificultades, más un nivel Experto Plus exclusivo de la batería, y el modo arcade permite usar el joystick con cuatro o cinco carriles. El multijugador es cooperativo, local u online, con juego cruzado entre plataformas y cualquier combinación de instrumentos."
-    }
-   ]
-  },
-  {
-   "id": "shikhondo-blue-pieta",
-   "titulo": "SHIKHONDO: BLUE PIETA",
-   "fecha": "2026-12-10",
-   "relanzamiento": "En PC desde mayo de 2026",
-   "duracion": "≈ 0,7 h (historia)",
-   "plataformas": [
-    "PS5",
-    "SWITCH2",
-    "SWITCH"
-   ],
-   "genero": [
-    "SHOOTER",
-    "ARCADE",
-    "ANIME"
-   ],
-   "desarrollador": "DEERFARM",
-   "descripcion": "La continuación de Shikhondo: Soul Eater, ahora un shoot 'em up de desplazamiento lateral en el que dos cazadoras persiguen youkais por una ciudad moderna, entre rascacielos, un parque de diversiones y una estación de subte. Es un bullet hell con lluvias de balas muy dibujadas y el sistema Soul Collect: pasar rozando los disparos enemigos carga una barra que después se descarga en un ataque potente, así que cuanto más se arriesga, más se gana.",
-   "trailer": "https://youtube.com/embed/lkf94fQY-Gk",
-   "metacritic": null,
-   "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4445060/28a569d60b984adc45c6c9928186f22b24e0a9b3/library_capsule_2x.jpg",
-   "gamepass": false,
-   "psplus": false,
-   "alta": "2026-11-13",
-   "url": "https://lanzamientos.lat/juegos/shikhondo-blue-pieta",
-   "noticias": [
-    {
-     "fecha": "2026-11-13",
-     "titulo": "SALE EL 10 DE DICIEMBRE EN CONSOLAS",
-     "texto": "Llega a PS5, Switch 2 y Switch el 10 de diciembre, y la PS Store y la eShop de América ya lo tienen con fecha. En PC salió en mayo."
-    }
-   ]
-  },
-  {
-   "id": "schedule-i",
-   "titulo": "SCHEDULE I",
-   "fecha": "2026-12-10",
-   "relanzamiento": "En PC desde marzo de 2025",
-   "duracion": "≈ 18 h (historia) · 50 h (completo)",
-   "plataformas": [
-    "XBOX"
-   ],
-   "genero": [
-    "SIMULACION",
-    "COOP",
-    "INDIE"
-   ],
-   "desarrollador": "TVGS",
-   "descripcion": "El simulador de narcotráfico que se convirtió en uno de los fenómenos de Steam en 2025. Se llega a Hyland Point, una ciudad venida a menos de la costa oeste, sin plata ni contactos, y desde abajo se arma un imperio: cada droga tiene su proceso de producción, se descubren recetas con efectos especiales, se reparte a pie, en patineta o en auto, y después se contratan vendedores y empleados, se compran propiedades y se automatiza toda la cadena. La policía aprieta cada vez más y los carteles rivales no perdonan. Se juega solo o en cooperativo en línea.",
-   "trailer": "https://youtube.com/embed/dUxiQ1qN0rg",
-   "metacritic": null,
-   "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3164500/library_600x900_2x.jpg",
-   "gamepass": true,
-   "psplus": false,
-   "alta": "2026-12-07",
-   "url": "https://lanzamientos.lat/juegos/schedule-i",
-   "noticias": [
-    {
-     "fecha": "2026-12-07",
-     "titulo": "LLEGA A XBOX EL 10 DE DICIEMBRE, DIRECTO A GAME PASS",
-     "texto": "Sale en Xbox Series como versión preliminar, en acceso anticipado igual que en PC, y entra el mismo día a Game Pass Ultimate, Premium y PC Game Pass."
-    }
-   ]
-  },
-  {
-   "id": "arcade-archives-2-space-chaser",
-   "titulo": "ARCADE ARCHIVES 2: SPACE CHASER",
-   "fecha": "2026-12-10",
-   "relanzamiento": "Original de recreativa de Taito, 1979",
-   "plataformas": [
-    "XBOX"
-   ],
-   "genero": [
-    "ARCADE",
-    "RETRO"
-   ],
-   "desarrollador": "HAMSTER",
-   "descripcion": "El juego de recreativa de Taito de 1979. Se maneja una nave por un laberinto que hay que limpiar de puntos mientras persiguen misiles enemigos: se los puede esquivar aprovechando el terreno del centro o gastar combustible para acelerar y sacárselos de encima, que es donde está la gracia. Como el resto de Arcade Archives 2, suma un modo contrarreloj a los de siempre.",
-   "trailer": "https://youtube.com/embed/hvyMvqtjzsM",
-   "metacritic": null,
-   "imagen": "https://store-images.s-microsoft.com/image/apps.9070.13794526364673471.52992a3b-a05d-42db-9c7b-4362c3a2fd4a.ca43034a-f2c0-456f-bd88-25b01ef5682f?w=600&h=900&format=jpg",
-   "gamepass": false,
-   "psplus": false,
-   "alta": "2026-12-09",
-   "url": "https://lanzamientos.lat/juegos/arcade-archives-2-space-chaser"
-  },
   {
    "id": "path-of-exile-2",
    "titulo": "PATH OF EXILE 2",
@@ -241,6 +34,11 @@
    "alta": "2026-12-07",
    "url": "https://lanzamientos.lat/juegos/path-of-exile-2",
    "noticias": [
+    {
+     "fecha": "2026-12-11",
+     "titulo": "SALE HOY LA VERSIÓN 1.0, GRATIS",
+     "texto": "Deja el acceso anticipado con el cierre de la campaña, dos clases nuevas, tres facciones rivales para jurarles lealtad y asedios a castillos en el Atlas. Arranca además la liga Conquerors of Wraeclast, con cosméticos exclusivos por completar sus desafíos."
+    },
     {
      "fecha": "2026-12-07",
      "titulo": "LA VERSIÓN 1.0 SALE EL 11 DE DICIEMBRE",
@@ -369,6 +167,68 @@
    "psplus": false,
    "alta": "2026-12-08",
    "url": "https://lanzamientos.lat/juegos/yooka-laylee-and-the-impossible-lair-definitive-edition"
+  },
+  {
+   "id": "quasimorph",
+   "titulo": "QUASIMORPH",
+   "fecha": "2026-12-17",
+   "relanzamiento": "En PC desde julio de 2026, y antes en acceso anticipado desde 2023",
+   "plataformas": [
+    "XBOX"
+   ],
+   "genero": [
+    "ESTRATEGIA",
+    "RPG",
+    "ROGUELIKE",
+    "INDIE"
+   ],
+   "desarrollador": "MAGNUM SCRIPTUM",
+   "descripcion": "Un roguelike táctico por turnos que mezcla cyberpunk y horror corporal. Se dirige una compañía militar privada que acepta contratos de corporaciones en bases planetarias, laboratorios secretos y naves destruidas. Lo que se saca de cada misión queda; si el mercenario muere se pierde todo lo que llevaba encima, y se imprime un clon para volver a intentarlo.",
+   "trailer": "https://youtube.com/embed/QBqlevHov1I",
+   "metacritic": null,
+   "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2059170/library_600x900_2x.jpg",
+   "gamepass": false,
+   "psplus": false,
+   "alta": "2026-12-10",
+   "url": "https://lanzamientos.lat/juegos/quasimorph",
+   "noticias": [
+    {
+     "fecha": "2026-12-10",
+     "titulo": "LLEGA A XBOX EL 17 DE DICIEMBRE",
+     "texto": "La tienda de Xbox lo tiene para el 17 de diciembre. La PS Store ya lo lista, todavía sin fecha."
+    }
+   ]
+  },
+  {
+   "id": "cast-n-chill",
+   "titulo": "CAST N CHILL",
+   "fecha": "2026-12-21",
+   "relanzamiento": "En PC desde junio de 2025 y en Switch y Switch 2 desde diciembre de 2025",
+   "plataformas": [
+    "XBOX"
+   ],
+   "genero": [
+    "CASUAL",
+    "SIMULACION",
+    "RELAX",
+    "INDIE"
+   ],
+   "desarrollador": "WOMBAT BRAWLER",
+   "descripcion": "Un juego de pesca tranquilo, en pixel art: se recorren lagos, ríos y el mar en compañía de un perro, se vende lo que se pesca y se mejoran cañas y reeles para ir por especies raras y legendarias. Tiene dieciséis lugares de pesca, cada uno con sus propios peces.",
+   "trailer": "https://youtube.com/embed/qclhXTnqWVw",
+   "metacritic": null,
+   "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3483740/library_600x900_2x.jpg",
+   "gamepass": false,
+   "psplus": false,
+   "alta": "2026-12-10",
+   "url": "https://lanzamientos.lat/juegos/cast-n-chill",
+   "noticias": [
+    {
+     "fecha": "2026-12-10",
+     "titulo": "LLEGA A XBOX EL 21 DE DICIEMBRE",
+     "texto": "La tienda de Xbox lo tiene para el 21 de diciembre. La PS Store ya lo lista, todavía sin fecha."
+    }
+   ]
   },
   {
    "id": "power-racing-bundle-4",

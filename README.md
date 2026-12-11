@@ -1900,7 +1900,7 @@ ampliarlas**: si en un mes no reciben impresiones, se revisa si valen la pena.
    | Cotton Reboot! High Tension! | + PS4, Switch | No está en la eShop |
    | Rogue Reigns · Stage Tour · Wo Long 2 | + Switch 2 | Ninguno está en la eShop |
    | Sonic Pico Park · Fate/EXTRA Record · Muramasa: Revenant Blades | + Switch y Switch 2 | Ninguno está en la eShop |
-   | Danganronpa 2x2 | + Switch, Switch 2, Xbox | No está en la eShop ni en Xbox |
+   | Danganronpa 2x2 | + Switch, Switch 2, Xbox | Xbox cargado el 10/12 (14/1). Switch y Switch 2: no están en la eShop |
    | Wandering Sword | + Switch, Xbox, Switch 2 | Ídem |
    | Dragon Quest Monsters: The Withered World | + Xbox | Xbox no lo lista |
    | Silent Hill: Townfall | + Switch 2 y Xbox el 24/03/2027 | Ni la eShop ni Xbox lo tienen. Coincide con el fin de la exclusividad de seis meses, pero sin tienda no se carga |
@@ -1936,7 +1936,7 @@ ampliarlas**: si en un mes no reciben impresiones, se revisa si valen la pena.
    | Warhammer 40,000: Boltgun (Switch 2) · Hell is Us (Switch 2) · Cities: Skylines (Switch 2) · Harold Halibut · Eriksholm · Bubble Bobble 4 Friends: The Baron is Back · Shin chan (los dos) · Castlebound · Outbreak: Dead City · Piece by Piece | Switch o Switch 2, con día | Ninguno está en la eShop europea |
    | Supermarket Simulator · Among Us Story: On Guard · Rogue Reigns (28/10) | Con día | No están en la PS Store ni en la tienda de Xbox |
    | VOID/BREAKER | + Xbox el 4/11 | Xbox lo vende como "versión preliminar" (Game Preview): es acceso anticipado, no un lanzamiento |
-   | Arizona Sunshine Remake | PS5, Xbox y Switch 2 el 21/01/2027 | La PS Store tiene un "Arizona Sunshine" de PS5 en preventa para esa fecha, pero en Steam el remake es de realidad virtual y la ficha de PS no lo aclara. Xbox y la eShop no lo listan |
+   | Arizona Sunshine Remake | PS5, Xbox y Switch 2 el 21/01/2027 | **Cargado el 10/12** como Arizona Sunshine (PS5 y Xbox, 21/1): es una versión sin visor, en tercera persona. Switch 2: la eShop no lo lista |
    | Reshine · Gravhounds · RACCOIN | Con día o mes | Las tiendas los listan sin fecha |
    | Frostpunk | + Switch 2 | La eShop sólo tiene la de Switch, que ya está cargada |
    | Terrible Lizards (PS5) | + PS5 | La PS Store tiene el 29/10 pero no dice qué consola. Quedó cargado sólo en Xbox |
@@ -1994,6 +1994,28 @@ ampliarlas**: si en un mes no reciben impresiones, se revisa si valen la pena.
    de apoyo, del 2/12) y Ooe (Switch, 24/12). Las diferencias de un día con la eShop europea
    (Layton, Tomb Raider: Legacy of Atlantis, Final Fantasy VII Revelation) son de huso horario o
    de región. **PS Store y Xbox quedaron otra vez sin barrer.**
+
+   **Barrido del 10/12/2026: PS Store y Xbox**, sin releases.com (sigue detrás de la
+   verificación de Cloudflare y no se insiste). Xbox: la grilla de xbox.com ordenada por fecha de
+   salida, de la más lejana a la más cercana (`/en-US/games/browse?orderby=ReleaseDate+desc`, 23
+   veces "Load more": 575 productos, de mayo de 2027 a octubre de 2026), con las fechas sacadas
+   de displaycatalog en lotes de 20 ids y cruzadas por nombre contra el calendario. PS Store: la
+   categoría de preventas (`/en-us/category/3bf499d7-7acf-4931-97dd-2667494ee2c9/1`), que es
+   una selección de Sony de 55 productos y no el catálogo entero. **Se cargaron 7**: Titan Quest
+   II (PS5 y Xbox, 15/1; esperaba en pendientes desde el 23/09 a que una tienda tuviera día),
+   Broken Sword - Las Fuerzas del Mal: Reforged (PS5, Xbox y Switch, 21/1), Arizona Sunshine (PS5
+   y Xbox, 21/1: la versión sin visor, en tercera persona), Curse of the Crimson Stag (Xbox,
+   18/1; PS5 sin día), Quasimorph (Xbox, 17/12; PS5 sin día), Cast n Chill (Xbox, 21/12; PS5 sin
+   día) y Monster Jam Mania (Xbox, 18/2, anunciado ese mismo día; las demás tiendas todavía no lo
+   listan). Danganronpa 2x2 suma Xbox (14/1). **No se cargaron**: Gaelco Sports Collection
+   (Xbox 21/1, la PS Store sigue sin día), Space Grunts: Chrono Shard, Mad Games Tycoon 2, Halver,
+   Haul Yeah!, Rock, Paper, Rumble, Bad Magpie, PBA Pro Bowling 2027, Alphadia F y Dragon Ruins
+   II (chicos o reediciones sin cobertura), y los simuladores y juegos de relleno de PlayWay,
+   Ultimate Games, eastasiasoft y similares (Pharmacy Store Simulator, Village Merchant, Fell &
+   Sell, Animal Shelter 2, I Am Jesus Christ, Winter Resort Simulator 3, Meat Grinder y otros).
+   Heidi's Legacy ya estaba descartado. Las dos fechas de Xbox que no coinciden con las nuestras
+   son de otros productos: Romancing SaGa 3 tiene una segunda ficha para el 16/2 (la nuestra, del
+   4/2, es la principal) y el "Halloween" del 21/1 es Halloween Hellweave, otro juego.
 
    **Las reediciones de HAMSTER que faltaban** (unas cuarenta entre junio y septiembre, con
    cuatro cargadas) **no se van a buscar**: el usuario decidió el 24/09 cargarlas sólo de
@@ -2174,7 +2196,7 @@ y abrir http://localhost:8080
   | Console Archives: Karate Champ (Switch 2) | 24 de septiembre (Gematsu, 23/09) | **Ya está cargado en PS5**, que ese día ya lo tenía a la venta. Ni la eShop europea ni la de Nintendo US lo listan |
   | Arcade Archives 2: Xevious 3D/G (Switch 2) | 24 de septiembre (Gematsu, 23/09) | **Ya está cargado en PS5 y Xbox**, las dos con el juego a la venta. Ni la eShop europea ni la de Nintendo US lo listan |
   | Heartworm (Switch 2 y Switch) | 1 de octubre en las seis plataformas (Gematsu, 23/09) | **Ya está cargado en PS5, PS4 y Xbox**, que salieron ese día. La eShop no tiene ninguna de las dos versiones de Nintendo |
-  | Titan Quest II | 19 de enero de 2027 en PS5 y Xbox (Gematsu, 23/09) | La PS Store dice "por determinar" y Xbox tiene una ficha vieja del acceso anticipado de PC, sin la fecha nueva |
+  | Titan Quest II | 19 de enero de 2027 en PS5 y Xbox (Gematsu, 23/09) | **Cargado el 10/12**: la PS Store y Xbox lo tienen para el 15 de enero |
   | Harvest Moon: Echoes of Teradea (Switch 2) | 15 de octubre (Natsume, 25/08) | La de Switch ya está en la eShop desde el 24/09. La de Switch 2 sigue cargada por el comunicado de Natsume, pero todavía sin ficha de tienda |
   | Deck of Haunts (Switch y Switch 2) | 8 de octubre (DANGEN, 24/09) | **Ya está cargado en PS5 y Xbox**: el anuncio del 24/09 confirmó que la ficha sin plataforma de la PS Store es la de PS5. La eShop no lo lista |
   | Fangtopia | 26 de octubre en PS5 y Switch 2 (releases.com) | La PS Store tiene la fecha pero no la plataforma, y Nintendo no lo lista |
@@ -2251,6 +2273,7 @@ y abrir http://localhost:8080
   | Corpse Party II: Darkness Distortion (PS5, PS4, Switch 2, Switch) · Nickelodeon Cozy Adventures (PS5, Xbox, Switch 2, Switch) · Lenin Street Geek Shop · Switch de Nitro Kid | 22/7/2027, sin fecha, 22/1/2027 y 19/1/2027 (Gematsu, 7-8/12) | **Corpse Party II se retrasó al 22 de julio de 2027 y suma Switch 2**, pero la PS Store lo tiene como "Announced" sin fecha y no figura en la eShop ni en Xbox: cargarlo cuando alguna tienda tenga el día. Nickelodeon Cozy Adventures está en Xbox y Steam sin fecha. Lenin Street Geek Shop sólo figura en Steam (simulador de tienda: probablemente relleno). Nitro Kid se cargó en PS5 y Xbox; sumar Switch cuando aparezca en la eShop. **Cassette Beasts 2002**: el estudio anunció el 4/3/2027 en Steam (3/12), pero la PS Store y Xbox siguen con marzo sin día; pasarlo a fecha cuando alguna tienda lo tenga |
   | Cairn (Xbox) · Nickelodeon Cozy Adventures (PS5) · Storyteller: Special Edition (Xbox, Switch 2) · Arcade Archives 2 Space Chaser (PS5, Switch 2) · Console Archives Front Line · Xplorite · Gunny Ascend · SOPA: Tale of the Stolen Potato (Switch) · Memory of Memorie · Llamalandia · METEORA · RollerCoaster Tycoon Wonderworks | Primavera boreal de 2027, primavera de 2027, 20/1/2027, 10/12, 10/12, 18/3/2027, 11/2/2027, 5/2/2027, marzo de 2027, sin fecha, primavera de 2027 y 21/1/2027 en acceso anticipado (Xbox Wire, PS Blog y Gematsu, 8-9/12) | Ninguno tiene respaldo de tienda con día: Cairn y Nickelodeon están en Xbox sin día; Storyteller sólo tiene fecha en la PS Store (cargado en PS5); Space Chaser sólo en Xbox (cargado ahí); Front Line, Xplorite, Gunny Ascend, SOPA y METEORA no figuran en ninguna tienda de consola; Memory of Memorie (PS Store, marzo) es una aventura de productividad, cerca del relleno; RollerCoaster Tycoon Wonderworks parece sólo de PC. El feed de Gematsu salta del 8/12 a las 13:25 al 8/12 a las 19:09: ese rato no se pudo revisar |
   | Design and Conjure · Rizz Dungeon: Skeleton Key to My Heart · Star Wars: Knights of the Old Republic Remake · Lost & Found: A This Bed We Made Story (PS5) | 23/4/2027, 9/2/2027, sin fecha y 9/12 (Gematsu, 9-10/12) | Design and Conjure tiene el 23/4 sólo en Steam; Xbox lo lista sin día y no está en la PS Store ni en la eShop: cargarlo cuando una tienda de consola tenga el día. Rizz Dungeon no figura en ninguna tienda de consola. KOTOR Remake: apareció la página de Microsoft Store con tráiler, sin fecha. Lost & Found es una historia corta (6,99 dólares) del universo de This Bed We Made, que no está en el calendario |
+  | It Takes Another Two · Ace Attorney: Next Chapter · BioShock Memento Mori · Atomic Heart: The Cube · The Fall of Sil Myrrha · The Witcher IV · BioShock (remake) | 2028, sin fecha, sin fecha, sin fecha, sin fecha, 2028 y 2028 (The Game Awards, PS Blog y Xbox Wire, 10/12) | Ninguno tiene fecha en 2027: It Takes Another Two figura en Steam para 2028 y Ace Attorney: Next Chapter sin fecha (PS5, Xbox y Switch 2). Cargados de la misma noche: Armored Core Prisoner's Vigil, Back 4 Blood 2 (27/5), Injustice 3 (27/4), Judas, Crossfire, Dawnfire, Tales of the Abyss Reprise, The Simpsons: Hit & Run (verano boreal), Nekome: Nazi Hunter (primer trimestre) y Sword & Fairy: The Twin Blades (28/5, PS5). Spyro y Lords of the Fallen II tienen día. El feed de Gematsu salta del 10/12 a las 13:04 al 11/12 a las 02:30 (la página 2 da 403): ese rato se cubrió con los resúmenes de PS Blog y Xbox Wire |
   | Doom Breaker · Everbloom (PS5, Xbox) · Fourteen Years of Flames · Dispatch Season 2 · Survival Machine (Xbox) · Marvel's Iron Man | Sin fecha, 2027, sin fecha, sin fecha ni plataformas, 4/12 y 2027 (Gematsu, Xbox Wire y prensa, 4-7/12) | Ninguno tiene día, salvo Survival Machine, que ya salió en Xbox el 4 (en PC desde junio). Dispatch Season 2 va como noticia en la ficha de Dispatch. **Iron Man ya tiene año (2027) y un Direct el 20/1**, pero no figura en ninguna tienda ni hay tapa en IGDB o SteamGridDB: cargar la ficha cuando aparezca su página en la PS Store o en Xbox. Sanitarium Enhanced sale en Switch "poco después" del 15/12: sumar Switch cuando tenga día. Rayman Origins: Enhanced Edition sigue sin PS5 en la PS Store. El feed de Gematsu arranca el 4/12 a las 2: lo de la tarde del 3/12 no se pudo revisar (Cloudflare) |
   | Resumen de Xbox del 30/11 al 4/12 · The Streamer's Alt Account Labyrinth · Radio Rain, The Botanist and the Translator y Blokkan (Team Cherry Presents) | 30/11 a 4/12, sin fecha en Switch y sólo PC (Xbox Wire y Gematsu, 27/11) | Del resumen de Xbox entraron Winx Club: Moonlight Quest y Rayman Origins: Enhanced Edition (en la PS Store de Estados Unidos todavía no figura solo: sumar PS5 cuando aparezca); el resto es relleno. El 3/12 de Dumpster Gang es la fecha de PC: en consolas sigue en marzo de 2027. Labyrinth llega a Switch más adelante, sin fecha; los tres de Team Cherry Presents salen sólo en PC |
   | Console Archives Mezase!! SENKYU-OH · Retail Hell · Hack '95 · Funghi Days · Digimon Alysion | 26/11, sin fecha, 2027, sin fecha y ya salió (Gematsu, 26/11) | **Ninguno entra por ahora**: SENKYU-OH tiene el texto sólo en japonés (lo avisa la PS Store); Retail Hell no tiene fecha en consolas; Hack '95 es de 2027 y no confirma consolas; Funghi Days (Nameko) no tiene fecha; Digimon Alysion es para celulares. Dirt Dash, en cambio, sí quedó cargado |

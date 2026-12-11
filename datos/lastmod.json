@@ -1,11 +1,11 @@
 {
  "/": {
-  "hash": "c353bd5c088cce16",
-  "lastmod": "2026-12-10"
+  "hash": "7b97beff26b08a94",
+  "lastmod": "2026-12-11"
  },
  "/abril-2027": {
-  "hash": "8522039b29ffb2f1",
-  "lastmod": "2026-12-08"
+  "hash": "8f7a1e377142cb6a",
+  "lastmod": "2026-12-11"
  },
  "/acerca": {
   "hash": "713da73d863469c8",
@@ -24,16 +24,16 @@
   "lastmod": "2026-09-09"
  },
  "/diciembre-2026": {
-  "hash": "3460ca6038ef3284",
-  "lastmod": "2026-12-10"
+  "hash": "966c5e5363833072",
+  "lastmod": "2026-12-11"
  },
  "/enero-2027": {
-  "hash": "7a37d7bba8432837",
-  "lastmod": "2026-12-09"
+  "hash": "f64312b9d705b2ec",
+  "lastmod": "2026-12-10"
  },
  "/febrero-2027": {
-  "hash": "ac037f59d0cf8bc5",
-  "lastmod": "2026-12-08"
+  "hash": "c6a5223fe91267ca",
+  "lastmod": "2026-12-10"
  },
  "/game-pass-diciembre-2026": {
   "hash": "ff9810f4ce73b439",
@@ -56,20 +56,20 @@
   "lastmod": "2026-11-18"
  },
  "/juegos/9-rip-sequel": {
-  "hash": "c7643e1e49de9af9",
-  "lastmod": "2026-11-16"
+  "hash": "9cde4829ee9653e4",
+  "lastmod": "2026-12-10"
  },
  "/juegos/a-game-about-digging-a-hole-together": {
-  "hash": "14b17e2b11d0a696",
-  "lastmod": "2026-12-07"
+  "hash": "3f58f4e71a90bdb0",
+  "lastmod": "2026-12-10"
  },
  "/juegos/ace-combat-8-wings-of-theve": {
-  "hash": "343a5bbac9ab5fde",
-  "lastmod": "2026-12-09"
+  "hash": "7bfc5a103a6d53ad",
+  "lastmod": "2026-12-11"
  },
  "/juegos/acts-of-blood": {
-  "hash": "d4ee33853d916307",
-  "lastmod": "2026-12-10"
+  "hash": "4a587621985f7c27",
+  "lastmod": "2026-12-11"
  },
  "/juegos/adorable-adventures-switch-2": {
   "hash": "365623316b88a77f",
@@ -112,16 +112,16 @@
   "lastmod": "2026-12-03"
  },
  "/juegos/aliens-fireteam-elite-2": {
-  "hash": "7fc2d08f78d8f328",
-  "lastmod": "2026-11-23"
+  "hash": "ffaa9ec958d45e4e",
+  "lastmod": "2026-12-11"
  },
  "/juegos/aloft": {
   "hash": "b830c6176896c3b4",
   "lastmod": "2026-12-01"
  },
  "/juegos/ananta": {
-  "hash": "ed8c1d617569cc15",
-  "lastmod": "2026-12-08"
+  "hash": "a35fbb28514606f5",
+  "lastmod": "2026-12-10"
  },
  "/juegos/ancestors-the-humankind-odyssey": {
   "hash": "ae843800218bec84",
@@ -200,12 +200,20 @@
   "lastmod": "2026-11-16"
  },
  "/juegos/arctic-eggs": {
-  "hash": "155c960ea745c4e2",
-  "lastmod": "2026-11-16"
+  "hash": "a3e654bbd7a56a13",
+  "lastmod": "2026-12-10"
+ },
+ "/juegos/arizona-sunshine": {
+  "hash": "81fe0a669e8f1a8a",
+  "lastmod": "2026-12-10"
  },
  "/juegos/armatus": {
-  "hash": "8060a205053b9dfd",
-  "lastmod": "2026-12-08"
+  "hash": "d67d1d1995e2d9a9",
+  "lastmod": "2026-12-10"
+ },
+ "/juegos/armored-core-prisoners-vigil": {
+  "hash": "2e9b0d826fa9a823",
+  "lastmod": "2026-12-11"
  },
  "/juegos/artis-impact": {
   "hash": "9bd641418c7a3640",
@@ -220,24 +228,24 @@
   "lastmod": "2026-11-23"
  },
  "/juegos/astonishia-story": {
-  "hash": "3feb7c2965748cb6",
-  "lastmod": "2026-12-08"
+  "hash": "eb7e799e5a0a9a33",
+  "lastmod": "2026-12-10"
  },
  "/juegos/asylum": {
   "hash": "75464f299c9074ba",
   "lastmod": "2026-11-16"
  },
  "/juegos/at-fates-end": {
-  "hash": "89515449181f09ad",
-  "lastmod": "2026-11-25"
+  "hash": "a43655bf5ea55d0f",
+  "lastmod": "2026-12-11"
  },
  "/juegos/atelier-karia": {
   "hash": "845d2b2678ae40c6",
   "lastmod": "2026-11-27"
  },
  "/juegos/attack-on-titan-3": {
-  "hash": "feead47cd851c2c0",
-  "lastmod": "2026-12-10"
+  "hash": "1daa7149c2bced4b",
+  "lastmod": "2026-12-11"
  },
  "/juegos/au-revoir": {
   "hash": "98568bc1a0941d14",
@@ -254,6 +262,10 @@
  "/juegos/azure-striker-gunvolt-trilogy-enhanced": {
   "hash": "5d0df5304792e26e",
   "lastmod": "2026-11-16"
+ },
+ "/juegos/back-4-blood-2": {
+  "hash": "777cd56a2d864743",
+  "lastmod": "2026-12-11"
  },
  "/juegos/back-to-the-dawn": {
   "hash": "a9e4dca6ad3892f4",
@@ -296,24 +308,24 @@
   "lastmod": "2026-11-11"
  },
  "/juegos/bestiario": {
-  "hash": "b3bed04a9441661c",
-  "lastmod": "2026-12-08"
+  "hash": "518ab63ba26447a3",
+  "lastmod": "2026-12-11"
  },
  "/juegos/beyblade-x-evobattle": {
   "hash": "af24c4578a6c7254",
   "lastmod": "2026-11-16"
  },
  "/juegos/big-walk": {
-  "hash": "7e57f8182ed5fba7",
-  "lastmod": "2026-11-11"
+  "hash": "ba229aee7eb64623",
+  "lastmod": "2026-12-11"
  },
  "/juegos/bioeden": {
   "hash": "f25ebc4ae95624d7",
   "lastmod": "2026-11-16"
  },
  "/juegos/blighted": {
-  "hash": "4df4b8e8ab8d269a",
-  "lastmod": "2026-12-10"
+  "hash": "ac3725350519f403",
+  "lastmod": "2026-12-11"
  },
  "/juegos/blood-dungeon": {
   "hash": "c92fb3229699aea6",
@@ -359,9 +371,13 @@
   "hash": "eb7fac66be499d4e",
   "lastmod": "2026-12-08"
  },
+ "/juegos/broken-sword-the-smoking-mirror-reforged": {
+  "hash": "7fb509200cf04e83",
+  "lastmod": "2026-12-10"
+ },
  "/juegos/brokenlore-ascend": {
-  "hash": "0180cbd33d526528",
-  "lastmod": "2026-12-08"
+  "hash": "7b8d317b02ae334f",
+  "lastmod": "2026-12-10"
  },
  "/juegos/brokenlore-dont-lie": {
   "hash": "ebe8722eb67cf2b1",
@@ -376,56 +392,60 @@
   "lastmod": "2026-11-16"
  },
  "/juegos/cairn-switch-2": {
-  "hash": "52b91589308cabfb",
-  "lastmod": "2026-11-11"
+  "hash": "0f207fa473db28b8",
+  "lastmod": "2026-12-11"
  },
  "/juegos/call-of-duty-modern-warfare-4": {
-  "hash": "dd00b0c2fc413c92",
-  "lastmod": "2026-12-10"
+  "hash": "2ffe544c51ab78c0",
+  "lastmod": "2026-12-11"
  },
  "/juegos/captain-tsubasa-2-world-fighters": {
   "hash": "e391712dc03ac0e0",
   "lastmod": "2026-11-23"
  },
  "/juegos/case-solved-the-london-files": {
-  "hash": "d2590626c7c9b5b3",
-  "lastmod": "2026-11-11"
+  "hash": "4212c6e92c92ca05",
+  "lastmod": "2026-12-10"
  },
  "/juegos/cassette-beasts-2002": {
   "hash": "c9f5b959c69ef5d5",
   "lastmod": "2026-12-08"
  },
- "/juegos/castlevania-belmonts-curse": {
-  "hash": "4a2842cbbb9219fc",
+ "/juegos/cast-n-chill": {
+  "hash": "7721f2947045fea1",
   "lastmod": "2026-12-10"
+ },
+ "/juegos/castlevania-belmonts-curse": {
+  "hash": "a9a6e924e76edeb6",
+  "lastmod": "2026-12-11"
  },
  "/juegos/chained-beasts": {
   "hash": "39eeeb4c0cdca168",
   "lastmod": "2026-11-16"
  },
  "/juegos/chivalware": {
-  "hash": "2758e3a42346a6d1",
-  "lastmod": "2026-11-16"
+  "hash": "867f5f3bc27a0206",
+  "lastmod": "2026-12-10"
  },
  "/juegos/chronoscript-the-endless-end": {
-  "hash": "ed2873a5e884c1e3",
-  "lastmod": "2026-12-10"
+  "hash": "6f22277068547252",
+  "lastmod": "2026-12-11"
  },
  "/juegos/chronoscript-the-endless-end-xbox": {
-  "hash": "75e2eadc741405e7",
-  "lastmod": "2026-12-01"
+  "hash": "dc17c392754ca23e",
+  "lastmod": "2026-12-11"
  },
  "/juegos/cities-skylines-switch-2": {
-  "hash": "fe158e2c1d6406d4",
-  "lastmod": "2026-12-10"
+  "hash": "87e1037b34cf484d",
+  "lastmod": "2026-12-11"
  },
  "/juegos/city-of-none": {
-  "hash": "82941d19f9502cdc",
-  "lastmod": "2026-12-08"
+  "hash": "b4930f21f7d98105",
+  "lastmod": "2026-12-11"
  },
  "/juegos/clive-barkers-hellraiser-revival": {
-  "hash": "8017332af702ecfa",
-  "lastmod": "2026-12-10"
+  "hash": "6463343e19c53803",
+  "lastmod": "2026-12-11"
  },
  "/juegos/cloverpit": {
   "hash": "7b43371c2111f72d",
@@ -468,12 +488,12 @@
   "lastmod": "2026-11-16"
  },
  "/juegos/control-resonant": {
-  "hash": "475fb8f9f88ab929",
-  "lastmod": "2026-12-10"
+  "hash": "78f56492bf8bf6be",
+  "lastmod": "2026-12-11"
  },
  "/juegos/coral-island-switch-2": {
-  "hash": "ada05231d5427341",
-  "lastmod": "2026-12-10"
+  "hash": "65aab881b22c766e",
+  "lastmod": "2026-12-11"
  },
  "/juegos/corner-shop-nightshift": {
   "hash": "995e081b6b3c4599",
@@ -492,12 +512,16 @@
   "lastmod": "2026-11-16"
  },
  "/juegos/crimson-moon": {
-  "hash": "edb9764bd4d30982",
-  "lastmod": "2026-11-26"
+  "hash": "3f664b337707c307",
+  "lastmod": "2026-12-11"
  },
  "/juegos/croc-2-kingdom-of-the-gobbos": {
   "hash": "f9d5d2d907d22c22",
   "lastmod": "2026-12-09"
+ },
+ "/juegos/crossfire": {
+  "hash": "733f33c77826810a",
+  "lastmod": "2026-12-11"
  },
  "/juegos/crymelight": {
   "hash": "b535d9f48f1fe608",
@@ -523,17 +547,25 @@
   "hash": "41da0f6962fc3b00",
   "lastmod": "2026-12-08"
  },
+ "/juegos/curse-of-the-crimson-stag": {
+  "hash": "3640520c928fd224",
+  "lastmod": "2026-12-10"
+ },
  "/juegos/d-topia": {
   "hash": "4819543b66d980f9",
   "lastmod": "2026-11-11"
  },
  "/juegos/danganronpa-2x2": {
-  "hash": "4013c43526f20868",
-  "lastmod": "2026-12-08"
+  "hash": "e3b2a7cd824ecc18",
+  "lastmod": "2026-12-10"
  },
  "/juegos/danger-mouse": {
   "hash": "7923a0a708b3cf36",
   "lastmod": "2026-11-27"
+ },
+ "/juegos/dawnfire": {
+  "hash": "9a5a703aa96d927e",
+  "lastmod": "2026-12-11"
  },
  "/juegos/deathbulge-battle-of-the-bands": {
   "hash": "ed465ee96090ebd3",
@@ -548,8 +580,8 @@
   "lastmod": "2026-11-16"
  },
  "/juegos/deep-rock-galactic-survivor": {
-  "hash": "c489f41b453356ec",
-  "lastmod": "2026-12-10"
+  "hash": "7f02daf84f360960",
+  "lastmod": "2026-12-11"
  },
  "/juegos/defender-of-the-crown-the-legend-returns": {
   "hash": "ceff2d67289aa56c",
@@ -564,8 +596,8 @@
   "lastmod": "2026-11-27"
  },
  "/juegos/demon-tides": {
-  "hash": "53aeb17e7cd01e64",
-  "lastmod": "2026-12-08"
+  "hash": "ffa6121b1984ce54",
+  "lastmod": "2026-12-10"
  },
  "/juegos/demons-night-fever": {
   "hash": "a7f25c84e976c245",
@@ -624,8 +656,8 @@
   "lastmod": "2026-12-08"
  },
  "/juegos/dokapon-kingdom-connect-2": {
-  "hash": "d9f837fbdb5f8859",
-  "lastmod": "2026-11-11"
+  "hash": "48a55556942d9c0a",
+  "lastmod": "2026-12-11"
  },
  "/juegos/dont-fret": {
   "hash": "fcc4c1dc1b46ec98",
@@ -636,20 +668,20 @@
   "lastmod": "2026-11-13"
  },
  "/juegos/dragon-ball-xenoverse-3": {
-  "hash": "23ccc888517c16fb",
-  "lastmod": "2026-11-11"
+  "hash": "20ac2504bc8cccf2",
+  "lastmod": "2026-12-11"
  },
  "/juegos/dragon-quest-monsters-the-withered-world": {
-  "hash": "1aeca671ba4f82cd",
-  "lastmod": "2026-12-10"
+  "hash": "db970d452a5e00a4",
+  "lastmod": "2026-12-11"
  },
  "/juegos/dragon-quest-xi-echoes-of-an-elusive-age": {
   "hash": "f269fd7355256a68",
   "lastmod": "2026-12-09"
  },
  "/juegos/dragons-dogma-2-dark-arisen": {
-  "hash": "9e87ea2d9ff49dab",
-  "lastmod": "2026-12-09"
+  "hash": "afac95e8bb0781f0",
+  "lastmod": "2026-12-11"
  },
  "/juegos/dream-cage": {
   "hash": "871999788b089122",
@@ -692,8 +724,8 @@
   "lastmod": "2026-11-11"
  },
  "/juegos/ea-sports-fc-27": {
-  "hash": "7fc1c394d365d96d",
-  "lastmod": "2026-12-10"
+  "hash": "ce270fbee8300e04",
+  "lastmod": "2026-12-11"
  },
  "/juegos/earth-defense-force-5": {
   "hash": "3864ec8b240f72e9",
@@ -720,8 +752,8 @@
   "lastmod": "2026-12-08"
  },
  "/juegos/ember-blade": {
-  "hash": "8ce70430664cbf5b",
-  "lastmod": "2026-12-10"
+  "hash": "616b8ad14642ceb8",
+  "lastmod": "2026-12-11"
  },
  "/juegos/end-of-abyss": {
   "hash": "9904534fd7238a4d",
@@ -756,12 +788,12 @@
   "lastmod": "2026-11-11"
  },
  "/juegos/everything-is-crab": {
-  "hash": "acab1c0b5b65ec7e",
-  "lastmod": "2026-12-08"
+  "hash": "8013be001f3bb5c7",
+  "lastmod": "2026-12-10"
  },
  "/juegos/exodus": {
-  "hash": "e1668ec62ec6e1fd",
-  "lastmod": "2026-12-07"
+  "hash": "7d43432ca4a04406",
+  "lastmod": "2026-12-11"
  },
  "/juegos/exstetra": {
   "hash": "459c29ab1cde2f5c",
@@ -800,20 +832,20 @@
   "lastmod": "2026-12-07"
  },
  "/juegos/fate-extra-record": {
-  "hash": "41d867338285d25d",
-  "lastmod": "2026-12-08"
+  "hash": "667bcfb3e1d10e5f",
+  "lastmod": "2026-12-10"
  },
  "/juegos/ferocious": {
   "hash": "2ff5aad1c023f615",
   "lastmod": "2026-11-16"
  },
  "/juegos/final-fantasy-resonance": {
-  "hash": "3ca355d56234b063",
-  "lastmod": "2026-12-10"
+  "hash": "c2b7688a738d76e2",
+  "lastmod": "2026-12-11"
  },
  "/juegos/final-fantasy-vii-revelation": {
-  "hash": "47262d7f60536cab",
-  "lastmod": "2026-12-07"
+  "hash": "93e1803d1b89179c",
+  "lastmod": "2026-12-11"
  },
  "/juegos/final-fantasy-x-x-2-hd-remaster": {
   "hash": "45900923877f7d51",
@@ -828,8 +860,8 @@
   "lastmod": "2026-12-10"
  },
  "/juegos/fire-emblem-fortunes-weave": {
-  "hash": "b4b1ead1702030c5",
-  "lastmod": "2026-12-10"
+  "hash": "0d52e834e4a3ac1b",
+  "lastmod": "2026-12-11"
  },
  "/juegos/flamecraft": {
   "hash": "ff808d7d4fc35942",
@@ -848,8 +880,8 @@
   "lastmod": "2026-11-11"
  },
  "/juegos/forever-ago": {
-  "hash": "ba1af9f60e3f3965",
-  "lastmod": "2026-12-07"
+  "hash": "622494320803b1d6",
+  "lastmod": "2026-12-11"
  },
  "/juegos/forever-skies": {
   "hash": "2e2011b5714872f6",
@@ -860,8 +892,8 @@
   "lastmod": "2026-11-27"
  },
  "/juegos/forza-horizon-6-ps5": {
-  "hash": "b9ae5827ee5d0d76",
-  "lastmod": "2026-12-09"
+  "hash": "f6cfda683a820864",
+  "lastmod": "2026-12-11"
  },
  "/juegos/fountains": {
   "hash": "1ffa642e8c2eeeac",
@@ -872,8 +904,8 @@
   "lastmod": "2026-11-16"
  },
  "/juegos/fractured-worlds": {
-  "hash": "f32bacf5052389d8",
-  "lastmod": "2026-12-07"
+  "hash": "2f1fa48e9d88717a",
+  "lastmod": "2026-12-11"
  },
  "/juegos/frankenstein-awakening-of-horror": {
   "hash": "2c5882b81eefa1ea",
@@ -888,8 +920,8 @@
   "lastmod": "2026-11-16"
  },
  "/juegos/frostpunk-switch": {
-  "hash": "682c3a2367ae44a1",
-  "lastmod": "2026-12-07"
+  "hash": "4a1566c630c74414",
+  "lastmod": "2026-12-11"
  },
  "/juegos/gallipoli": {
   "hash": "353a96817bf38566",
@@ -904,8 +936,8 @@
   "lastmod": "2026-11-16"
  },
  "/juegos/gears-of-war-e-day": {
-  "hash": "89ec376976ed9efc",
-  "lastmod": "2026-12-10"
+  "hash": "62cc22d43eb53b5e",
+  "lastmod": "2026-12-11"
  },
  "/juegos/gecko-gods": {
   "hash": "640e0354ae5fd831",
@@ -944,16 +976,16 @@
   "lastmod": "2026-11-11"
  },
  "/juegos/god-of-war-laufey": {
-  "hash": "9530f473009e3b0e",
-  "lastmod": "2026-12-08"
+  "hash": "e8d9975660ce3445",
+  "lastmod": "2026-12-11"
  },
  "/juegos/god-of-war-sons-of-sparta-ps4": {
   "hash": "c8043d4c95211458",
   "lastmod": "2026-12-09"
  },
  "/juegos/godzilla-destroy-all-monsters-melee-remastered": {
-  "hash": "83ae1d9b03eeb86d",
-  "lastmod": "2026-12-08"
+  "hash": "9f83b31c9be2c65d",
+  "lastmod": "2026-12-11"
  },
  "/juegos/golf-with-your-friends-2": {
   "hash": "71505cf194355064",
@@ -980,8 +1012,8 @@
   "lastmod": "2026-12-08"
  },
  "/juegos/grand-theft-auto-vi": {
-  "hash": "225a0972ce44a889",
-  "lastmod": "2026-12-10"
+  "hash": "5d6349ecca38df51",
+  "lastmod": "2026-12-11"
  },
  "/juegos/grave-seasons": {
   "hash": "be270bf7bdeba921",
@@ -996,24 +1028,24 @@
   "lastmod": "2026-12-01"
  },
  "/juegos/grimkeep": {
-  "hash": "15e07cb1763d3142",
-  "lastmod": "2026-12-08"
+  "hash": "6484b3f335813db0",
+  "lastmod": "2026-12-10"
  },
  "/juegos/grounded-2": {
   "hash": "52725a40459c3a98",
   "lastmod": "2026-11-11"
  },
  "/juegos/guild-saga-vanished-worlds": {
-  "hash": "5df7abb430771f09",
-  "lastmod": "2026-12-08"
+  "hash": "277b41e6acf86f84",
+  "lastmod": "2026-12-11"
  },
  "/juegos/gundam-rogue-orbit": {
-  "hash": "2f8df8a87ce410e8",
-  "lastmod": "2026-12-03"
+  "hash": "d6ead7b643796313",
+  "lastmod": "2026-12-11"
  },
  "/juegos/guns-of-eschaton": {
-  "hash": "c1f9c03b45532dd5",
-  "lastmod": "2026-12-09"
+  "hash": "76eac02f03ecd98f",
+  "lastmod": "2026-12-10"
  },
  "/juegos/gunvolt-chronicles-luminous-avenger-ix-1-2-dual-collection": {
   "hash": "75ec68088f4fc051",
@@ -1040,7 +1072,7 @@
   "lastmod": "2026-11-16"
  },
  "/juegos/hark-the-ghoul": {
-  "hash": "68dac00b7b078fce",
+  "hash": "3afd2e449e7fd16f",
   "lastmod": "2026-12-10"
  },
  "/juegos/harvest-moon-echoes-of-teradea": {
@@ -1060,8 +1092,8 @@
   "lastmod": "2026-11-16"
  },
  "/juegos/haunted-paws": {
-  "hash": "65096fc58d1f886a",
-  "lastmod": "2026-12-08"
+  "hash": "2d18e472217bacbf",
+  "lastmod": "2026-12-11"
  },
  "/juegos/hazard-levels": {
   "hash": "4904032b2e045934",
@@ -1084,8 +1116,8 @@
   "lastmod": "2026-11-16"
  },
  "/juegos/hela-of-mice-and-magic": {
-  "hash": "af8d7fa7f3a20275",
-  "lastmod": "2026-12-09"
+  "hash": "51e82fcd8a1ed0dc",
+  "lastmod": "2026-12-11"
  },
  "/juegos/helix-descent-n-ascent": {
   "hash": "af15ed79a4189f4a",
@@ -1108,8 +1140,8 @@
   "lastmod": "2026-12-01"
  },
  "/juegos/herdling-switch-2": {
-  "hash": "f58e723c684518c9",
-  "lastmod": "2026-12-08"
+  "hash": "edeca22e90e0405c",
+  "lastmod": "2026-12-11"
  },
  "/juegos/heroic-songs-the-remix": {
   "hash": "a7463e780e0780e1",
@@ -1128,8 +1160,8 @@
   "lastmod": "2026-11-17"
  },
  "/juegos/hollow-home": {
-  "hash": "32f7f27b2c02ad5d",
-  "lastmod": "2026-12-08"
+  "hash": "f7e63c5db6563fff",
+  "lastmod": "2026-12-10"
  },
  "/juegos/holovillage-our-cozy-days-switch-2": {
   "hash": "34e528ca8d80dd44",
@@ -1156,16 +1188,16 @@
   "lastmod": "2026-12-01"
  },
  "/juegos/hounded": {
-  "hash": "40c8c0ef501fb31a",
-  "lastmod": "2026-12-01"
+  "hash": "a5032c43799e92ca",
+  "lastmod": "2026-12-11"
  },
  "/juegos/house-flipper-remastered-collection": {
   "hash": "bffe95da8a7bc045",
   "lastmod": "2026-11-11"
  },
  "/juegos/hozy": {
-  "hash": "e5a1b43d057f2f73",
-  "lastmod": "2026-12-08"
+  "hash": "e5e7ad6a6482719d",
+  "lastmod": "2026-12-10"
  },
  "/juegos/hubert": {
   "hash": "f10e330e5782cd59",
@@ -1180,8 +1212,8 @@
   "lastmod": "2026-11-16"
  },
  "/juegos/hyperspace-neptunia-unlimited": {
-  "hash": "75c0a46a492a9a99",
-  "lastmod": "2026-12-08"
+  "hash": "d3bae3253d658a31",
+  "lastmod": "2026-12-11"
  },
  "/juegos/hyperviolent": {
   "hash": "3d24fc01ab8829d5",
@@ -1192,12 +1224,16 @@
   "lastmod": "2026-12-08"
  },
  "/juegos/hyperyuki-snowboard-syndicate": {
-  "hash": "4b198339ce035415",
-  "lastmod": "2026-12-03"
+  "hash": "12d0f8161a2eab93",
+  "lastmod": "2026-12-10"
  },
  "/juegos/hyrule-warriors-age-of-calamity-definitive-edition": {
   "hash": "9e36a24de89e0480",
   "lastmod": "2026-11-16"
+ },
+ "/juegos/injustice-3": {
+  "hash": "ce11444db26578c9",
+  "lastmod": "2026-12-11"
  },
  "/juegos/iracing-arcade": {
   "hash": "028eba804df3f76d",
@@ -1223,6 +1259,10 @@
   "hash": "7b67e125544068c6",
   "lastmod": "2026-12-08"
  },
+ "/juegos/judas": {
+  "hash": "707e9e2f5d42c5f0",
+  "lastmod": "2026-12-11"
+ },
  "/juegos/jurassic-world-evolution-2": {
   "hash": "5d4f7c41b44d8ceb",
   "lastmod": "2026-11-11"
@@ -1244,8 +1284,8 @@
   "lastmod": "2026-12-10"
  },
  "/juegos/kena-scars-of-kosmora": {
-  "hash": "52b816acea2ac9cc",
-  "lastmod": "2026-11-17"
+  "hash": "68bee37e1e4687cf",
+  "lastmod": "2026-12-11"
  },
  "/juegos/kernel-hearts": {
   "hash": "eaa8e0d0cea95d28",
@@ -1260,12 +1300,12 @@
   "lastmod": "2026-11-16"
  },
  "/juegos/kingdom-hearts-iv": {
-  "hash": "7b02f760c46685a6",
-  "lastmod": "2026-11-27"
+  "hash": "c2a872c0486d2635",
+  "lastmod": "2026-12-11"
  },
  "/juegos/kingdom-iii-rising-realms": {
-  "hash": "ef452bfca8a21948",
-  "lastmod": "2026-11-11"
+  "hash": "a7c806a3f4eb4d28",
+  "lastmod": "2026-12-11"
  },
  "/juegos/kingdom-of-night": {
   "hash": "dbbdb172cd49b944",
@@ -1276,8 +1316,8 @@
   "lastmod": "2026-12-01"
  },
  "/juegos/kitaria-fables-2": {
-  "hash": "ef3c9332b2f9d458",
-  "lastmod": "2026-12-07"
+  "hash": "82301f7c30f05715",
+  "lastmod": "2026-12-11"
  },
  "/juegos/kitsune-the-journey-of-adashino": {
   "hash": "67fee783bc97f290",
@@ -1308,8 +1348,8 @@
   "lastmod": "2026-11-11"
  },
  "/juegos/leaf-blower-co": {
-  "hash": "c1401eb694e99d5a",
-  "lastmod": "2026-11-16"
+  "hash": "24f7f4abafc1bc7c",
+  "lastmod": "2026-12-10"
  },
  "/juegos/leafy-corner": {
   "hash": "0c02e2e2ebbe11b4",
@@ -1324,8 +1364,8 @@
   "lastmod": "2026-12-03"
  },
  "/juegos/lego-skylines": {
-  "hash": "317bdc03d9120f4d",
-  "lastmod": "2026-11-11"
+  "hash": "acdddd7d823310dc",
+  "lastmod": "2026-12-11"
  },
  "/juegos/lets-sing-2027": {
   "hash": "2a6052613ff230db",
@@ -1336,8 +1376,8 @@
   "lastmod": "2026-11-16"
  },
  "/juegos/lies-of-p-switch-2": {
-  "hash": "cec0cfd03bea55b4",
-  "lastmod": "2026-11-25"
+  "hash": "51f4cfa7ec470898",
+  "lastmod": "2026-12-11"
  },
  "/juegos/lifted": {
   "hash": "7cf05a9dfbe8c312",
@@ -1348,28 +1388,28 @@
   "lastmod": "2026-11-16"
  },
  "/juegos/look-outside": {
-  "hash": "d3856978c8ab3ae4",
-  "lastmod": "2026-12-03"
+  "hash": "cf614be756107369",
+  "lastmod": "2026-12-11"
  },
  "/juegos/looking-for-fael": {
   "hash": "ac39497fc6c89d5d",
   "lastmod": "2026-11-11"
  },
  "/juegos/lords-of-the-fallen-ii": {
-  "hash": "39b96d5e6842acd6",
-  "lastmod": "2026-12-07"
+  "hash": "df8746766a1839d6",
+  "lastmod": "2026-12-11"
  },
  "/juegos/lost-and-found-co": {
   "hash": "a0c135274e8e4433",
   "lastmod": "2026-12-01"
  },
  "/juegos/love-is-a-roguelite": {
-  "hash": "00fafea90571b95c",
-  "lastmod": "2026-12-08"
+  "hash": "9675d49d45e03274",
+  "lastmod": "2026-12-11"
  },
  "/juegos/lufia-i-ii-the-sinistrals-saga": {
-  "hash": "0f474d750fabcd71",
-  "lastmod": "2026-12-08"
+  "hash": "8a258fdb5d65235e",
+  "lastmod": "2026-12-11"
  },
  "/juegos/luma-island": {
   "hash": "1319cd2fc94e4ce6",
@@ -1400,12 +1440,12 @@
   "lastmod": "2026-11-16"
  },
  "/juegos/maneater-2": {
-  "hash": "907455f7e1479700",
-  "lastmod": "2026-12-08"
+  "hash": "1dce8fee41cf39d9",
+  "lastmod": "2026-12-11"
  },
  "/juegos/mariachi-legends": {
-  "hash": "9c1772120447c93b",
-  "lastmod": "2026-12-08"
+  "hash": "2a9104ca38c26e37",
+  "lastmod": "2026-12-11"
  },
  "/juegos/marsupilami-2-salsa-palombia": {
   "hash": "57542af40842d8c1",
@@ -1416,16 +1456,16 @@
   "lastmod": "2026-12-08"
  },
  "/juegos/marvel-tokon-fighting-souls": {
-  "hash": "7ac2641f7afbfdf6",
-  "lastmod": "2026-11-11"
+  "hash": "ed23b6e5844f6d75",
+  "lastmod": "2026-12-11"
  },
  "/juegos/marvels-guardians-of-the-galaxy-switch-2": {
-  "hash": "1f71addf45d395cf",
-  "lastmod": "2026-12-09"
+  "hash": "1032caa0c6be471f",
+  "lastmod": "2026-12-11"
  },
  "/juegos/marvels-wolverine": {
-  "hash": "b0e175ed20db273d",
-  "lastmod": "2026-12-10"
+  "hash": "a49d982751bb1564",
+  "lastmod": "2026-12-11"
  },
  "/juegos/mavrix": {
   "hash": "c35b2830ff414f19",
@@ -1436,8 +1476,8 @@
   "lastmod": "2026-12-01"
  },
  "/juegos/melty-blood-twi-lumina": {
-  "hash": "8c4cc55b9e1fec39",
-  "lastmod": "2026-12-07"
+  "hash": "7bcad7f237191163",
+  "lastmod": "2026-12-11"
  },
  "/juegos/menherarium": {
   "hash": "023fb1d0285649cd",
@@ -1448,20 +1488,20 @@
   "lastmod": "2026-12-08"
  },
  "/juegos/metaphor-refantazio": {
-  "hash": "b431fc0e3acb7e62",
-  "lastmod": "2026-12-10"
+  "hash": "09ce0aedcc615cf1",
+  "lastmod": "2026-12-11"
  },
  "/juegos/metro-2039": {
   "hash": "054bbc9c2998b714",
   "lastmod": "2026-12-08"
  },
  "/juegos/metro-redux": {
-  "hash": "2f89858007c01d97",
-  "lastmod": "2026-12-10"
+  "hash": "227f83628a4846a8",
+  "lastmod": "2026-12-11"
  },
  "/juegos/metroid-ravenous": {
-  "hash": "3a22061aae53053f",
-  "lastmod": "2026-12-08"
+  "hash": "594440404aa3ddf4",
+  "lastmod": "2026-12-10"
  },
  "/juegos/mewgenics": {
   "hash": "a826b67c33b9602e",
@@ -1488,11 +1528,11 @@
   "lastmod": "2026-11-16"
  },
  "/juegos/minecraft-switch-2": {
-  "hash": "a834d71195bf0f68",
-  "lastmod": "2026-12-10"
+  "hash": "2605ca495d897037",
+  "lastmod": "2026-12-11"
  },
  "/juegos/mirth-island": {
-  "hash": "4f22500e9e2f5d52",
+  "hash": "5acb0d8deb4891a9",
   "lastmod": "2026-12-10"
  },
  "/juegos/mistfall-hunter": {
@@ -1516,8 +1556,12 @@
   "lastmod": "2026-12-08"
  },
  "/juegos/monster-hunter-wilds-switch-2": {
-  "hash": "f510da902bee9df9",
-  "lastmod": "2026-12-07"
+  "hash": "c2d94f9b830033df",
+  "lastmod": "2026-12-11"
+ },
+ "/juegos/monster-jam-mania": {
+  "hash": "0089c3830dea39fc",
+  "lastmod": "2026-12-11"
  },
  "/juegos/monster-nursery": {
   "hash": "66f672bb0535eb9a",
@@ -1612,8 +1656,8 @@
   "lastmod": "2026-12-08"
  },
  "/juegos/my-cannibal-family": {
-  "hash": "5156e2c12c74e544",
-  "lastmod": "2026-11-11"
+  "hash": "efde87f36a5dbd07",
+  "lastmod": "2026-12-11"
  },
  "/juegos/my-hero-academia-alls-justice": {
   "hash": "f088ef04401cd683",
@@ -1624,8 +1668,8 @@
   "lastmod": "2026-11-16"
  },
  "/juegos/mypopgoes": {
-  "hash": "70f5636632181f1a",
-  "lastmod": "2026-11-16"
+  "hash": "3c7418912e1155bf",
+  "lastmod": "2026-12-10"
  },
  "/juegos/namco-legendary-mountains": {
   "hash": "bf02f8e38549406f",
@@ -1647,13 +1691,17 @@
   "hash": "f3d42784edd7dbda",
   "lastmod": "2026-11-11"
  },
+ "/juegos/nekome-nazi-hunter": {
+  "hash": "3487f811a4302041",
+  "lastmod": "2026-12-11"
+ },
  "/juegos/neon-abyss-2": {
   "hash": "91b773933fef025d",
   "lastmod": "2026-11-16"
  },
  "/juegos/neverway": {
-  "hash": "5f44da528c68f5cf",
-  "lastmod": "2026-12-08"
+  "hash": "e05fcc9d0b5e2ec7",
+  "lastmod": "2026-12-11"
  },
  "/juegos/nhl-27": {
   "hash": "77c3e142523c4f74",
@@ -1664,40 +1712,40 @@
   "lastmod": "2026-12-09"
  },
  "/juegos/nintendo-switch-sports-resort": {
-  "hash": "646fa42624484065",
-  "lastmod": "2026-12-10"
+  "hash": "beef3f94f2ff7e97",
+  "lastmod": "2026-12-11"
  },
  "/juegos/nioh-3-xbox": {
-  "hash": "0dde6ff6a5dba7f6",
-  "lastmod": "2026-12-08"
+  "hash": "2815e64665806457",
+  "lastmod": "2026-12-10"
  },
  "/juegos/nitro-kid": {
-  "hash": "b357d9cdc0df05f4",
-  "lastmod": "2026-12-08"
+  "hash": "9cf7e2ff190ba9d3",
+  "lastmod": "2026-12-10"
  },
  "/juegos/no-case-should-remain-unsolved": {
   "hash": "8f6b7fed94dd9eca",
   "lastmod": "2026-11-11"
  },
  "/juegos/no-im-not-a-human": {
-  "hash": "3e928766965cdd51",
-  "lastmod": "2026-11-20"
+  "hash": "e69ac37807683809",
+  "lastmod": "2026-12-11"
  },
  "/juegos/no-more-room-in-hell-2": {
   "hash": "8d7391b460b762c4",
   "lastmod": "2026-11-11"
  },
  "/juegos/no-rest-for-the-wicked": {
-  "hash": "e194fa77d47a347d",
-  "lastmod": "2026-12-01"
+  "hash": "0201b8f240214603",
+  "lastmod": "2026-12-11"
  },
  "/juegos/nomori": {
   "hash": "05979325e22c28b0",
   "lastmod": "2026-11-16"
  },
  "/juegos/nubbys-number-factory": {
-  "hash": "cea67a0d94297178",
-  "lastmod": "2026-12-08"
+  "hash": "4d6e06e673b0b110",
+  "lastmod": "2026-12-10"
  },
  "/juegos/obakeidoro-2-chase-seek": {
   "hash": "bb728397e47d0005",
@@ -1728,24 +1776,24 @@
   "lastmod": "2026-12-08"
  },
  "/juegos/orbitals": {
-  "hash": "60ff187cfb6a158b",
-  "lastmod": "2026-12-01"
+  "hash": "d97953b85782d7ed",
+  "lastmod": "2026-12-11"
  },
  "/juegos/order-of-the-sinking-star": {
   "hash": "ff697eef7e1b1c15",
   "lastmod": "2026-12-03"
  },
  "/juegos/origament-a-paper-adventure": {
-  "hash": "36e3737314841020",
-  "lastmod": "2026-12-08"
+  "hash": "db16f6495ed021a6",
+  "lastmod": "2026-12-11"
  },
  "/juegos/ova-magica": {
   "hash": "59fbf45ab042a8a3",
   "lastmod": "2026-12-01"
  },
  "/juegos/over-requiemz": {
-  "hash": "0857373103ca8767",
-  "lastmod": "2026-11-11"
+  "hash": "662adf49669809c7",
+  "lastmod": "2026-12-10"
  },
  "/juegos/palia-switch-2": {
   "hash": "42f8fad2fab1a56f",
@@ -1756,8 +1804,8 @@
   "lastmod": "2026-12-09"
  },
  "/juegos/panzer-dragoon-zwei-remake": {
-  "hash": "02d0971a6bb6b81b",
-  "lastmod": "2026-12-08"
+  "hash": "6d4c388357873a16",
+  "lastmod": "2026-12-10"
  },
  "/juegos/panzer-knights-commanders-edition": {
   "hash": "bc8157a6f217be41",
@@ -1776,8 +1824,8 @@
   "lastmod": "2026-11-11"
  },
  "/juegos/path-of-exile-2": {
-  "hash": "bb3930965b0a6941",
-  "lastmod": "2026-12-08"
+  "hash": "c9d1603eef7e1e36",
+  "lastmod": "2026-12-11"
  },
  "/juegos/patlabor-the-case-files": {
   "hash": "1d0b5dac3bcd8529",
@@ -1804,16 +1852,16 @@
   "lastmod": "2026-12-01"
  },
  "/juegos/phantom-blade-zero": {
-  "hash": "e5cedf58113ae52f",
-  "lastmod": "2026-12-10"
+  "hash": "84e81204548ed671",
+  "lastmod": "2026-12-11"
  },
  "/juegos/pikmin-4-switch-2": {
   "hash": "a3253dc9b4e8dddb",
   "lastmod": "2026-11-16"
  },
  "/juegos/pikuniku-2": {
-  "hash": "e6aa9febe43cfb65",
-  "lastmod": "2026-12-08"
+  "hash": "617f777074bae3cb",
+  "lastmod": "2026-12-11"
  },
  "/juegos/pipistrello-and-the-cursed-yoyo": {
   "hash": "22d49669530858a5",
@@ -1836,12 +1884,12 @@
   "lastmod": "2026-11-16"
  },
  "/juegos/pokemon-waves": {
-  "hash": "66929405c2b4f9c5",
-  "lastmod": "2026-11-25"
+  "hash": "6a2089bb0f7d2468",
+  "lastmod": "2026-12-11"
  },
  "/juegos/pokemon-winds": {
-  "hash": "2c9e7227ba3f39b0",
-  "lastmod": "2026-11-25"
+  "hash": "311d5f64a8e4cf0c",
+  "lastmod": "2026-12-11"
  },
  "/juegos/popucom": {
   "hash": "2b9561e7f14a7be0",
@@ -1864,8 +1912,8 @@
   "lastmod": "2026-12-10"
  },
  "/juegos/psycho-dead": {
-  "hash": "c416ee1188ac20ad",
-  "lastmod": "2026-12-07"
+  "hash": "3c226b1623c22706",
+  "lastmod": "2026-12-11"
  },
  "/juegos/puppergeist": {
   "hash": "05941fbedd27a29d",
@@ -1883,9 +1931,13 @@
   "hash": "5b423f6fc665c91c",
   "lastmod": "2026-11-11"
  },
+ "/juegos/quasimorph": {
+  "hash": "5eca133ad293b250",
+  "lastmod": "2026-12-11"
+ },
  "/juegos/queens-domain": {
-  "hash": "c0d4641fb807e024",
-  "lastmod": "2026-12-10"
+  "hash": "a5ac47c4616983d5",
+  "lastmod": "2026-12-11"
  },
  "/juegos/quern-undying-thoughts": {
   "hash": "189fd3b237dc7bed",
@@ -1908,16 +1960,16 @@
   "lastmod": "2026-11-16"
  },
  "/juegos/rayman-legends-retold": {
-  "hash": "649ebce87a2b8138",
-  "lastmod": "2026-12-10"
+  "hash": "a08148bf8b35c55b",
+  "lastmod": "2026-12-11"
  },
  "/juegos/rayman-origins-enhanced-edition": {
   "hash": "666d4513689c4c52",
   "lastmod": "2026-12-03"
  },
  "/juegos/red-kiss": {
-  "hash": "d26602f3592ed0f3",
-  "lastmod": "2026-11-24"
+  "hash": "5f0e0bdeebabc0cb",
+  "lastmod": "2026-12-11"
  },
  "/juegos/remothered-red-nuns-legacy": {
   "hash": "ae9ce173a2c9c465",
@@ -1928,24 +1980,24 @@
   "lastmod": "2026-12-03"
  },
  "/juegos/repo": {
-  "hash": "e0a14e75e35eaca5",
-  "lastmod": "2026-11-11"
+  "hash": "1b326e9841f7f848",
+  "lastmod": "2026-12-11"
  },
  "/juegos/resident-evil-2-switch-2": {
-  "hash": "b18e96fff64954d8",
-  "lastmod": "2026-12-10"
+  "hash": "b9932f5f42c826d8",
+  "lastmod": "2026-12-11"
  },
  "/juegos/resident-evil-3-switch-2": {
-  "hash": "c85bda26626462ed",
-  "lastmod": "2026-12-10"
+  "hash": "298f2b48e9dd24f8",
+  "lastmod": "2026-12-11"
  },
  "/juegos/resident-evil-4-switch-2": {
-  "hash": "e8f0df585200a457",
-  "lastmod": "2026-12-10"
+  "hash": "6ecf3f4ab006c747",
+  "lastmod": "2026-12-11"
  },
  "/juegos/resident-evil-veronica": {
-  "hash": "748d214ebd1e2be9",
-  "lastmod": "2026-11-18"
+  "hash": "919f781a06571190",
+  "lastmod": "2026-12-11"
  },
  "/juegos/resonance-a-plague-tale-legacy": {
   "hash": "ebd3925790a5d19b",
@@ -1968,8 +2020,8 @@
   "lastmod": "2026-11-11"
  },
  "/juegos/riders-republic-switch-2": {
-  "hash": "46e6a61451cfd01b",
-  "lastmod": "2026-12-09"
+  "hash": "d59d482458303d4f",
+  "lastmod": "2026-12-10"
  },
  "/juegos/rivage": {
   "hash": "02739d49a25e2e4b",
@@ -2020,23 +2072,23 @@
   "lastmod": "2026-12-07"
  },
  "/juegos/salt-and-sacrilege": {
-  "hash": "a6d86073b7a95232",
-  "lastmod": "2026-12-10"
+  "hash": "65f6d2f6c82e1e35",
+  "lastmod": "2026-12-11"
  },
  "/juegos/samson-a-tyndalston-story": {
-  "hash": "e12e606abc9b6377",
-  "lastmod": "2026-12-07"
+  "hash": "623bcfbbebcca842",
+  "lastmod": "2026-12-11"
  },
  "/juegos/sandwalkers": {
-  "hash": "d11d7a9769b2c0b8",
-  "lastmod": "2026-11-24"
+  "hash": "88910af68b60b7b7",
+  "lastmod": "2026-12-10"
  },
  "/juegos/sanitarium-enhanced": {
   "hash": "99547f66731c25d4",
   "lastmod": "2026-12-07"
  },
  "/juegos/schedule-i": {
-  "hash": "739a4feeb4d60278",
+  "hash": "775057243c010e53",
   "lastmod": "2026-12-10"
  },
  "/juegos/scholar-adventure-mystery-of-silence": {
@@ -2056,8 +2108,8 @@
   "lastmod": "2026-11-16"
  },
  "/juegos/shadow-of-the-tomb-raider-switch-2": {
-  "hash": "ded35a36749f7651",
-  "lastmod": "2026-12-10"
+  "hash": "a4846be10e439728",
+  "lastmod": "2026-12-11"
  },
  "/juegos/shape-of-dreams": {
   "hash": "59decc15e88cca68",
@@ -2068,8 +2120,8 @@
   "lastmod": "2026-11-11"
  },
  "/juegos/shelldiver": {
-  "hash": "a88b6f9703e9e71d",
-  "lastmod": "2026-11-16"
+  "hash": "1702875fadce9e41",
+  "lastmod": "2026-12-10"
  },
  "/juegos/shelterra-the-skyworld": {
   "hash": "83e725c3e8e55d3a",
@@ -2092,16 +2144,16 @@
   "lastmod": "2026-12-10"
  },
  "/juegos/silent-hill-townfall": {
-  "hash": "29614c99cb15f3c5",
-  "lastmod": "2026-12-10"
+  "hash": "7bb9ecf983403e84",
+  "lastmod": "2026-12-11"
  },
  "/juegos/silver-palace": {
   "hash": "8db57bce612b04f1",
   "lastmod": "2026-12-08"
  },
  "/juegos/silver-pines": {
-  "hash": "d9deb4d48e34c0cb",
-  "lastmod": "2026-12-09"
+  "hash": "110803bee7f3742a",
+  "lastmod": "2026-12-11"
  },
  "/juegos/sin-reloaded": {
   "hash": "89a04f6f6c052087",
@@ -2112,8 +2164,8 @@
   "lastmod": "2026-12-03"
  },
  "/juegos/slime-rancher-2-switch-2": {
-  "hash": "6d2c80cdebde482c",
-  "lastmod": "2026-12-08"
+  "hash": "f5baed1f81564a83",
+  "lastmod": "2026-12-10"
  },
  "/juegos/small-saga": {
   "hash": "e291fa95f8b82db2",
@@ -2128,8 +2180,8 @@
   "lastmod": "2026-11-16"
  },
  "/juegos/solo-leveling-arise-overdrive": {
-  "hash": "9d8497d8cee96010",
-  "lastmod": "2026-12-08"
+  "hash": "43112b9ab7365d40",
+  "lastmod": "2026-12-11"
  },
  "/juegos/soma": {
   "hash": "21ea4337128597b5",
@@ -2172,12 +2224,12 @@
   "lastmod": "2026-12-08"
  },
  "/juegos/spyro-a-realm-beyond": {
-  "hash": "7e3aa047981a5e92",
-  "lastmod": "2026-11-27"
+  "hash": "f68fca05ac07ddf9",
+  "lastmod": "2026-12-11"
  },
  "/juegos/stage-tour": {
-  "hash": "45d5d0f72ad6d0ec",
-  "lastmod": "2026-12-10"
+  "hash": "9394727f8f964bd8",
+  "lastmod": "2026-12-11"
  },
  "/juegos/star-fox": {
   "hash": "56bac88c0b9d35b5",
@@ -2192,8 +2244,8 @@
   "lastmod": "2026-11-26"
  },
  "/juegos/star-wars-galactic-racer": {
-  "hash": "6f90401738d0b9df",
-  "lastmod": "2026-12-10"
+  "hash": "b4a44f58edc7d2b1",
+  "lastmod": "2026-12-11"
  },
  "/juegos/star-wars-zero-company": {
   "hash": "423f335b8642b497",
@@ -2216,28 +2268,28 @@
   "lastmod": "2026-12-08"
  },
  "/juegos/steins-gate-reboot": {
-  "hash": "e604df651ba43ffd",
-  "lastmod": "2026-12-03"
- },
- "/juegos/stellar-blade-switch-2": {
-  "hash": "4cc619ca593b60ff",
+  "hash": "cd44107a20cc9d56",
   "lastmod": "2026-12-10"
  },
+ "/juegos/stellar-blade-switch-2": {
+  "hash": "5394f4dd44f6e4f1",
+  "lastmod": "2026-12-11"
+ },
  "/juegos/storyteller-special-edition": {
-  "hash": "24fd2d78e7fff8b4",
-  "lastmod": "2026-12-09"
+  "hash": "92b601b0b425946e",
+  "lastmod": "2026-12-10"
  },
  "/juegos/stranger-than-heaven": {
-  "hash": "43b01607ec1d580e",
-  "lastmod": "2026-12-08"
+  "hash": "67325d0c4acfdce4",
+  "lastmod": "2026-12-10"
  },
  "/juegos/stupid-never-dies": {
   "hash": "6c39df4f52369ccc",
   "lastmod": "2026-12-07"
  },
  "/juegos/sturmjager": {
-  "hash": "3214ba8e2b3c6e00",
-  "lastmod": "2026-12-08"
+  "hash": "0a964b9addf331ec",
+  "lastmod": "2026-12-10"
  },
  "/juegos/sublustrum": {
   "hash": "8c8cef3c1154ec8f",
@@ -2259,21 +2311,29 @@
   "hash": "2b4eec1685cb9ad9",
   "lastmod": "2026-11-27"
  },
+ "/juegos/sword-and-fairy-the-twin-blades": {
+  "hash": "7d90877040a5a0ee",
+  "lastmod": "2026-12-11"
+ },
  "/juegos/sword-of-the-sea": {
   "hash": "919e4d1e582d6774",
   "lastmod": "2026-12-01"
  },
  "/juegos/talaka": {
-  "hash": "1a479bdd3a5ab8c8",
-  "lastmod": "2026-12-09"
+  "hash": "6dcf697fb4651913",
+  "lastmod": "2026-12-10"
  },
  "/juegos/tales-of-eternia-remastered": {
   "hash": "c9696f22c8362488",
   "lastmod": "2026-12-08"
  },
+ "/juegos/tales-of-the-abyss-reprise": {
+  "hash": "62bc85e6f7c9a319",
+  "lastmod": "2026-12-11"
+ },
  "/juegos/tankrat": {
-  "hash": "2b2374b7ca1ecd17",
-  "lastmod": "2026-12-08"
+  "hash": "9e2b6749c4d00382",
+  "lastmod": "2026-12-10"
  },
  "/juegos/tanuki-pons-summer": {
   "hash": "965920c2e5bff857",
@@ -2284,28 +2344,28 @@
   "lastmod": "2026-11-16"
  },
  "/juegos/tcg-card-shop-simulator": {
-  "hash": "3fe086bc351427e7",
-  "lastmod": "2026-11-16"
+  "hash": "a1a37362aa3dba53",
+  "lastmod": "2026-12-10"
  },
  "/juegos/teeto": {
   "hash": "b2c2e3ecc0ceb8cc",
   "lastmod": "2026-12-08"
  },
  "/juegos/temtem-swarm-switch": {
-  "hash": "7a152861c586576d",
-  "lastmod": "2026-12-08"
+  "hash": "80c8505d9d321766",
+  "lastmod": "2026-12-10"
  },
  "/juegos/tenebris-somnia": {
-  "hash": "adf2eb667385593a",
-  "lastmod": "2026-12-10"
+  "hash": "90ddd540e55be5c2",
+  "lastmod": "2026-12-11"
  },
  "/juegos/tenet-of-the-spark": {
   "hash": "07916779e7a520bb",
   "lastmod": "2026-12-03"
  },
  "/juegos/tenjutsu": {
-  "hash": "94a1414febc1400e",
-  "lastmod": "2026-12-01"
+  "hash": "59a41d3e5b193650",
+  "lastmod": "2026-12-11"
  },
  "/juegos/terrible-lizards": {
   "hash": "3334062d4e5a69c3",
@@ -2320,16 +2380,16 @@
   "lastmod": "2026-11-11"
  },
  "/juegos/the-apothecary-diaries-the-false-imperial-brother": {
-  "hash": "b5d726fb41f1f7c1",
-  "lastmod": "2026-12-01"
+  "hash": "91439c6b50d7136a",
+  "lastmod": "2026-12-10"
  },
  "/juegos/the-ascent-switch-2": {
-  "hash": "74339c73becf8490",
-  "lastmod": "2026-12-07"
+  "hash": "d4732e6dc8bab471",
+  "lastmod": "2026-12-11"
  },
  "/juegos/the-blood-of-dawnwalker": {
-  "hash": "fb90b94594d2b379",
-  "lastmod": "2026-12-08"
+  "hash": "d2f4f59cdb806833",
+  "lastmod": "2026-12-11"
  },
  "/juegos/the-caribou-trail": {
   "hash": "5da6a4733e5b209c",
@@ -2340,8 +2400,8 @@
   "lastmod": "2026-11-16"
  },
  "/juegos/the-crew-motorfest": {
-  "hash": "1627d8a8cc7b4776",
-  "lastmod": "2026-12-10"
+  "hash": "943b46ba6ab59a4d",
+  "lastmod": "2026-12-11"
  },
  "/juegos/the-dark-queen-of-mortholme": {
   "hash": "12efda2d7afb7083",
@@ -2352,8 +2412,8 @@
   "lastmod": "2026-11-11"
  },
  "/juegos/the-eminence-in-shadow-phantom-echoes": {
-  "hash": "3a6cb43cf8007e31",
-  "lastmod": "2026-12-08"
+  "hash": "d596c20681324745",
+  "lastmod": "2026-12-11"
  },
  "/juegos/the-end-of-the-sun": {
   "hash": "5cbdcc5d39b072f6",
@@ -2368,8 +2428,8 @@
   "lastmod": "2026-12-08"
  },
  "/juegos/the-grimm-reapress-and-the-drearytale-monster": {
-  "hash": "fc1a65ab1fca5ea7",
-  "lastmod": "2026-12-08"
+  "hash": "ba823982e913f5cf",
+  "lastmod": "2026-12-11"
  },
  "/juegos/the-grinch-2-saving-christmas": {
   "hash": "b4341e2ab4764c4c",
@@ -2388,12 +2448,12 @@
   "lastmod": "2026-11-11"
  },
  "/juegos/the-last-cat-in-the-universe": {
-  "hash": "d7a59c2484923110",
-  "lastmod": "2026-11-16"
+  "hash": "f482426c42b3cc58",
+  "lastmod": "2026-12-10"
  },
  "/juegos/the-last-cat-in-the-universe-xbox": {
-  "hash": "666f35f781e00a10",
-  "lastmod": "2026-11-27"
+  "hash": "5bee248faba1d283",
+  "lastmod": "2026-12-10"
  },
  "/juegos/the-legend-of-heroes-trails-from-zero": {
   "hash": "5d44e172f3f799f5",
@@ -2404,16 +2464,16 @@
   "lastmod": "2026-12-07"
  },
  "/juegos/the-legend-of-zelda-ocarina-of-time-switch-2": {
-  "hash": "d0a3ec3ad64339e8",
-  "lastmod": "2026-12-10"
+  "hash": "05b4b265319d6c1b",
+  "lastmod": "2026-12-11"
  },
  "/juegos/the-life-and-suffering-of-sir-brante": {
   "hash": "289740fff69ef92a",
   "lastmod": "2026-11-11"
  },
  "/juegos/the-lord-of-the-rings-war-in-the-north-legacy-edition": {
-  "hash": "0d1b2254b3f34fc6",
-  "lastmod": "2026-12-07"
+  "hash": "fedc56a2a52effc2",
+  "lastmod": "2026-12-11"
  },
  "/juegos/the-mermaid-mask": {
   "hash": "0a6120e5f5b6d7fd",
@@ -2424,12 +2484,12 @@
   "lastmod": "2026-11-11"
  },
  "/juegos/the-necromancers-tale": {
-  "hash": "7e86bb18cd375625",
-  "lastmod": "2026-11-25"
+  "hash": "88f017db47cc7607",
+  "lastmod": "2026-12-11"
  },
  "/juegos/the-outlast-trials-switch-2": {
-  "hash": "b5abf002effa1935",
-  "lastmod": "2026-12-10"
+  "hash": "05d3689d9e04443e",
+  "lastmod": "2026-12-11"
  },
  "/juegos/the-planet-crafter": {
   "hash": "a59d1cafa7a830ee",
@@ -2463,6 +2523,10 @@
   "hash": "2d959b0200c877d6",
   "lastmod": "2026-12-10"
  },
+ "/juegos/the-simpsons-hit-and-run": {
+  "hash": "f3461da7bdd9aa0a",
+  "lastmod": "2026-12-11"
+ },
  "/juegos/the-sinking-city-2": {
   "hash": "6b0ace0c23e2de1d",
   "lastmod": "2026-11-16"
@@ -2480,48 +2544,48 @@
   "lastmod": "2026-12-08"
  },
  "/juegos/the-walking-dead-streets-of-survival": {
-  "hash": "01212eb258376e1e",
-  "lastmod": "2026-12-07"
+  "hash": "18b190b0107a1208",
+  "lastmod": "2026-12-11"
  },
  "/juegos/the-walking-trade": {
   "hash": "b49bd1066709d8c0",
   "lastmod": "2026-11-16"
  },
  "/juegos/the-witcher-3-wild-hunt-remastered": {
-  "hash": "3d94bb750d2cb730",
-  "lastmod": "2026-12-10"
+  "hash": "a3f5db570a159c79",
+  "lastmod": "2026-12-11"
  },
  "/juegos/the-witchs-bakery": {
   "hash": "11e24c98d680a8e2",
   "lastmod": "2026-12-08"
  },
  "/juegos/the-wolf-among-us-remastered": {
-  "hash": "dc6ec0cd6e0e60e9",
-  "lastmod": "2026-12-08"
+  "hash": "4b37ef547c272d23",
+  "lastmod": "2026-12-11"
  },
  "/juegos/the-wolf-among-us-remastered-switch": {
-  "hash": "4ba56a4601f05717",
-  "lastmod": "2026-12-08"
+  "hash": "c3666247bccdbe7c",
+  "lastmod": "2026-12-11"
  },
  "/juegos/the-zibbo-show": {
   "hash": "a10f122cbefa3530",
   "lastmod": "2026-12-08"
  },
  "/juegos/thief-the-dark-project-remastered": {
-  "hash": "c7d2d97705b982c1",
-  "lastmod": "2026-12-09"
+  "hash": "4c287e088c59aa75",
+  "lastmod": "2026-12-11"
  },
  "/juegos/threads-of-time": {
-  "hash": "874fdde69b83b6f0",
-  "lastmod": "2026-12-08"
+  "hash": "203199fd21872306",
+  "lastmod": "2026-12-11"
  },
  "/juegos/thrifty-business": {
   "hash": "f2d57196f644d1c7",
   "lastmod": "2026-12-08"
  },
  "/juegos/thronefall": {
-  "hash": "eaeb0deb72d3a5aa",
-  "lastmod": "2026-12-07"
+  "hash": "3682a3b8f564a024",
+  "lastmod": "2026-12-10"
  },
  "/juegos/thunder-hoop-collection": {
   "hash": "5766a21e80031341",
@@ -2530,6 +2594,10 @@
  "/juegos/thysiastery": {
   "hash": "2756bb36464e1bf4",
   "lastmod": "2026-12-08"
+ },
+ "/juegos/titan-quest-ii": {
+  "hash": "e7e0fa4ae64011e4",
+  "lastmod": "2026-12-10"
  },
  "/juegos/titanic-escape-simulator": {
   "hash": "55d99c9c30fc2af3",
@@ -2596,8 +2664,8 @@
   "lastmod": "2026-12-01"
  },
  "/juegos/tropico-7": {
-  "hash": "b52974519cb51c3d",
-  "lastmod": "2026-12-08"
+  "hash": "d9592f2ced071e1e",
+  "lastmod": "2026-12-10"
  },
  "/juegos/truck-kun-is-supporting-me-from-another-world": {
   "hash": "4b455d0195738358",
@@ -2612,8 +2680,8 @@
   "lastmod": "2026-11-13"
  },
  "/juegos/turok-origins": {
-  "hash": "2b5f8c314dbe767f",
-  "lastmod": "2026-11-11"
+  "hash": "132081873a27b261",
+  "lastmod": "2026-12-11"
  },
  "/juegos/two-point-hospital-full-health-collection": {
   "hash": "9c2f776751fc7786",
@@ -2624,8 +2692,8 @@
   "lastmod": "2026-11-16"
  },
  "/juegos/until-dawn-2": {
-  "hash": "462ad740acf13bc4",
-  "lastmod": "2026-12-08"
+  "hash": "f422d604eda55af4",
+  "lastmod": "2026-12-10"
  },
  "/juegos/valor-mortis": {
   "hash": "82e45cb95d457f72",
@@ -2640,8 +2708,8 @@
   "lastmod": "2026-12-03"
  },
  "/juegos/verho-curse-of-faces": {
-  "hash": "3545af64277df61d",
-  "lastmod": "2026-11-25"
+  "hash": "20de6f60a38bade6",
+  "lastmod": "2026-12-11"
  },
  "/juegos/viking-frontiers": {
   "hash": "1c662338728ab26d",
@@ -2652,8 +2720,8 @@
   "lastmod": "2026-12-07"
  },
  "/juegos/vindictus-defying-fate": {
-  "hash": "04373b9082b1c4c2",
-  "lastmod": "2026-12-07"
+  "hash": "928e8a25e4ef4440",
+  "lastmod": "2026-12-11"
  },
  "/juegos/viractal": {
   "hash": "7cee330755c4bbf2",
@@ -2672,8 +2740,8 @@
   "lastmod": "2026-11-11"
  },
  "/juegos/voivod-the-nuclear-warrior": {
-  "hash": "bd034ceaead055f5",
-  "lastmod": "2026-12-08"
+  "hash": "663792a86b997d3d",
+  "lastmod": "2026-12-10"
  },
  "/juegos/volcano-princess": {
   "hash": "8a348c11396bc662",
@@ -2692,24 +2760,24 @@
   "lastmod": "2026-12-08"
  },
  "/juegos/wandering-sword": {
-  "hash": "c5921b7fe14fad7b",
-  "lastmod": "2026-12-08"
+  "hash": "e2931974faff46df",
+  "lastmod": "2026-12-10"
  },
  "/juegos/warhammer-40000-boltgun-2": {
   "hash": "29c8faa33b671335",
   "lastmod": "2026-12-09"
  },
  "/juegos/warhammer-40000-dark-heresy": {
-  "hash": "cc80a54b42b62eec",
-  "lastmod": "2026-12-08"
+  "hash": "895e81f4a1719922",
+  "lastmod": "2026-12-10"
  },
  "/juegos/warhammer-survivors": {
   "hash": "328fc884e690fa28",
   "lastmod": "2026-12-07"
  },
  "/juegos/warrior-cats-clans-of-the-forest": {
-  "hash": "a7ff3972b3278a5f",
-  "lastmod": "2026-12-08"
+  "hash": "cf8dc5c06c492690",
+  "lastmod": "2026-12-11"
  },
  "/juegos/waveling-island": {
   "hash": "8339cb8062c286a1",
@@ -2732,16 +2800,16 @@
   "lastmod": "2026-11-27"
  },
  "/juegos/whirlight-no-time-to-trip": {
-  "hash": "6ccb21bc8f26175b",
-  "lastmod": "2026-12-08"
+  "hash": "dc11967466543b61",
+  "lastmod": "2026-12-10"
  },
  "/juegos/whisker-mess": {
   "hash": "bbdc7a7ab72a806f",
   "lastmod": "2026-11-16"
  },
  "/juegos/whisper-of-the-house": {
-  "hash": "baf0a56f05e0fbd9",
-  "lastmod": "2026-11-11"
+  "hash": "94fd1d93772eea8d",
+  "lastmod": "2026-12-10"
  },
  "/juegos/wild-blue-skies": {
   "hash": "0e548ec93078fe1e",
@@ -2764,12 +2832,12 @@
   "lastmod": "2026-11-11"
  },
  "/juegos/witchbrook": {
-  "hash": "ad7dd262dbb7439e",
-  "lastmod": "2026-12-08"
+  "hash": "fccb88f4bf6d2763",
+  "lastmod": "2026-12-10"
  },
  "/juegos/wo-long-2-wings-of-ember": {
-  "hash": "51a75e38a2c3aa43",
-  "lastmod": "2026-12-01"
+  "hash": "f96f18d1ce41c27e",
+  "lastmod": "2026-12-11"
  },
  "/juegos/wo-long-fallen-dynasty": {
   "hash": "9364480782d6d6ea",
@@ -2788,8 +2856,8 @@
   "lastmod": "2026-12-07"
  },
  "/juegos/wreck-runners": {
-  "hash": "16afa3273b8de5e1",
-  "lastmod": "2026-11-11"
+  "hash": "e78b97b1741954ee",
+  "lastmod": "2026-12-10"
  },
  "/juegos/xenoblade-chronicles-2": {
   "hash": "6a7ffde6e735112f",
@@ -2800,8 +2868,8 @@
   "lastmod": "2026-12-03"
  },
  "/juegos/xenoblade-genesis": {
-  "hash": "b418cbdcc7f80208",
-  "lastmod": "2026-11-11"
+  "hash": "7f3e479de855933c",
+  "lastmod": "2026-12-11"
  },
  "/juegos/yar-forgotten-throne": {
   "hash": "114194bce6b9a97c",
@@ -2828,8 +2896,8 @@
   "lastmod": "2026-12-08"
  },
  "/juegos/zero-parades-for-dead-spies": {
-  "hash": "5622077a48a1fe12",
-  "lastmod": "2026-12-07"
+  "hash": "06f58fb6d2fdc451",
+  "lastmod": "2026-12-11"
  },
  "/julio-2026": {
   "hash": "9ef45787abb152e4",
@@ -2840,20 +2908,20 @@
   "lastmod": "2026-11-11"
  },
  "/marzo-2027": {
-  "hash": "ecd19d47e5d8cdd0",
-  "lastmod": "2026-12-10"
+  "hash": "2d38127287f11375",
+  "lastmod": "2026-12-11"
  },
  "/mayo-2027": {
-  "hash": "a2f0647422398c2b",
-  "lastmod": "2026-12-08"
+  "hash": "f45460cb255ce450",
+  "lastmod": "2026-12-11"
  },
  "/mejores-juegos-agosto-2026": {
   "hash": "f23c21887145059d",
   "lastmod": "2026-12-01"
  },
  "/mejores-juegos-noviembre-2026": {
-  "hash": "965d45c0aa45ea0f",
-  "lastmod": "2026-12-01"
+  "hash": "c0a908cc50f6914f",
+  "lastmod": "2026-12-11"
  },
  "/mejores-juegos-octubre-2026": {
   "hash": "0d159e750c2f06eb",
@@ -2864,16 +2932,16 @@
   "lastmod": "2026-12-01"
  },
  "/noticias": {
-  "hash": "8a3153a707709247",
-  "lastmod": "2026-12-10"
+  "hash": "31b65dcd5e82b75e",
+  "lastmod": "2026-12-11"
  },
  "/noviembre-2026": {
-  "hash": "aa0070fe11b77227",
-  "lastmod": "2026-12-10"
+  "hash": "6d093aa88b41453a",
+  "lastmod": "2026-12-11"
  },
  "/octubre-2026": {
-  "hash": "c4b43b544debcc0b",
-  "lastmod": "2026-12-09"
+  "hash": "4b5ae8313ce3f5c9",
+  "lastmod": "2026-12-11"
  },
  "/privacidad": {
   "hash": "895447e8c060f74d",
@@ -2892,28 +2960,28 @@
   "lastmod": "2026-11-25"
  },
  "/ps4": {
-  "hash": "c353bd5c088cce16",
-  "lastmod": "2026-12-10"
+  "hash": "7b97beff26b08a94",
+  "lastmod": "2026-12-11"
  },
  "/ps5": {
-  "hash": "c353bd5c088cce16",
-  "lastmod": "2026-12-10"
+  "hash": "7b97beff26b08a94",
+  "lastmod": "2026-12-11"
  },
  "/recomendados": {
-  "hash": "92eda67270a282bf",
-  "lastmod": "2026-12-10"
+  "hash": "5bfbc283b00ea562",
+  "lastmod": "2026-12-11"
  },
  "/septiembre-2026": {
   "hash": "f57bcc5361305769",
   "lastmod": "2026-12-07"
  },
  "/switch": {
-  "hash": "c353bd5c088cce16",
-  "lastmod": "2026-12-10"
+  "hash": "7b97beff26b08a94",
+  "lastmod": "2026-12-11"
  },
  "/switch-2": {
-  "hash": "c353bd5c088cce16",
-  "lastmod": "2026-12-10"
+  "hash": "7b97beff26b08a94",
+  "lastmod": "2026-12-11"
  },
  "/terminos": {
   "hash": "da39309fd4d994de",
@@ -2924,7 +2992,7 @@
   "lastmod": "2026-09-02"
  },
  "/xbox": {
-  "hash": "c353bd5c088cce16",
-  "lastmod": "2026-12-10"
+  "hash": "7b97beff26b08a94",
+  "lastmod": "2026-12-11"
  }
 }
