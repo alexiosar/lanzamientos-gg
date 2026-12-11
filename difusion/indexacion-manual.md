@@ -62,7 +62,7 @@ Silver Palace, Dark Heresy, Hard West 2 y Hozy.
 
 Primero las doce del 10/12 que quedaron sin pedir (arriba). Con lo que quede de cuota, las fichas que cambiaron con The Game Awards, por fecha de salida:
 
-- [ ] https://lanzamientos.lat/juegos/path-of-exile-2 (sale hoy la 1.0)
+- [x] https://lanzamientos.lat/juegos/path-of-exile-2 (sale hoy la 1.0) — ya estaba en Google, no hizo falta pedirla (11/12)
 - [ ] https://lanzamientos.lat/juegos/spyro-a-realm-beyond (ahora tiene día: 2/4)
 - [ ] https://lanzamientos.lat/juegos/injustice-3 (nueva, 27/4)
 - [ ] https://lanzamientos.lat/juegos/lords-of-the-fallen-ii (ahora tiene día: 29/4)
@@ -77,21 +77,21 @@ Primero las doce del 10/12 que quedaron sin pedir (arriba). Con lo que quede de 
 
 Salt and Sacrilege no va: es de 2027 sin día. Primero la página de PS Plus del mes (sumó el catálogo) y la ficha que cambió de fecha; después los tres estrenos de hoy que debutaron en Metacritic. El 10/12 la cuota se terminó después de MR. RECORDS: las otras cuatro quedan para más tarde o para el 11/12.
 
-- [ ] https://lanzamientos.lat/ps-plus-diciembre-2026 (suma el catálogo Extra y Deluxe)
+- [x] https://lanzamientos.lat/ps-plus-diciembre-2026 (suma el catálogo Extra y Deluxe) — ya estaba en Google, no hizo falta pedirla (11/12)
 - [x] https://lanzamientos.lat/juegos/mr-records (cambió de fecha: 25/3/2027) (10/12)
-- [ ] https://lanzamientos.lat/juegos/stage-tour (sale hoy, 83 en Metacritic)
-- [ ] https://lanzamientos.lat/juegos/attack-on-titan-3 (sale hoy, 72 en Metacritic)
-- [ ] https://lanzamientos.lat/juegos/mouse-work (80 en Metacritic)
+- [x] https://lanzamientos.lat/juegos/stage-tour (sale hoy, 83 en Metacritic) — ya estaba en Google, no hizo falta pedirla (11/12)
+- [x] https://lanzamientos.lat/juegos/attack-on-titan-3 (sale hoy, 72 en Metacritic) — ya estaba en Google, no hizo falta pedirla (11/12)
+- [x] https://lanzamientos.lat/juegos/mouse-work (80 en Metacritic) — ya estaba en Google, no hizo falta pedirla (11/12)
 
 Del barrido de PS Store y Xbox del 10/12 (para el 11/12, después de las cuatro de arriba; ordenadas por fecha de salida):
 
-- [ ] https://lanzamientos.lat/juegos/quasimorph (nueva, 17/12)
-- [ ] https://lanzamientos.lat/juegos/cast-n-chill (nueva, 21/12)
-- [ ] https://lanzamientos.lat/juegos/titan-quest-ii (nueva, 15/1)
+- [x] https://lanzamientos.lat/juegos/quasimorph (nueva, 17/12) (11/12)
+- [x] https://lanzamientos.lat/juegos/cast-n-chill (nueva, 21/12) (11/12)
+- [x] https://lanzamientos.lat/juegos/titan-quest-ii (nueva, 15/1) (11/12)
 - [ ] https://lanzamientos.lat/juegos/curse-of-the-crimson-stag (nueva, 18/1)
-- [ ] https://lanzamientos.lat/juegos/broken-sword-the-smoking-mirror-reforged (nueva, 21/1)
+- [x] https://lanzamientos.lat/juegos/broken-sword-the-smoking-mirror-reforged (nueva, 21/1) (11/12)
 - [ ] https://lanzamientos.lat/juegos/arizona-sunshine (nueva, 21/1)
-- [ ] https://lanzamientos.lat/juegos/danganronpa-2x2 (suma Xbox, 14/1)
+- [x] https://lanzamientos.lat/juegos/danganronpa-2x2 (suma Xbox, 14/1) — ya estaba en Google, no hizo falta pedirla (11/12)
 - [ ] https://lanzamientos.lat/juegos/monster-jam-mania (nueva, 18/2)
 
 ## 09/12
