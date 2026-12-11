@@ -63,9 +63,9 @@ Silver Palace, Dark Heresy, Hard West 2 y Hozy.
 Primero las doce del 10/12 que quedaron sin pedir (arriba). Con lo que quede de cuota, las fichas que cambiaron con The Game Awards, por fecha de salida:
 
 - [x] https://lanzamientos.lat/juegos/path-of-exile-2 (sale hoy la 1.0) — ya estaba en Google, no hizo falta pedirla (11/12)
-- [ ] https://lanzamientos.lat/juegos/spyro-a-realm-beyond (ahora tiene día: 2/4)
-- [ ] https://lanzamientos.lat/juegos/injustice-3 (nueva, 27/4)
-- [ ] https://lanzamientos.lat/juegos/lords-of-the-fallen-ii (ahora tiene día: 29/4)
+- [x] https://lanzamientos.lat/juegos/spyro-a-realm-beyond (ahora tiene día: 2/4) (11/12)
+- [x] https://lanzamientos.lat/juegos/injustice-3 (nueva, 27/4) (11/12)
+- [x] https://lanzamientos.lat/juegos/lords-of-the-fallen-ii (ahora tiene día: 29/4) — ya estaba en Google, no hizo falta pedirla (11/12)
 - [ ] https://lanzamientos.lat/juegos/back-4-blood-2 (nueva, 27/5)
 - [ ] https://lanzamientos.lat/juegos/sword-and-fairy-the-twin-blades (nueva, 28/5)
 - [ ] https://lanzamientos.lat/juegos/grand-theft-auto-vi (Juego del Año)
@@ -88,11 +88,11 @@ Del barrido de PS Store y Xbox del 10/12 (para el 11/12, después de las cuatro 
 - [x] https://lanzamientos.lat/juegos/quasimorph (nueva, 17/12) (11/12)
 - [x] https://lanzamientos.lat/juegos/cast-n-chill (nueva, 21/12) (11/12)
 - [x] https://lanzamientos.lat/juegos/titan-quest-ii (nueva, 15/1) (11/12)
-- [ ] https://lanzamientos.lat/juegos/curse-of-the-crimson-stag (nueva, 18/1)
+- [x] https://lanzamientos.lat/juegos/curse-of-the-crimson-stag (nueva, 18/1) (11/12)
 - [x] https://lanzamientos.lat/juegos/broken-sword-the-smoking-mirror-reforged (nueva, 21/1) (11/12)
-- [ ] https://lanzamientos.lat/juegos/arizona-sunshine (nueva, 21/1)
+- [x] https://lanzamientos.lat/juegos/arizona-sunshine (nueva, 21/1) (11/12)
 - [x] https://lanzamientos.lat/juegos/danganronpa-2x2 (suma Xbox, 14/1) — ya estaba en Google, no hizo falta pedirla (11/12)
-- [ ] https://lanzamientos.lat/juegos/monster-jam-mania (nueva, 18/2)
+- [x] https://lanzamientos.lat/juegos/monster-jam-mania (nueva, 18/2) (11/12)
 
 ## 09/12
 
@@ -151,7 +151,7 @@ Si la lista del 01/12 no se pidió, va primero. Después, lo de hoy: los grandes
 
 Primero lo nuevo de hoy; después, las del 26/11 que siguen sin pedir.
 
-- [ ] https://lanzamientos.lat/game-pass-diciembre-2026 (página nueva)
+- [x] https://lanzamientos.lat/game-pass-diciembre-2026 (página nueva) (11/12)
 - [ ] https://lanzamientos.lat/juegos/kirby-and-the-world-beyond (pasó al 4/3)
 - [ ] https://lanzamientos.lat/recomendados (pasó a diciembre: cambió entera)
 - [ ] https://lanzamientos.lat/juegos/stardust-wish-of-witch
