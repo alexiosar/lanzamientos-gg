@@ -62,13 +62,13 @@ Silver Palace, Dark Heresy, Hard West 2 y Hozy.
 
 Primero las siete de hoy, por fecha de salida. Después, las que quedaron del 11/12 (abajo): back-4-blood-2, sword-and-fairy-the-twin-blades, the-simpsons-hit-and-run, armored-core-prisoners-vigil, judas, kirby-and-the-world-beyond y grand-theft-auto-vi.
 
-- [ ] https://lanzamientos.lat/juegos/the-invincible-switch (nueva, sale hoy)
-- [ ] https://lanzamientos.lat/juegos/sunsoft-is-back-retro-game-selection-2 (nueva, 16/12)
-- [ ] https://lanzamientos.lat/juegos/pba-pro-bowling-2027 (nueva, 17/12)
-- [ ] https://lanzamientos.lat/juegos/armatus (suma Xbox, 7/1)
-- [ ] https://lanzamientos.lat/juegos/nitro-kid (suma Switch, 19/1)
-- [ ] https://lanzamientos.lat/juegos/they-are-here-alien-abduction-horror (nueva, 4/2)
-- [ ] https://lanzamientos.lat/juegos/wandering-sword (cambió de fecha: 18/3)
+- [x] https://lanzamientos.lat/juegos/the-invincible-switch (nueva, sale hoy) (14/12)
+- [x] https://lanzamientos.lat/juegos/sunsoft-is-back-retro-game-selection-2 (nueva, 16/12) (14/12)
+- [x] https://lanzamientos.lat/juegos/pba-pro-bowling-2027 (nueva, 17/12) (14/12)
+- [x] https://lanzamientos.lat/juegos/armatus (suma Xbox, 7/1) — ya estaba, no hizo falta pedirla (14/12)
+- [x] https://lanzamientos.lat/juegos/nitro-kid (suma Switch, 19/1) (14/12)
+- [x] https://lanzamientos.lat/juegos/they-are-here-alien-abduction-horror (nueva, 4/2) (14/12)
+- [x] https://lanzamientos.lat/juegos/wandering-sword (cambió de fecha: 18/3) — ya estaba, no hizo falta pedirla (14/12)
 
 ## 11/12
 
@@ -78,12 +78,12 @@ Primero las doce del 10/12 que quedaron sin pedir (arriba). Con lo que quede de 
 - [x] https://lanzamientos.lat/juegos/spyro-a-realm-beyond (ahora tiene día: 2/4) (11/12)
 - [x] https://lanzamientos.lat/juegos/injustice-3 (nueva, 27/4) (11/12)
 - [x] https://lanzamientos.lat/juegos/lords-of-the-fallen-ii (ahora tiene día: 29/4) — ya estaba en Google, no hizo falta pedirla (11/12)
-- [ ] https://lanzamientos.lat/juegos/back-4-blood-2 (nueva, 27/5)
-- [ ] https://lanzamientos.lat/juegos/sword-and-fairy-the-twin-blades (nueva, 28/5)
+- [x] https://lanzamientos.lat/juegos/back-4-blood-2 (nueva, 27/5) (14/12)
+- [x] https://lanzamientos.lat/juegos/sword-and-fairy-the-twin-blades (nueva, 28/5) (14/12)
 - [ ] https://lanzamientos.lat/juegos/grand-theft-auto-vi (Juego del Año)
-- [ ] https://lanzamientos.lat/juegos/armored-core-prisoners-vigil (nueva, 2027)
-- [ ] https://lanzamientos.lat/juegos/the-simpsons-hit-and-run (nueva, verano boreal de 2027)
-- [ ] https://lanzamientos.lat/juegos/judas (nueva, 2027)
+- [x] https://lanzamientos.lat/juegos/armored-core-prisoners-vigil (nueva, 2027) (14/12)
+- [x] https://lanzamientos.lat/juegos/the-simpsons-hit-and-run (nueva, verano boreal de 2027) (14/12)
+- [x] https://lanzamientos.lat/juegos/judas (nueva, 2027) (14/12)
 
 ## 10/12
 
