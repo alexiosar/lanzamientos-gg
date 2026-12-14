@@ -55,6 +55,15 @@
 
 const NOTICIAS = [
   {
+    id: "the-game-awards-2026-ganadores",
+    fecha: "2026-12-10",
+    categoria: "EVENTOS",
+    titulo: "THE GAME AWARDS 2026: GTA VI ES EL JUEGO DEL AÑO, Y TODO LO QUE SE ANUNCIÓ",
+    texto: "Grand Theft Auto VI ganó ocho de sus nueve nominaciones, incluidas Juego del Año, mejor dirección y mejor actuación, para Manni L. Perez como Lucía. La única que se le escapó fue dirección de arte, que se llevó The Legend of Zelda: Ocarina of Time. También ganaron Phantom Blade Zero (acción), The Blood of Dawnwalker (RPG), Marvel Tōkon (peleas), Star Wars: Galactic Racer (carreras), Orbitals (debut indie) y Big Walk, con dos premios.\n\nEntre los anuncios, Injustice 3 sale el 27 de abril, Back 4 Blood 2 el 27 de mayo y Armored Core Prisoner's Vigil y Judas en 2027. The Simpsons: Hit & Run vuelve en el verano boreal, y Spyro: A Realm Beyond y Lords of the Fallen II ya tienen día: 2 y 29 de abril.",
+    fuente: "https://blog.playstation.com/2026/12/10/the-game-awards-2026-highlights-27-games-coming-to-playstation/",
+    juegos: ["grand-theft-auto-vi", "injustice-3", "back-4-blood-2", "armored-core-prisoners-vigil", "judas", "the-simpsons-hit-and-run", "spyro-a-realm-beyond", "lords-of-the-fallen-ii", "the-legend-of-zelda-ocarina-of-time-switch-2", "phantom-blade-zero", "the-blood-of-dawnwalker", "marvel-tokon-fighting-souls", "star-wars-galactic-racer", "orbitals", "big-walk"]
+  },
+  {
     id: "ps-plus-catalogo-diciembre-2026",
     fecha: "2026-12-09",
     categoria: "SUSCRIPCIONES",

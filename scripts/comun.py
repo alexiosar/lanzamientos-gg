@@ -185,7 +185,7 @@ ROMANOS = re.compile(r"^(?:[IVXLC]+)$", re.I)
 ORDINAL = re.compile(r"^\d+(ST|ND|RD|TH)$", re.I)
 # Siglas y marcas con vocales que igual van en mayúscula (las que no tienen vocales
 # —FC, HD, MXGP, VS— se detectan solas). Ampliar si aparece alguna nueva.
-SIGLAS = {"EA", "NBA", "LEGO", "TOEM", "DLC", "MLB", "NFL", "NHL", "UFC", "WWE", "AEW"}
+SIGLAS = {"EA", "NBA", "LEGO", "TOEM", "DLC", "MLB", "NFL", "NHL", "PBA", "UFC", "WWE", "AEW"}
 # Marcas que se escriben con una mayúscula adentro y no al principio. No hay regla que
 # las deduzca desde MAYÚSCULAS: van a mano. "IRACING" no es ni Iracing ni IRACING.
 CASO_PROPIO = {"IRACING": "iRacing", "PLAYSTATION": "PlayStation", "XBOX": "Xbox",

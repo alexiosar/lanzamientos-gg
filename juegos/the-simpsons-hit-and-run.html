@@ -44,6 +44,15 @@
     /* CRÍTICA / USUARIOS adentro de cada badge: sin la aclaración, un 86 y un 8.0
        uno al lado del otro no se entienden (uno va sobre 100 y el otro sobre 10). */
     .badge-quien       { font-size: 0.5625rem; letter-spacing: 1px; opacity: 0.7; }
+    .noticia-cat       { font-size: 0.5625rem; letter-spacing: 2px; border: 1px solid; padding: 1px 6px; margin-left: 0.5rem; color: var(--gris-6); border-color: var(--gris-4); white-space: nowrap; }
+    .cat-suscripciones { color: var(--xbox); border-color: var(--xbox); }
+    .cat-retrasos      { color: var(--switch); border-color: var(--switch); }
+    .cat-anuncios      { color: var(--ps5); border-color: var(--ps5); }
+    .cat-eventos       { color: var(--amarillo); border-color: var(--amarillo); }
+    /* El borde punteado dice "esto no está confirmado" sin tener que leer nada. */
+    .cat-rumores       { color: var(--gris-6); border-color: var(--gris-5); border-style: dashed; }
+    .noticia-fuente    { display: inline-block; margin-top: 0.4rem; font-size: 0.6875rem; letter-spacing: 1px; color: var(--gris-5); }
+    .noticia-fuente:hover { color: var(--acento); }
     .juego-hero        { display: flex; gap: 2rem; align-items: flex-start; flex-wrap: wrap; }
     .juego-hero-info   { flex: 1; min-width: 260px; }
     /* Caja de tamaño fijo: el alto tiene que estar reservado ANTES de que la imagen
@@ -171,6 +180,15 @@
             <span class="noticia-titulo">▸ SALE EN EL VERANO BOREAL DE 2027</span>
           </div>
           <p class="noticia-texto">Activision lo anunció en The Game Awards para PS5, Xbox Series, Switch 2 y PC. Sale en el verano boreal de 2027.</p>
+        </div>
+        <div class="noticia">
+          <div class="noticia-linea">
+            <span class="noticia-fecha">2026-12-10</span>
+            <span class="noticia-titulo">▸ THE GAME AWARDS 2026: GTA VI ES EL JUEGO DEL AÑO, Y TODO LO QUE SE ANUNCIÓ</span><span class="noticia-cat cat-eventos">EVENTOS</span>
+          </div>
+          <p class="noticia-texto">Grand Theft Auto VI ganó ocho de sus nueve nominaciones, incluidas Juego del Año, mejor dirección y mejor actuación, para Manni L. Perez como Lucía. La única que se le escapó fue dirección de arte, que se llevó The Legend of Zelda: Ocarina of Time. También ganaron Phantom Blade Zero (acción), The Blood of Dawnwalker (RPG), Marvel Tōkon (peleas), Star Wars: Galactic Racer (carreras), Orbitals (debut indie) y Big Walk, con dos premios.
+
+Entre los anuncios, Injustice 3 sale el 27 de abril, Back 4 Blood 2 el 27 de mayo y Armored Core Prisoner&#x27;s Vigil y Judas en 2027. The Simpsons: Hit &amp; Run vuelve en el verano boreal, y Spyro: A Realm Beyond y Lords of the Fallen II ya tienen día: 2 y 29 de abril.</p><a class="noticia-fuente" href="https://blog.playstation.com/2026/12/10/the-game-awards-2026-highlights-27-games-coming-to-playstation/" target="_blank" rel="noopener nofollow">FUENTE ↗</a>
         </div>
       </div>
       <div class="seccion">

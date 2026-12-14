@@ -2,50 +2,13 @@
  "sitio": "LANZAMIENTOS.LAT",
  "descripcion": "Calendario de lanzamientos de videojuegos en español para PS5, PS4, Xbox, Switch y Switch 2.",
  "url": "https://lanzamientos.lat",
- "generado": "2026-12-11T14:34:14+00:00",
+ "generado": "2026-12-14T17:18:07+00:00",
  "licencia": "Uso libre citando la fuente con un enlace a lanzamientos.lat",
  "contacto": "contacto@lanzamientos.lat",
- "desde": "2026-12-11",
- "hasta": "2027-01-10",
- "total": 9,
+ "desde": "2026-12-14",
+ "hasta": "2027-01-13",
+ "total": 11,
  "juegos": [
-  {
-   "id": "path-of-exile-2",
-   "titulo": "PATH OF EXILE 2",
-   "fecha": "2026-12-11",
-   "relanzamiento": "En acceso anticipado desde diciembre de 2024",
-   "duracion": "≈ 38 h (historia) · 195 h (completo)",
-   "plataformas": [
-    "PS5",
-    "XBOX"
-   ],
-   "genero": [
-    "RPG",
-    "ACCION",
-    "COOP"
-   ],
-   "desarrollador": "GRINDING GEAR GAMES",
-   "descripcion": "El RPG de acción gratuito de Grinding Gear Games, secuela de Path of Exile, ambientado años después en el continente de Wraeclast. La versión 1.0 completa la campaña de seis actos, con doce clases, 240 gemas de habilidad, cientos de tipos de equipo, más de cien jefes únicos y un final de juego profundo. Se juega en cooperativo local o en línea, con juego cruzado y progreso compartido entre todas las plataformas.",
-   "trailer": "https://youtube.com/embed/NVLdP41VBfk",
-   "metacritic": null,
-   "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2694490/library_600x900.jpg",
-   "gamepass": false,
-   "psplus": false,
-   "alta": "2026-12-07",
-   "url": "https://lanzamientos.lat/juegos/path-of-exile-2",
-   "noticias": [
-    {
-     "fecha": "2026-12-11",
-     "titulo": "SALE HOY LA VERSIÓN 1.0, GRATIS",
-     "texto": "Deja el acceso anticipado con el cierre de la campaña, dos clases nuevas, tres facciones rivales para jurarles lealtad y asedios a castillos en el Atlas. Arranca además la liga Conquerors of Wraeclast, con cosméticos exclusivos por completar sus desafíos."
-    },
-    {
-     "fecha": "2026-12-07",
-     "titulo": "LA VERSIÓN 1.0 SALE EL 11 DE DICIEMBRE",
-     "texto": "Después de dos años en acceso anticipado, sale completo el 11 de diciembre en PS5, Xbox Series y PC, con los actos 5 y 6 que cierran la campaña. Sigue siendo gratis."
-    }
-   ]
-  },
   {
    "id": "stardust-wish-of-witch",
    "titulo": "STARDUST: WISH OF WITCH",
@@ -114,6 +77,35 @@
    ]
   },
   {
+   "id": "the-invincible-switch",
+   "titulo": "THE INVINCIBLE",
+   "fecha": "2026-12-14",
+   "relanzamiento": "En PS5, Xbox y PC desde noviembre de 2023 — esta fecha corresponde a la edición de Switch",
+   "plataformas": [
+    "SWITCH"
+   ],
+   "genero": [
+    "AVENTURA",
+    "INDIE"
+   ],
+   "desarrollador": "STARWARD INDUSTRIES",
+   "descripcion": "Una aventura en primera persona basada en El invencible, la novela de ciencia ficción de Stanisław Lem. Yasna, una astrobióloga, queda en el planeta inexplorado Regis III buscando a sus compañeros perdidos, con la voz de su astrogador como ayuda. Se explora a pie y en vehículo, con herramientas analógicas de un futuro retro, y las decisiones llevan a uno de once finales.",
+   "trailer": "https://youtube.com/embed/7MVMTItHRGc",
+   "metacritic": null,
+   "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/731040/library_600x900_2x.jpg",
+   "gamepass": false,
+   "psplus": false,
+   "alta": "2026-12-14",
+   "url": "https://lanzamientos.lat/juegos/the-invincible-switch",
+   "noticias": [
+    {
+     "fecha": "2026-12-14",
+     "titulo": "YA ESTÁ EN SWITCH",
+     "texto": "Tres años después de salir en PS5, Xbox y PC, la adaptación de la novela de Stanisław Lem llega a Switch. Ya está a la venta en la eShop."
+    }
+   ]
+  },
+  {
    "id": "sanitarium-enhanced",
    "titulo": "SANITARIUM ENHANCED",
    "fecha": "2026-12-15",
@@ -169,6 +161,36 @@
    "url": "https://lanzamientos.lat/juegos/yooka-laylee-and-the-impossible-lair-definitive-edition"
   },
   {
+   "id": "sunsoft-is-back-retro-game-selection-2",
+   "titulo": "SUNSOFT IS BACK! RETRO GAME SELECTION 2",
+   "fecha": "2026-12-16",
+   "relanzamiento": "Compilado de juegos de los 80",
+   "plataformas": [
+    "SWITCH"
+   ],
+   "genero": [
+    "RETRO",
+    "ARCADE",
+    "ACCION"
+   ],
+   "desarrollador": "SUNSOFT",
+   "descripcion": "La segunda colección de clásicos de Sunsoft trae cuatro juegos de los 80: Super Arabian, el primero que hizo para consolas; Ikki, la revuelta de un campesino contra los impuestos, que se puede jugar de a dos; The Mystery of Atlantis, con cien pantallas y fama de dificilísimo, y Maharaja, una aventura de rol ambientada en la India. Suma guardado, rebobinado y una galería con arte conceptual y folletos de la época.",
+   "trailer": "https://youtube.com/embed/ogLHqoFOxiA",
+   "metacritic": null,
+   "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5129770/eb8b068591fd9a57b01dcb8b5f9a9db8c5bdaef5/library_capsule_2x.jpg",
+   "gamepass": false,
+   "psplus": false,
+   "alta": "2026-12-14",
+   "url": "https://lanzamientos.lat/juegos/sunsoft-is-back-retro-game-selection-2",
+   "noticias": [
+    {
+     "fecha": "2026-12-14",
+     "titulo": "SALE EL 16 DE DICIEMBRE EN SWITCH",
+     "texto": "La eShop tiene el segundo compilado de Sunsoft para el 16 de diciembre. También sale en PS5, pero la PS Store todavía no le puso día."
+    }
+   ]
+  },
+  {
    "id": "quasimorph",
    "titulo": "QUASIMORPH",
    "fecha": "2026-12-17",
@@ -196,6 +218,36 @@
      "fecha": "2026-12-10",
      "titulo": "LLEGA A XBOX EL 17 DE DICIEMBRE",
      "texto": "La tienda de Xbox lo tiene para el 17 de diciembre. La PS Store ya lo lista, todavía sin fecha."
+    }
+   ]
+  },
+  {
+   "id": "pba-pro-bowling-2027",
+   "titulo": "PBA PRO BOWLING 2027",
+   "fecha": "2026-12-17",
+   "plataformas": [
+    "PS5",
+    "XBOX"
+   ],
+   "genero": [
+    "DEPORTES",
+    "SIMULACION",
+    "MULTIJUGADOR"
+   ],
+   "desarrollador": "FARSIGHT STUDIOS",
+   "descripcion": "El juego oficial de la liga profesional de bowling de Estados Unidos. La física de bolas y pinos se hizo de nuevo: cada bola se comporta según su núcleo y su cobertura, y el aceite de la pista se corre con los tiros, así que lo que funcionó al principio puede no servir al final. Se elige entre cuatro estilos de lanzamiento, se suman ventajas para el jugador y se compite en el modo PBA Tour, en ligas o en partidas clasificatorias en línea.",
+   "trailer": "https://youtube.com/embed/Fkvrie168pI",
+   "metacritic": null,
+   "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4522670/4259f638e446d860051d38271d705145f94d998c/library_capsule_2x.jpg",
+   "gamepass": false,
+   "psplus": false,
+   "alta": "2026-12-14",
+   "url": "https://lanzamientos.lat/juegos/pba-pro-bowling-2027",
+   "noticias": [
+    {
+     "fecha": "2026-12-14",
+     "titulo": "SALE EL 17 DE DICIEMBRE",
+     "texto": "FarSight Studios explicó por qué hizo un juego nuevo y no una actualización del de 2026: el equipo creció a más del doble y quería cambiar demasiadas cosas, empezando por la física. Suma ligas y partidas clasificatorias en línea."
     }
    ]
   },
@@ -258,6 +310,7 @@
    "fecha": "2027-01-07",
    "plataformas": [
     "PS5",
+    "XBOX",
     "SWITCH2"
    ],
    "genero": [
@@ -275,6 +328,11 @@
    "alta": "2026-12-08",
    "url": "https://lanzamientos.lat/juegos/armatus",
    "noticias": [
+    {
+     "fecha": "2026-12-14",
+     "titulo": "EN XBOX TAMBIÉN SALE EL 7 DE ENERO",
+     "texto": "La tienda de Xbox ya lo tiene para el 7 de enero de 2027, el mismo día que en PS5 y Switch 2."
+    },
     {
      "fecha": "2026-12-08",
      "titulo": "SALE EL 7 DE ENERO",

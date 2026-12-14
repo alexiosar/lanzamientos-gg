@@ -58,6 +58,18 @@ un día sin pedir es cupo perdido. Lo que se mide (si salen de "sin indexar" las
 cambia por pedir otras. **Pedidas el 11/11:** las once primeras (de PS Plus a Aeruta); quedan
 Silver Palace, Dark Heresy, Hard West 2 y Hozy.
 
+## 14/12
+
+Primero las siete de hoy, por fecha de salida. Después, las que quedaron del 11/12 (abajo): back-4-blood-2, sword-and-fairy-the-twin-blades, the-simpsons-hit-and-run, armored-core-prisoners-vigil, judas, kirby-and-the-world-beyond y grand-theft-auto-vi.
+
+- [ ] https://lanzamientos.lat/juegos/the-invincible-switch (nueva, sale hoy)
+- [ ] https://lanzamientos.lat/juegos/sunsoft-is-back-retro-game-selection-2 (nueva, 16/12)
+- [ ] https://lanzamientos.lat/juegos/pba-pro-bowling-2027 (nueva, 17/12)
+- [ ] https://lanzamientos.lat/juegos/armatus (suma Xbox, 7/1)
+- [ ] https://lanzamientos.lat/juegos/nitro-kid (suma Switch, 19/1)
+- [ ] https://lanzamientos.lat/juegos/they-are-here-alien-abduction-horror (nueva, 4/2)
+- [ ] https://lanzamientos.lat/juegos/wandering-sword (cambió de fecha: 18/3)
+
 ## 11/12
 
 Primero las doce del 10/12 que quedaron sin pedir (arriba). Con lo que quede de cuota, las fichas que cambiaron con The Game Awards, por fecha de salida:
