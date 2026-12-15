@@ -62,16 +62,16 @@ Silver Palace, Dark Heresy, Hard West 2 y Hozy.
 
 Las nuevas y las que quedaron de tandas anteriores, por fecha de salida.
 
-- [ ] https://lanzamientos.lat/juegos/stardust-wish-of-witch (salió el 14/12)
-- [ ] https://lanzamientos.lat/juegos/cast-n-chill (suma PS5, 21/12)
-- [ ] https://lanzamientos.lat/juegos/terranigma (nueva, 14/1)
-- [ ] https://lanzamientos.lat/juegos/metroid-ravenous (Direct el 7/1)
-- [ ] https://lanzamientos.lat/juegos/wheelmates (nueva, 17/2)
-- [ ] https://lanzamientos.lat/juegos/whisk (nueva, 18/2)
-- [ ] https://lanzamientos.lat/recomendados (pasó a diciembre)
-- [ ] https://lanzamientos.lat/juegos/kirby-and-the-world-beyond (pasó al 4/3)
-- [ ] https://lanzamientos.lat/juegos/grand-theft-auto-vi (Juego del Año)
-- [ ] https://lanzamientos.lat/noticias (resumen de The Game Awards)
+- [x] https://lanzamientos.lat/juegos/stardust-wish-of-witch (salió el 14/12) (15/12)
+- [x] https://lanzamientos.lat/juegos/cast-n-chill (suma PS5, 21/12) (15/12)
+- [x] https://lanzamientos.lat/juegos/terranigma (nueva, 14/1) (15/12)
+- [x] https://lanzamientos.lat/juegos/metroid-ravenous (Direct el 7/1) (15/12)
+- [x] https://lanzamientos.lat/juegos/wheelmates (nueva, 17/2) (15/12)
+- [x] https://lanzamientos.lat/juegos/whisk (nueva, 18/2) (15/12)
+- [x] https://lanzamientos.lat/recomendados (pasó a diciembre) — ya estaba en Google, no hizo falta pedirla (15/12)
+- [x] https://lanzamientos.lat/juegos/kirby-and-the-world-beyond (pasó al 4/3) — ya estaba en Google, no hizo falta pedirla (15/12)
+- [x] https://lanzamientos.lat/juegos/grand-theft-auto-vi (Juego del Año) — ya estaba en Google, no hizo falta pedirla (15/12)
+- [x] https://lanzamientos.lat/noticias (resumen de The Game Awards) — ya estaba en Google, no hizo falta pedirla (15/12)
 
 ## 14/12
 
