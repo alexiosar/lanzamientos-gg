@@ -47,7 +47,7 @@ const MESES_INTRO = [
   },
   {
     mes: "2027-01",
-    intro: "Enero de 2027 tiene su semana fuerte a mitad de mes: el 14 sale Danganronpa 2x2, y el 15 llegan Stranger Than Heaven (lo nuevo del estudio de Like a Dragon), Ananta (el mundo abierto gratuito de NetEase) y Titan Quest II. El 21 vuelve Broken Sword con la versión renovada de Las Fuerzas del Mal. El cierre es el 28, con Until Dawn 2 en PS5, Metroid Ravenous en Switch 2, Tropico 7 y Fate/EXTRA Record."
+    intro: "Enero de 2027 tiene su semana fuerte a mitad de mes: el 14 salen Danganronpa 2x2 y Terranigma, el clásico de rol de Super Nintendo que vuelve por primera vez desde 1995, y el 15 llegan Stranger Than Heaven (lo nuevo del estudio de Like a Dragon), Ananta (el mundo abierto gratuito de NetEase) y Titan Quest II. El 21 vuelve Broken Sword con la versión renovada de Las Fuerzas del Mal. El cierre es el 28, con Until Dawn 2 en PS5, Metroid Ravenous en Switch 2, Tropico 7 y Fate/EXTRA Record."
   },
   {
     mes: "2027-02",

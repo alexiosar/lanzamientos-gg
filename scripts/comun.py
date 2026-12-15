@@ -190,7 +190,7 @@ SIGLAS = {"EA", "NBA", "LEGO", "TOEM", "DLC", "MLB", "NFL", "NHL", "PBA", "UFC",
 # las deduzca desde MAYÚSCULAS: van a mano. "IRACING" no es ni Iracing ni IRACING.
 CASO_PROPIO = {"IRACING": "iRacing", "PLAYSTATION": "PlayStation", "XBOX": "Xbox",
                "MOTOGP": "MotoGP", "MXGP": "MXGP", "MYSTBOUND": "Mystbound",
-               "RETROSPACE": "RetroSpace",
+               "RETROSPACE": "RetroSpace", "WHEELMATES": "WheelMates",
                # Sin vocales pasaría por sigla: "MR. Sleepy Man".
                "MR": "Mr", "MRS": "Mrs", "DR": "Dr",
                # La grafía oficial lleva la "e" en minúscula después del guion.

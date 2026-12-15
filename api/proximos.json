@@ -2,109 +2,13 @@
  "sitio": "LANZAMIENTOS.LAT",
  "descripcion": "Calendario de lanzamientos de videojuegos en español para PS5, PS4, Xbox, Switch y Switch 2.",
  "url": "https://lanzamientos.lat",
- "generado": "2026-12-14T17:18:07+00:00",
+ "generado": "2026-12-15T15:23:02+00:00",
  "licencia": "Uso libre citando la fuente con un enlace a lanzamientos.lat",
  "contacto": "contacto@lanzamientos.lat",
- "desde": "2026-12-14",
- "hasta": "2027-01-13",
- "total": 11,
+ "desde": "2026-12-15",
+ "hasta": "2027-01-14",
+ "total": 12,
  "juegos": [
-  {
-   "id": "stardust-wish-of-witch",
-   "titulo": "STARDUST: WISH OF WITCH",
-   "fecha": "2026-12-14",
-   "relanzamiento": "En PC desde mayo de 2026",
-   "duracion": "≈ 11 h (historia) · 31 h (completo)",
-   "plataformas": [
-    "PS5",
-    "SWITCH2"
-   ],
-   "genero": [
-    "RPG",
-    "ESTRATEGIA",
-    "POR TURNOS",
-    "INDIE"
-   ],
-   "desarrollador": "KNIV STUDIO",
-   "descripcion": "Un RPG táctico por turnos en pixel art, hecho a la manera de los clásicos del género. Star, una guerrera, y Yu, su amigo de la infancia y mago, salen de viaje detrás del secreto de una estrella que concede deseos. A los combates por turnos se les suma un sistema de cartas, y hay que leer al rival para encadenar contraataques y combos; las habilidades más fuertes se disparan con animaciones 2D dedicadas.",
-   "trailer": "https://youtube.com/embed/kqX94CpABA4",
-   "metacritic": null,
-   "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3936730/34d2383e787a0c659bdac03fb3f8eb3333932361/library_capsule_2x.jpg",
-   "gamepass": false,
-   "psplus": false,
-   "alta": "2026-10-14",
-   "url": "https://lanzamientos.lat/juegos/stardust-wish-of-witch",
-   "noticias": [
-    {
-     "fecha": "2026-11-24",
-     "titulo": "SALE EL 14 DE DICIEMBRE",
-     "texto": "Ya tiene día: sale el 14 de diciembre en PS5 y Switch 2. Hasta ahora sólo se sabía que llegaba a comienzos de 2027."
-    },
-    {
-     "fecha": "2026-10-14",
-     "titulo": "LLEGA A PS5 Y SWITCH 2 EN EL PRIMER TRIMESTRE DE 2027",
-     "texto": "Silver Lining Interactive lo anunció para consolas con un tráiler. La PS Store ya tiene la ficha, sin fecha. En PC salió en mayo."
-    }
-   ]
-  },
-  {
-   "id": "silver-palace",
-   "titulo": "SILVER PALACE",
-   "fecha": "2026-12-14",
-   "plataformas": [
-    "PS5"
-   ],
-   "genero": [
-    "ACCION",
-    "RPG",
-    "MUNDO ABIERTO"
-   ],
-   "desarrollador": "SILVER STUDIO",
-   "descripcion": "Un RPG de acción de mundo abierto y gratuito, con combates rápidos de estilo animé y misterios en un mundo de aire victoriano.",
-   "trailer": "https://youtube.com/embed/HdbINn5ciIs",
-   "metacritic": null,
-   "imagen": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/cocikv.jpg",
-   "gamepass": false,
-   "psplus": false,
-   "alta": "2026-11-01",
-   "url": "https://lanzamientos.lat/juegos/silver-palace",
-   "noticias": [
-    {
-     "fecha": "2026-11-01",
-     "titulo": "SALE EL 14 DE DICIEMBRE",
-     "texto": "Elementa anunció la salida mundial para el 14 de diciembre en PS5, PC y celulares. Es gratuito."
-    }
-   ]
-  },
-  {
-   "id": "the-invincible-switch",
-   "titulo": "THE INVINCIBLE",
-   "fecha": "2026-12-14",
-   "relanzamiento": "En PS5, Xbox y PC desde noviembre de 2023 — esta fecha corresponde a la edición de Switch",
-   "plataformas": [
-    "SWITCH"
-   ],
-   "genero": [
-    "AVENTURA",
-    "INDIE"
-   ],
-   "desarrollador": "STARWARD INDUSTRIES",
-   "descripcion": "Una aventura en primera persona basada en El invencible, la novela de ciencia ficción de Stanisław Lem. Yasna, una astrobióloga, queda en el planeta inexplorado Regis III buscando a sus compañeros perdidos, con la voz de su astrogador como ayuda. Se explora a pie y en vehículo, con herramientas analógicas de un futuro retro, y las decisiones llevan a uno de once finales.",
-   "trailer": "https://youtube.com/embed/7MVMTItHRGc",
-   "metacritic": null,
-   "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/731040/library_600x900_2x.jpg",
-   "gamepass": false,
-   "psplus": false,
-   "alta": "2026-12-14",
-   "url": "https://lanzamientos.lat/juegos/the-invincible-switch",
-   "noticias": [
-    {
-     "fecha": "2026-12-14",
-     "titulo": "YA ESTÁ EN SWITCH",
-     "texto": "Tres años después de salir en PS5, Xbox y PC, la adaptación de la novela de Stanisław Lem llega a Switch. Ya está a la venta en la eShop."
-    }
-   ]
-  },
   {
    "id": "sanitarium-enhanced",
    "titulo": "SANITARIUM ENHANCED",
@@ -257,6 +161,7 @@
    "fecha": "2026-12-21",
    "relanzamiento": "En PC desde junio de 2025 y en Switch y Switch 2 desde diciembre de 2025",
    "plataformas": [
+    "PS5",
     "XBOX"
    ],
    "genero": [
@@ -275,6 +180,11 @@
    "alta": "2026-12-10",
    "url": "https://lanzamientos.lat/juegos/cast-n-chill",
    "noticias": [
+    {
+     "fecha": "2026-12-15",
+     "titulo": "TAMBIÉN LLEGA A PS5 EL 21 DE DICIEMBRE",
+     "texto": "Wombat Brawler confirmó en el PlayStation Blog que el juego de pesca sale el 21 de diciembre también en PS5, el mismo día que en Xbox. Se pesca en lagos y ríos de Canadá y Alaska, se venden las piezas para comprar mejor equipo y, juntando plata, se puede comprar y arreglar una cabaña propia."
+    },
     {
      "fecha": "2026-12-10",
      "titulo": "LLEGA A XBOX EL 21 DE DICIEMBRE",
@@ -337,6 +247,131 @@
      "fecha": "2026-12-08",
      "titulo": "SALE EL 7 DE ENERO",
      "texto": "La PS Store y la eShop lo tienen para el 7 de enero de 2027 en PS5 y Switch 2. También sale en Xbox Series, que todavía no tiene día."
+    }
+   ]
+  },
+  {
+   "id": "danganronpa-2x2",
+   "titulo": "DANGANRONPA 2X2",
+   "fecha": "2027-01-14",
+   "plataformas": [
+    "PS5",
+    "XBOX"
+   ],
+   "genero": [
+    "NOVELA VISUAL",
+    "AVENTURA",
+    "ANIME",
+    "POINT AND CLICK"
+   ],
+   "desarrollador": "SPIKE CHUNSOFT",
+   "descripcion": "La vuelta de Danganronpa, en la isla Jabberwock: un ex destino turístico, hoy deshabitado y extrañamente bien cuidado, adonde llegan de viaje de estudios los alumnos de la Academia Hope's Peak. El paseo dura poco, porque Monokuma los obliga a otro juego de matarse entre ellos, y la única salida es descubrir los secretos de la isla. Cada caso tiene tres partes: vida diaria, investigación de la escena del crimen y juicio de clase, donde se debate a toda velocidad y se disparan Balas de la Verdad contra las contradicciones hasta señalar al culpable.",
+   "trailer": "https://youtube.com/embed/kaYwJ6wq5cs",
+   "metacritic": null,
+   "imagen": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/cocv93.jpg",
+   "gamepass": false,
+   "psplus": false,
+   "alta": "2026-09-09",
+   "url": "https://lanzamientos.lat/juegos/danganronpa-2x2",
+   "noticias": [
+    {
+     "fecha": "2026-12-10",
+     "titulo": "LLEGA TAMBIÉN A XBOX",
+     "texto": "La tienda de Xbox ya lo lista para el mismo 14 de enero."
+    }
+   ]
+  },
+  {
+   "id": "sturmjager",
+   "titulo": "STURMJÄGER",
+   "fecha": "2027-01-14",
+   "plataformas": [
+    "PS5",
+    "XBOX",
+    "SWITCH"
+   ],
+   "genero": [
+    "SHOOTER",
+    "ARCADE",
+    "INDIE"
+   ],
+   "desarrollador": "BYTEPRODUCT",
+   "descripcion": "Un shoot 'em up de ciencia ficción sin vueltas: diez misiones, del espacio profundo al fondo del océano, cada una con su estética, su música y su jefe. Se juega solo o de a dos en la misma consola, con tres modos y tres dificultades, y un sistema de puntaje que premia el juego agresivo: multiplicadores por matar rápido, por encadenar bajas, por arriesgarse de cerca y por no morir, con tablas de récords online.",
+   "trailer": "https://youtube.com/embed/wUaPTTermyc",
+   "metacritic": null,
+   "imagen": "https://store-images.s-microsoft.com/image/apps.13404.13682458034564141.ffe96b51-623b-4c72-b706-51d07f795533.f0ba4bb0-3048-42c3-afe1-728c1c556b17?w=600&h=900&format=jpg",
+   "gamepass": false,
+   "psplus": false,
+   "alta": "2026-10-02",
+   "url": "https://lanzamientos.lat/juegos/sturmjager",
+   "noticias": [
+    {
+     "fecha": "2026-09-30",
+     "titulo": "SALE EL 14 DE ENERO DE 2027",
+     "texto": "Byteproduct lo anunció con fecha para PS5, Xbox y PC."
+    }
+   ]
+  },
+  {
+   "id": "nubbys-number-factory",
+   "titulo": "NUBBY'S NUMBER FACTORY",
+   "fecha": "2027-01-14",
+   "relanzamiento": "En PC desde marzo de 2025",
+   "plataformas": [
+    "XBOX",
+    "SWITCH"
+   ],
+   "genero": [
+    "ROGUELIKE",
+    "ARCADE",
+    "INDIE"
+   ],
+   "desarrollador": "MOGDOGBLOG PRODUCTIONS",
+   "descripcion": "Un roguelike al estilo plinko en el que se trabaja en una fábrica de números. Se lanza a Nubby, un colega con forma de pelota, sobre un tablero de clavos para producir números cada vez más grandes, con más de 50 objetos que cambian las reglas y se combinan entre sí. Hay que cumplir una cuota de producción que no para de subir, y la cosa es seria: si no se llega, explota el sol.",
+   "trailer": "https://youtube.com/embed/ddGGesQ_C0M",
+   "metacritic": null,
+   "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3191030/library_600x900_2x.jpg",
+   "gamepass": false,
+   "psplus": false,
+   "alta": "2026-12-08",
+   "url": "https://lanzamientos.lat/juegos/nubbys-number-factory",
+   "noticias": [
+    {
+     "fecha": "2026-12-08",
+     "titulo": "LLEGA A CONSOLAS EL 14 DE ENERO",
+     "texto": "La tienda de Xbox y la eShop lo tienen para el 14 de enero de 2027. También va a salir en PS5, todavía sin fecha."
+    }
+   ]
+  },
+  {
+   "id": "terranigma",
+   "titulo": "TERRANIGMA",
+   "fecha": "2027-01-14",
+   "relanzamiento": "El original es de Super Nintendo, de 1995",
+   "plataformas": [
+    "PS5",
+    "SWITCH2",
+    "SWITCH"
+   ],
+   "genero": [
+    "RPG",
+    "ACCION",
+    "RETRO"
+   ],
+   "desarrollador": "QUINTET Y CLEAR RIVER GAMES",
+   "descripcion": "Vuelve por primera vez desde 1995 el clásico de rol y acción de Quintet. La Tierra es una esfera hueca con dos caras, la Superficie y el Mundo Oscuro, y en la aldea de Crysta, del lado oscuro, el travieso Ark abre una puerta prohibida y desata los hechos que van a cambiar el mundo. Se pelea en tiempo real con una lanza, con estocadas, saltos y embestidas, y los personajes son del mangaka Kamui Fujiwara. Suma mejoras modernas, como acceso más rápido a objetos y magias.",
+   "trailer": "https://youtube.com/embed/TyG0oysLGf4",
+   "metacritic": null,
+   "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4193690/329e75dd8343982b110b07523ab813d1c89bc084/library_capsule_2x.jpg",
+   "gamepass": false,
+   "psplus": false,
+   "alta": "2026-12-15",
+   "url": "https://lanzamientos.lat/juegos/terranigma",
+   "noticias": [
+    {
+     "fecha": "2026-12-15",
+     "titulo": "SALE EL 14 DE ENERO",
+     "texto": "Clear River Games mostró los nuevos arreglos de la música. La PS Store y la eShop lo tienen para el 14 de enero de 2027 en PS5, Switch 2 y Switch; en Xbox también sale, todavía sin día en la tienda."
     }
    ]
   }
