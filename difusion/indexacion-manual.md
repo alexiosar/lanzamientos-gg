@@ -62,16 +62,16 @@ Silver Palace, Dark Heresy, Hard West 2 y Hozy.
 
 Las nuevas y las que cambiaron, por fecha de salida.
 
-- [ ] https://lanzamientos.lat/juegos/arcade-archives-2-ridge-racer-2 (nueva, sale hoy)
-- [ ] https://lanzamientos.lat/juegos/stranger-than-heaven (demo, 15/1)
-- [ ] https://lanzamientos.lat/juegos/curse-of-the-crimson-stag (suma PS5, 18/1)
-- [ ] https://lanzamientos.lat/juegos/monster-jam-mania (suma PS5, 18/2)
-- [ ] https://lanzamientos.lat/juegos/the-detectorist-guild (nueva, 25/2)
-- [ ] https://lanzamientos.lat/juegos/into-the-dead-our-darkest-days (nueva, 10/3)
-- [ ] https://lanzamientos.lat/juegos/toxic-crusaders (nueva, 1/4)
-- [ ] https://lanzamientos.lat/juegos/mega-man-dual-override (nueva, 23/4)
-- [ ] https://lanzamientos.lat/abril-2027 (suma Mega Man)
-- [ ] https://lanzamientos.lat/juegos/the-legend-of-heroes-trails-from-zero (anuncio del remake)
+- [x] https://lanzamientos.lat/juegos/arcade-archives-2-ridge-racer-2 (nueva, sale hoy) (17/12)
+- [x] https://lanzamientos.lat/juegos/stranger-than-heaven (demo, 15/1) (17/12)
+- [x] https://lanzamientos.lat/juegos/curse-of-the-crimson-stag (suma PS5, 18/1) (17/12)
+- [x] https://lanzamientos.lat/juegos/monster-jam-mania (suma PS5, 18/2) — ya estaba en Google, no hizo falta pedirla (17/12)
+- [x] https://lanzamientos.lat/juegos/the-detectorist-guild (nueva, 25/2) (17/12)
+- [x] https://lanzamientos.lat/juegos/into-the-dead-our-darkest-days (nueva, 10/3) (17/12)
+- [x] https://lanzamientos.lat/juegos/toxic-crusaders (nueva, 1/4) (17/12)
+- [x] https://lanzamientos.lat/juegos/mega-man-dual-override (nueva, 23/4) (17/12)
+- [x] https://lanzamientos.lat/abril-2027 (suma Mega Man) — ya estaba en Google, no hizo falta pedirla (17/12)
+- [x] https://lanzamientos.lat/juegos/the-legend-of-heroes-trails-from-zero (anuncio del remake) (17/12)
 
 ## 15/12
 
