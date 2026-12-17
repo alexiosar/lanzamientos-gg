@@ -332,6 +332,34 @@ impresiones por semana, con la posición entre 40 y 60.
 - **España da más impresiones que Latinoamérica** (8.439 contra 3.968 de México y 1.020 de
   Argentina) y el móvil rinde mejor que la computadora (posición 11,9 contra 24,1).
 
+### Lectura del 17/12/2026: la posición mejora por búsquedas en inglés, el volumen no se mueve
+
+CSV de Rendimiento del 17/12, últimos 7 días contra los 7 anteriores.
+
+- **Impresiones parejas:** 251 contra 265 (-5%), todavía sin clics. Se corta la racha de tres
+  semanas en alza.
+- **La posición media ponderada pasó de 67 a 49**, pero casi todo es la portada apareciendo en
+  2 a 4 para búsquedas en inglés: "new video games coming out" (36 impresiones, posición 3,6),
+  "new video games 2026" (26, 4), "new video game releases" (11, 2,4) y "upcoming games". Son 74
+  impresiones contra 12 la semana anterior, y ninguna tuvo clic. Sacándolas, el resto queda en
+  68, igual que antes. Por eso Guatemala, Paraguay, Honduras y Bolivia aparecen con posiciones de
+  1,5 a 4.
+- **Contra la vara de enero:** el volumen sigue en un cuarto de las 1.000 por semana. La posición
+  de 49 no es una mejora real en las búsquedas en castellano, que siguen en 72 a 81 ("próximos
+  lanzamientos videojuegos", "juegos lanzamientos", "lanzamientos videojuegos").
+- **Fichas nuevas con impresiones:** dos más de las creadas después del 24/09, las dos pedidas a
+  mano: Silver Palace (alta 01/11, pedida 13/11, posición 1) y Ananta (alta y pedido 08/12,
+  posición 5). Grimkeep, Baptiste y Shrek 2, las de la semana pasada, no repitieron. De las
+  pedidas entre el 08 y el 10/12 (Riders Republic, The Eminence in Shadow, Armatus, Palia,
+  Yooka-Laylee, Storyteller, Talaka, Space Chaser) todavía no aparece ninguna.
+- **Las fichas en total bajaron:** 22 impresiones contra 47. Las búsquedas por nombre de juego
+  siguen arriba cuando aparecen: Tankrat en 1, Orbitals en 6, Sombras: Negative Frames en 7,
+  Dragon Quest Monsters en 2.
+- España trae 82 impresiones (114 la anterior), México 73 (62). Por dispositivo: 177 de
+  computadora y 64 de celular.
+- Medir el 24/12 si aparecen las pedidas del 11 al 17/12 (las de The Game Awards, Terranigma,
+  Mega Man: Dual Override).
+
 ### Lectura del 10/12/2026: tres fichas nuevas aparecen en Google por primera vez
 
 CSV de Rendimiento del 10/12, últimos 7 días contra los 7 anteriores (Search Console va dos o
