@@ -58,6 +58,21 @@ un día sin pedir es cupo perdido. Lo que se mide (si salen de "sin indexar" las
 cambia por pedir otras. **Pedidas el 11/11:** las once primeras (de PS Plus a Aeruta); quedan
 Silver Palace, Dark Heresy, Hard West 2 y Hozy.
 
+## 17/12
+
+Las nuevas y las que cambiaron, por fecha de salida.
+
+- [ ] https://lanzamientos.lat/juegos/arcade-archives-2-ridge-racer-2 (nueva, sale hoy)
+- [ ] https://lanzamientos.lat/juegos/stranger-than-heaven (demo, 15/1)
+- [ ] https://lanzamientos.lat/juegos/curse-of-the-crimson-stag (suma PS5, 18/1)
+- [ ] https://lanzamientos.lat/juegos/monster-jam-mania (suma PS5, 18/2)
+- [ ] https://lanzamientos.lat/juegos/the-detectorist-guild (nueva, 25/2)
+- [ ] https://lanzamientos.lat/juegos/into-the-dead-our-darkest-days (nueva, 10/3)
+- [ ] https://lanzamientos.lat/juegos/toxic-crusaders (nueva, 1/4)
+- [ ] https://lanzamientos.lat/juegos/mega-man-dual-override (nueva, 23/4)
+- [ ] https://lanzamientos.lat/abril-2027 (suma Mega Man)
+- [ ] https://lanzamientos.lat/juegos/the-legend-of-heroes-trails-from-zero (anuncio del remake)
+
 ## 15/12
 
 Las nuevas y las que quedaron de tandas anteriores, por fecha de salida.

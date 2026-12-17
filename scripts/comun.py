@@ -211,6 +211,7 @@ TITULO_EXACTO = {
     # y salía "[I~Iii]" en la pestaña y en el posteo del día.
     "KINGDOM HEARTS COLLECTION [I~III]": "Kingdom Hearts Collection [I~III]",
     "1000XRESIST": "1000xRESIST",
+    "CAST N CHILL": "Cast n Chill",
     # "kun" es un honorífico japonés y va en minúscula; después de un guion no se
     # puede deducir, porque Yog-Sothoth sí lleva mayúscula.
     "TRUCK-KUN IS SUPPORTING ME FROM ANOTHER WORLD?!":

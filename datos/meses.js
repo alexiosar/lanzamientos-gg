@@ -59,7 +59,7 @@ const MESES_INTRO = [
   },
   {
     mes: "2027-04",
-    intro: "Abril de 2027 arranca el 2 con Spyro: A Realm Beyond, de Toys for Bob. El 7 sale EXODUS, el RPG de ciencia ficción de Archetype Entertainment, y el 8 Final Fantasy VII Revelation en PS5, Xbox y Switch 2. El 21 llega Melty Blood: Twi-Lumina, y el cierre es fuerte: el 27 sale Injustice 3 y el 29 Lords of the Fallen II."
+    intro: "Abril de 2027 arranca el 2 con Spyro: A Realm Beyond, de Toys for Bob. El 7 sale EXODUS, el RPG de ciencia ficción de Archetype Entertainment, y el 8 Final Fantasy VII Revelation en PS5, Xbox y Switch 2. El 21 llega Melty Blood: Twi-Lumina, el 23 vuelve Mega Man con Dual Override, en el que también se juega con Proto Man, y el cierre es fuerte: el 27 sale Injustice 3 y el 29 Lords of the Fallen II."
   },
   {
     mes: "2027-05",

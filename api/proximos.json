@@ -2,98 +2,13 @@
  "sitio": "LANZAMIENTOS.LAT",
  "descripcion": "Calendario de lanzamientos de videojuegos en español para PS5, PS4, Xbox, Switch y Switch 2.",
  "url": "https://lanzamientos.lat",
- "generado": "2026-12-15T15:23:02+00:00",
+ "generado": "2026-12-17T15:37:51+00:00",
  "licencia": "Uso libre citando la fuente con un enlace a lanzamientos.lat",
  "contacto": "contacto@lanzamientos.lat",
- "desde": "2026-12-15",
- "hasta": "2027-01-14",
- "total": 12,
+ "desde": "2026-12-17",
+ "hasta": "2027-01-16",
+ "total": 14,
  "juegos": [
-  {
-   "id": "sanitarium-enhanced",
-   "titulo": "SANITARIUM ENHANCED",
-   "fecha": "2026-12-15",
-   "relanzamiento": "Original de PC de 1998",
-   "plataformas": [
-    "PS5",
-    "PS4",
-    "XBOX"
-   ],
-   "genero": [
-    "AVENTURA",
-    "HORROR",
-    "POINT AND CLICK"
-   ],
-   "desarrollador": "QUBYTE INTERACTIVE",
-   "descripcion": "La versión mejorada de Sanitarium, la aventura gráfica de terror psicológico de DreamForge que en 1998 fue elegida aventura del año. Un hombre despierta desfigurado y sin memoria en un manicomio en ruinas, y escapar de la celda es apenas el comienzo: cada capítulo lo hunde en un mundo de pesadilla, de un pueblo de chicos deformes a un circo de lo grotesco, mientras arma la verdad sobre quién es. Por primera vez se juega con control, en pantalla ancha, con un modo de pistas opcional, errores viejos corregidos y una galería con material inédito del equipo original.",
-   "trailer": "https://youtube.com/embed/LZBrSuQNEBU",
-   "metacritic": null,
-   "imagen": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0402/8d4e3e2c0dd632329d473c3b471797d93c8ac5111886088e.jpg",
-   "gamepass": false,
-   "psplus": false,
-   "alta": "2026-12-07",
-   "url": "https://lanzamientos.lat/juegos/sanitarium-enhanced",
-   "noticias": [
-    {
-     "fecha": "2026-12-07",
-     "titulo": "SALE EL 15 DE DICIEMBRE",
-     "texto": "Ziggurat Interactive le puso fecha: 15 de diciembre en PS5, PS4, Xbox Series y PC. En Switch sale poco después, todavía sin día."
-    }
-   ]
-  },
-  {
-   "id": "yooka-laylee-and-the-impossible-lair-definitive-edition",
-   "titulo": "YOOKA-LAYLEE AND THE IMPOSSIBLE LAIR: DEFINITIVE EDITION",
-   "fecha": "2026-12-15",
-   "relanzamiento": "Original de 2019",
-   "plataformas": [
-    "SWITCH2"
-   ],
-   "genero": [
-    "PLATAFORMA",
-    "AVENTURA",
-    "INDIE"
-   ],
-   "desarrollador": "PLAYTONIC GAMES",
-   "descripcion": "La edición definitiva del plataformas en 2.5D de Playtonic, el estudio de ex Rare que heredó el espíritu de Donkey Kong Country. El camaleón Yooka y la murciélago Laylee tienen que entrar a la guarida imposible de Capital B, que quiere esclavizar a un reino entero de abejas con un aparato de control mental. Los niveles laterales se conectan con un mapa en 3D lleno de acertijos que los transforman, y cada abeja rescatada ayuda a sobrevivir a la guarida final.",
-   "trailer": "https://youtube.com/embed/bMUMhk3fP4g",
-   "metacritic": null,
-   "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/846870/library_600x900_2x.jpg",
-   "gamepass": false,
-   "psplus": false,
-   "alta": "2026-12-08",
-   "url": "https://lanzamientos.lat/juegos/yooka-laylee-and-the-impossible-lair-definitive-edition"
-  },
-  {
-   "id": "sunsoft-is-back-retro-game-selection-2",
-   "titulo": "SUNSOFT IS BACK! RETRO GAME SELECTION 2",
-   "fecha": "2026-12-16",
-   "relanzamiento": "Compilado de juegos de los 80",
-   "plataformas": [
-    "SWITCH"
-   ],
-   "genero": [
-    "RETRO",
-    "ARCADE",
-    "ACCION"
-   ],
-   "desarrollador": "SUNSOFT",
-   "descripcion": "La segunda colección de clásicos de Sunsoft trae cuatro juegos de los 80: Super Arabian, el primero que hizo para consolas; Ikki, la revuelta de un campesino contra los impuestos, que se puede jugar de a dos; The Mystery of Atlantis, con cien pantallas y fama de dificilísimo, y Maharaja, una aventura de rol ambientada en la India. Suma guardado, rebobinado y una galería con arte conceptual y folletos de la época.",
-   "trailer": "https://youtube.com/embed/ogLHqoFOxiA",
-   "metacritic": null,
-   "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5129770/eb8b068591fd9a57b01dcb8b5f9a9db8c5bdaef5/library_capsule_2x.jpg",
-   "gamepass": false,
-   "psplus": false,
-   "alta": "2026-12-14",
-   "url": "https://lanzamientos.lat/juegos/sunsoft-is-back-retro-game-selection-2",
-   "noticias": [
-    {
-     "fecha": "2026-12-14",
-     "titulo": "SALE EL 16 DE DICIEMBRE EN SWITCH",
-     "texto": "La eShop tiene el segundo compilado de Sunsoft para el 16 de diciembre. También sale en PS5, pero la PS Store todavía no le puso día."
-    }
-   ]
-  },
   {
    "id": "quasimorph",
    "titulo": "QUASIMORPH",
@@ -154,6 +69,30 @@
      "texto": "FarSight Studios explicó por qué hizo un juego nuevo y no una actualización del de 2026: el equipo creció a más del doble y quería cambiar demasiadas cosas, empezando por la física. Suma ligas y partidas clasificatorias en línea."
     }
    ]
+  },
+  {
+   "id": "arcade-archives-2-ridge-racer-2",
+   "titulo": "ARCADE ARCHIVES 2: RIDGE RACER 2",
+   "fecha": "2026-12-17",
+   "relanzamiento": "El original de NAMCO salió en los arcades en 1994 — esta es la reedición para consolas actuales",
+   "plataformas": [
+    "PS5",
+    "XBOX"
+   ],
+   "genero": [
+    "CARRERAS",
+    "ARCADE",
+    "RETRO"
+   ],
+   "desarrollador": "HAMSTER",
+   "descripcion": "La línea Arcade Archives 2 reedita Ridge Racer 2, la secuela de 1994 del clásico de carreras de NAMCO: los autos rinden más que en el primero y los circuitos estrenan fondos de atardecer y de noche. A los modos de siempre de la serie (original, puntaje alto y caravana) les suma uno contrarreloj, y trae ajustes de dificultad, rebobinado y rankings en línea. Sale a 16,99 dólares.",
+   "trailer": "https://youtube.com/embed/Q0umJ4DNG5I",
+   "metacritic": null,
+   "imagen": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0808/2fb5ee7bd9ccb154c687123ad28372c809e6578a61e180ff.jpg",
+   "gamepass": false,
+   "psplus": false,
+   "alta": "2026-12-17",
+   "url": "https://lanzamientos.lat/juegos/arcade-archives-2-ridge-racer-2"
   },
   {
    "id": "cast-n-chill",
@@ -372,6 +311,123 @@
      "fecha": "2026-12-15",
      "titulo": "SALE EL 14 DE ENERO",
      "texto": "Clear River Games mostró los nuevos arreglos de la música. La PS Store y la eShop lo tienen para el 14 de enero de 2027 en PS5, Switch 2 y Switch; en Xbox también sale, todavía sin día en la tienda."
+    }
+   ]
+  },
+  {
+   "id": "tankrat",
+   "titulo": "TANKRAT",
+   "fecha": "2027-01-15",
+   "plataformas": [
+    "PS5"
+   ],
+   "genero": [
+    "ACCION",
+    "AVENTURA",
+    "SUPERVIVENCIA"
+   ],
+   "desarrollador": "ALPHA CHANNEL",
+   "descripcion": "Un juego de acción en un páramo lleno de monstruos mecánicos, después de una guerra que arrasó con todo. Se controla a Whitaker, una conciencia digital metida en un dron blindado que rescata y maneja tanques de una época perdida. Lo que se desarma de los enemigos se usa para reconstruirse, con la meta de llegar a Highpoint.",
+   "trailer": "https://youtube.com/embed/RtZDfIqxbYE",
+   "metacritic": null,
+   "imagen": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/cob0ej.jpg",
+   "gamepass": false,
+   "psplus": false,
+   "alta": "2026-09-17",
+   "url": "https://lanzamientos.lat/juegos/tankrat"
+  },
+  {
+   "id": "stranger-than-heaven",
+   "titulo": "STRANGER THAN HEAVEN",
+   "fecha": "2027-01-15",
+   "plataformas": [
+    "PS5",
+    "XBOX"
+   ],
+   "genero": [
+    "ACCION",
+    "AVENTURA",
+    "RPG"
+   ],
+   "desarrollador": "RGG STUDIO",
+   "descripcion": "Lo nuevo del estudio de Yakuza: una historia de cincuenta años sobre gente que no tiene adónde ir. Arranca en San Francisco en 1915, cuando Makoto Daito, hijo de padre estadounidense y madre japonesa, se sube de polizón a un barco para viajar a la tierra de su madre, y recorre cinco épocas y cinco ciudades con combate cuerpo a cuerpo.",
+   "trailer": "https://youtube.com/embed/avpTgTNadh4",
+   "metacritic": null,
+   "imagen": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/cobu6l.jpg",
+   "gamepass": true,
+   "psplus": false,
+   "alta": "2026-09-17",
+   "url": "https://lanzamientos.lat/juegos/stranger-than-heaven",
+   "noticias": [
+    {
+     "fecha": "2026-12-17",
+     "titulo": "YA HAY DEMO EN PS5 Y XBOX",
+     "texto": "Desde hoy se puede descargar en PS5 y Xbox Series la \"Prologue Demo\", una demo gratuita con el prólogo del juego. El juego completo sale el 15 de enero de 2027."
+    },
+    {
+     "fecha": "2026-10-02",
+     "titulo": "GAMEPLAY DE OSAKA EN 1943",
+     "texto": "SEGA mostró la tercera de las cinco épocas del juego: el barrio de Minami, en Osaka, en plena guerra, entre teatros, escasez, callejones oscuros y el bajo mundo. El combate deja usar cada mano casi por separado, para bloquear con una y contraatacar con la otra, y Makoto, que tiene talento musical, junta sonidos del ambiente para componer canciones. Sale el 15 de enero de 2027 y entra a Game Pass ese mismo día."
+    }
+   ]
+  },
+  {
+   "id": "ananta",
+   "titulo": "ANANTA",
+   "fecha": "2027-01-15",
+   "plataformas": [
+    "PS5"
+   ],
+   "genero": [
+    "RPG",
+    "ACCION",
+    "MUNDO ABIERTO",
+    "ANIME"
+   ],
+   "desarrollador": "NAKED RAIN STUDIO",
+   "descripcion": "Un RPG de acción gratuito de mundo abierto en una ciudad moderna. Se llega a Ciudad Nova como capitán de una agencia que se ocupa de fenómenos sobrenaturales y que está por cerrar, y para salvarla hay un arma secreta: las redes sociales. Después de hacerse viral, se juntan fans y se arma un equipo de personajes con habilidades e historias propias, que se van alternando en las misiones. Hay dos ciudades: Nova, donde se escapan inodoros y los autos se vuelven locos, y Chongxiao, inspirada en Shanghái y Hangzhou, donde se aprenden estilos de kung fu de maestros escondidos. Entre misión y misión se puede tunear un auto, ir a arcades, cafés de gatos y conciertos.",
+   "trailer": "https://youtube.com/embed/p5qLy5r5fY8",
+   "metacritic": null,
+   "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4814120/f610b5bd66222fc1bfad97a46a3f03933d35c382/library_capsule_2x.jpg",
+   "gamepass": false,
+   "psplus": false,
+   "alta": "2026-12-08",
+   "url": "https://lanzamientos.lat/juegos/ananta",
+   "noticias": [
+    {
+     "fecha": "2026-12-07",
+     "titulo": "SALE EL 15 DE ENERO EN PS5 Y ES GRATIS",
+     "texto": "Naked Rain Studio y NetEase confirmaron el 15 de enero de 2027 para PS5, con un tráiler de jugabilidad que presenta a Zhaozhao, la protagonista, y el combate de artes marciales. Es gratuito, y ya se puede reservar un paquete de recompensas de 9,99 dólares."
+    }
+   ]
+  },
+  {
+   "id": "titan-quest-ii",
+   "titulo": "TITAN QUEST II",
+   "fecha": "2027-01-15",
+   "relanzamiento": "En acceso anticipado en PC desde agosto de 2025",
+   "plataformas": [
+    "PS5",
+    "XBOX"
+   ],
+   "genero": [
+    "ACCION",
+    "RPG"
+   ],
+   "desarrollador": "GRIMLORE GAMES",
+   "descripcion": "La secuela del clásico de rol y acción de 2006, de los creadores de SpellForce 3. Se vuelve a una Grecia antigua mitológica para frenar a Némesis, la diosa de la venganza, que corrompe los hilos del destino y condena a sus enemigos al castigo eterno. Se pelea junto a los dioses contra monstruos legendarios, desde playas y templos hasta ruinas habitadas por las sombras de los muertos y el reino de las Moiras.",
+   "trailer": "https://youtube.com/embed/Qp_vD4Xza8A",
+   "metacritic": null,
+   "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1154030/library_600x900_2x.jpg",
+   "gamepass": false,
+   "psplus": false,
+   "alta": "2026-12-10",
+   "url": "https://lanzamientos.lat/juegos/titan-quest-ii",
+   "noticias": [
+    {
+     "fecha": "2026-12-10",
+     "titulo": "SALE EL 15 DE ENERO EN PS5 Y XBOX",
+     "texto": "La PS Store y Xbox ya lo tienen en preventa para el 15 de enero de 2027. En PC sigue en acceso anticipado desde agosto de 2025."
     }
    ]
   }
