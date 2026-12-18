@@ -58,6 +58,21 @@ un día sin pedir es cupo perdido. Lo que se mide (si salen de "sin indexar" las
 cambia por pedir otras. **Pedidas el 11/11:** las once primeras (de PS Plus a Aeruta); quedan
 Silver Palace, Dark Heresy, Hard West 2 y Hozy.
 
+## 18/12
+
+Viernes: las nuevas primero, después las que tuvieron novedades y las que nunca se pidieron.
+
+- [ ] https://lanzamientos.lat/juegos/warhounds (nueva, 23/12)
+- [ ] https://lanzamientos.lat/juegos/die-in-the-dungeon (nueva, 24/12)
+- [ ] https://lanzamientos.lat/juegos/everholm (nueva, 7/1)
+- [ ] https://lanzamientos.lat/juegos/ever-after-again-a-stories-adventure (nueva, 28/1)
+- [ ] https://lanzamientos.lat/juegos/metro-2039 (4/2, nunca pedida)
+- [ ] https://lanzamientos.lat/juegos/007-first-light (anuncio de la secuela)
+- [ ] https://lanzamientos.lat/juegos/ace-combat-8-wings-of-theve (demo gratis)
+- [ ] https://lanzamientos.lat/juegos/exodus (7/4, nunca pedida)
+- [ ] https://lanzamientos.lat/juegos/the-apothecary-diaries-the-false-imperial-brother (18/3, nunca pedida)
+- [ ] https://lanzamientos.lat/juegos/grave-seasons (9/3, nunca pedida)
+
 ## 17/12
 
 Las nuevas y las que cambiaron, por fecha de salida.

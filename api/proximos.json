@@ -2,98 +2,13 @@
  "sitio": "LANZAMIENTOS.LAT",
  "descripcion": "Calendario de lanzamientos de videojuegos en español para PS5, PS4, Xbox, Switch y Switch 2.",
  "url": "https://lanzamientos.lat",
- "generado": "2026-12-17T15:37:51+00:00",
+ "generado": "2026-12-18T16:18:55+00:00",
  "licencia": "Uso libre citando la fuente con un enlace a lanzamientos.lat",
  "contacto": "contacto@lanzamientos.lat",
- "desde": "2026-12-17",
- "hasta": "2027-01-16",
+ "desde": "2026-12-18",
+ "hasta": "2027-01-17",
  "total": 14,
  "juegos": [
-  {
-   "id": "quasimorph",
-   "titulo": "QUASIMORPH",
-   "fecha": "2026-12-17",
-   "relanzamiento": "En PC desde julio de 2026, y antes en acceso anticipado desde 2023",
-   "plataformas": [
-    "XBOX"
-   ],
-   "genero": [
-    "ESTRATEGIA",
-    "RPG",
-    "ROGUELIKE",
-    "INDIE"
-   ],
-   "desarrollador": "MAGNUM SCRIPTUM",
-   "descripcion": "Un roguelike táctico por turnos que mezcla cyberpunk y horror corporal. Se dirige una compañía militar privada que acepta contratos de corporaciones en bases planetarias, laboratorios secretos y naves destruidas. Lo que se saca de cada misión queda; si el mercenario muere se pierde todo lo que llevaba encima, y se imprime un clon para volver a intentarlo.",
-   "trailer": "https://youtube.com/embed/QBqlevHov1I",
-   "metacritic": null,
-   "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2059170/library_600x900_2x.jpg",
-   "gamepass": false,
-   "psplus": false,
-   "alta": "2026-12-10",
-   "url": "https://lanzamientos.lat/juegos/quasimorph",
-   "noticias": [
-    {
-     "fecha": "2026-12-10",
-     "titulo": "LLEGA A XBOX EL 17 DE DICIEMBRE",
-     "texto": "La tienda de Xbox lo tiene para el 17 de diciembre. La PS Store ya lo lista, todavía sin fecha."
-    }
-   ]
-  },
-  {
-   "id": "pba-pro-bowling-2027",
-   "titulo": "PBA PRO BOWLING 2027",
-   "fecha": "2026-12-17",
-   "plataformas": [
-    "PS5",
-    "XBOX"
-   ],
-   "genero": [
-    "DEPORTES",
-    "SIMULACION",
-    "MULTIJUGADOR"
-   ],
-   "desarrollador": "FARSIGHT STUDIOS",
-   "descripcion": "El juego oficial de la liga profesional de bowling de Estados Unidos. La física de bolas y pinos se hizo de nuevo: cada bola se comporta según su núcleo y su cobertura, y el aceite de la pista se corre con los tiros, así que lo que funcionó al principio puede no servir al final. Se elige entre cuatro estilos de lanzamiento, se suman ventajas para el jugador y se compite en el modo PBA Tour, en ligas o en partidas clasificatorias en línea.",
-   "trailer": "https://youtube.com/embed/Fkvrie168pI",
-   "metacritic": null,
-   "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4522670/4259f638e446d860051d38271d705145f94d998c/library_capsule_2x.jpg",
-   "gamepass": false,
-   "psplus": false,
-   "alta": "2026-12-14",
-   "url": "https://lanzamientos.lat/juegos/pba-pro-bowling-2027",
-   "noticias": [
-    {
-     "fecha": "2026-12-14",
-     "titulo": "SALE EL 17 DE DICIEMBRE",
-     "texto": "FarSight Studios explicó por qué hizo un juego nuevo y no una actualización del de 2026: el equipo creció a más del doble y quería cambiar demasiadas cosas, empezando por la física. Suma ligas y partidas clasificatorias en línea."
-    }
-   ]
-  },
-  {
-   "id": "arcade-archives-2-ridge-racer-2",
-   "titulo": "ARCADE ARCHIVES 2: RIDGE RACER 2",
-   "fecha": "2026-12-17",
-   "relanzamiento": "El original de NAMCO salió en los arcades en 1994 — esta es la reedición para consolas actuales",
-   "plataformas": [
-    "PS5",
-    "XBOX"
-   ],
-   "genero": [
-    "CARRERAS",
-    "ARCADE",
-    "RETRO"
-   ],
-   "desarrollador": "HAMSTER",
-   "descripcion": "La línea Arcade Archives 2 reedita Ridge Racer 2, la secuela de 1994 del clásico de carreras de NAMCO: los autos rinden más que en el primero y los circuitos estrenan fondos de atardecer y de noche. A los modos de siempre de la serie (original, puntaje alto y caravana) les suma uno contrarreloj, y trae ajustes de dificultad, rebobinado y rankings en línea. Sale a 16,99 dólares.",
-   "trailer": "https://youtube.com/embed/Q0umJ4DNG5I",
-   "metacritic": null,
-   "imagen": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0808/2fb5ee7bd9ccb154c687123ad28372c809e6578a61e180ff.jpg",
-   "gamepass": false,
-   "psplus": false,
-   "alta": "2026-12-17",
-   "url": "https://lanzamientos.lat/juegos/arcade-archives-2-ridge-racer-2"
-  },
   {
    "id": "cast-n-chill",
    "titulo": "CAST N CHILL",
@@ -130,6 +45,53 @@
      "texto": "La tienda de Xbox lo tiene para el 21 de diciembre. La PS Store ya lo lista, todavía sin fecha."
     }
    ]
+  },
+  {
+   "id": "warhounds",
+   "titulo": "WARHOUNDS",
+   "fecha": "2026-12-23",
+   "relanzamiento": "En PC desde agosto de 2026",
+   "plataformas": [
+    "XBOX"
+   ],
+   "genero": [
+    "ESTRATEGIA",
+    "POR TURNOS",
+    "RPG"
+   ],
+   "desarrollador": "THE FIRST STUDIOS",
+   "descripcion": "Táctica por turnos en la línea de XCOM y Jagged Alliance, con un grupo de mercenarios salido de una película de acción de las de antes. La campaña transcurre en una África de un futuro alternativo: hay coberturas que se destruyen, alturas que conviene ganar y clases como francotirador, granadero o ametrallador. Entre misiones se maneja la base, con reclutas, equipo, finanzas y heridos, y las facciones con las que uno se alía definen qué misiones aparecen.",
+   "trailer": "https://youtube.com/embed/-mUq1b8jNNs",
+   "metacritic": null,
+   "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3929470/5932af9f5a1bcd83eea5a55bb7d2b03a830ae5d3/library_capsule_2x.jpg",
+   "gamepass": false,
+   "psplus": false,
+   "alta": "2026-12-18",
+   "url": "https://lanzamientos.lat/juegos/warhounds"
+  },
+  {
+   "id": "die-in-the-dungeon",
+   "titulo": "DIE IN THE DUNGEON",
+   "fecha": "2026-12-24",
+   "relanzamiento": "En PC desde mayo de 2026 y en Switch desde septiembre de 2026",
+   "plataformas": [
+    "XBOX"
+   ],
+   "genero": [
+    "ROGUELIKE",
+    "ESTRATEGIA",
+    "POR TURNOS",
+    "INDIE"
+   ],
+   "desarrollador": "ATICO",
+   "descripcion": "Un roguelike por turnos en el que el mazo no es de cartas, sino de dados. Se elige una de cuatro ranas guerreras, cada una con sus dados iniciales y su manera de pelear, y en cada combate hay que acomodarlos en el tablero para que se potencien entre ellos. Los dados se arman cara por cara, y en el camino se juntan reliquias y pociones: hay 142 reliquias, 31 dados y 36 pociones.",
+   "trailer": "https://youtube.com/embed/pRB9g9whpFU",
+   "metacritic": null,
+   "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2026820/af8c837d69b916151962087c1db26b3d1f325f17/library_capsule_2x.jpg",
+   "gamepass": false,
+   "psplus": false,
+   "alta": "2026-12-18",
+   "url": "https://lanzamientos.lat/juegos/die-in-the-dungeon"
   },
   {
    "id": "power-racing-bundle-4",
@@ -188,6 +150,32 @@
      "texto": "La PS Store y la eShop lo tienen para el 7 de enero de 2027 en PS5 y Switch 2. También sale en Xbox Series, que todavía no tiene día."
     }
    ]
+  },
+  {
+   "id": "everholm",
+   "titulo": "EVERHOLM",
+   "fecha": "2027-01-07",
+   "relanzamiento": "En PC desde noviembre de 2024",
+   "plataformas": [
+    "PS5",
+    "XBOX",
+    "SWITCH"
+   ],
+   "genero": [
+    "SIMULACION",
+    "RPG",
+    "RELAX",
+    "INDIE"
+   ],
+   "desarrollador": "CHONKY LOAF",
+   "descripcion": "Un juego de granja y vida de pueblo con un misterio de fondo. Lilly busca a su hermana desaparecida cuando un portal la lleva a Everholm, una isla donde todos parecen conocerla y donde empieza a perder la memoria. Se cultiva, se crían animales, se pesca y se cocina, con magia para hacer crecer las plantas y una escoba para volar de una punta a la otra. Debajo de la isla está el Inframundo, una red de cavernas que cambia en cada visita, con monstruos y materiales raros.",
+   "trailer": "https://youtube.com/embed/QN0uZtGfvjE",
+   "metacritic": null,
+   "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2312520/f0ecc458f48a7769f0d7195138e152fc95b16d55/library_capsule_2x.jpg",
+   "gamepass": false,
+   "psplus": false,
+   "alta": "2026-12-18",
+   "url": "https://lanzamientos.lat/juegos/everholm"
   },
   {
    "id": "danganronpa-2x2",
@@ -362,7 +350,7 @@
     {
      "fecha": "2026-12-17",
      "titulo": "YA HAY DEMO EN PS5 Y XBOX",
-     "texto": "Desde hoy se puede descargar en PS5 y Xbox Series la \"Prologue Demo\", una demo gratuita con el prólogo del juego. El juego completo sale el 15 de enero de 2027."
+     "texto": "Ya se puede descargar en PS5 y Xbox Series una demo gratuita con el prólogo, que transcurre en la ciudad de Kokura en 1915. La partida guardada se puede seguir en el juego completo, y hacerlo desbloquea un arma exclusiva, el Bamboo Bokuto. El juego sale el 15 de enero de 2027."
     },
     {
      "fecha": "2026-10-02",

@@ -55,6 +55,15 @@
 
 const NOTICIAS = [
   {
+    id: "ps-blog-juego-del-ano-2026",
+    fecha: "2026-12-18",
+    categoria: "EVENTOS",
+    titulo: "GTA VI ARRASA EN LOS PREMIOS DEL PLAYSTATION BLOG",
+    texto: "Los lectores del PlayStation Blog votaron lo mejor de 2026 y Grand Theft Auto VI ganó nueve de las diecinueve categorías, entre ellas mejor juego de PS5, historia, dirección de arte, banda sonora y personaje nuevo, por Lucia Caminos. Rockstar, además, quedó como estudio del año. En juego de PS5 lo siguieron Resident Evil Requiem, Control Resonant y Ace Combat 8. Call of Duty: Modern Warfare 4 ganó en multijugador, Hades II en independiente y The Witcher 3: Wild Hunt — Remastered en relanzamiento. Lo más esperado de 2027 en adelante es The Witcher 4, seguido por God of War Laufey, Resident Evil Veronica y Final Fantasy VII Revelation.",
+    fuente: "https://blog.playstation.com/2026/12/18/ps-blog-game-of-the-year-2026-the-winners/",
+    juegos: ["grand-theft-auto-vi", "control-resonant", "ace-combat-8-wings-of-theve", "call-of-duty-modern-warfare-4", "god-of-war-laufey", "resident-evil-veronica", "final-fantasy-vii-revelation"]
+  },
+  {
     id: "the-game-awards-2026-ganadores",
     fecha: "2026-12-10",
     categoria: "EVENTOS",
