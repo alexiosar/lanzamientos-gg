@@ -55,6 +55,15 @@
 
 const NOTICIAS = [
   {
+    id: "stalker-2-mods-ps5",
+    fecha: "2026-12-21",
+    categoria: "ANUNCIOS",
+    titulo: "S.T.A.L.K.E.R. 2 YA TIENE MODS EN PS5",
+    texto: "GSC Game World abrió los mods de S.T.A.L.K.E.R. 2: Heart of Chornobyl en PS5. Se buscan y se instalan desde el menú del propio juego, con un solo botón, y ya están los más populares.\n\nHay de todo tipo: balística más dura para que cada tiroteo cueste, catorce climas distintos, mutantes peores cuando cae la noche, misiones secundarias para elegir y cambios chicos, como poder cargar más peso. El estudio dice que van a seguir sumando.",
+    fuente: "https://blog.playstation.com/2026/12/21/s-t-a-l-k-e-r-2-mods-arrive-on-ps5-ready-to-install-today/",
+    imagen: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1643320/library_600x900_2x.jpg"
+  },
+  {
     id: "ps-blog-juego-del-ano-2026",
     fecha: "2026-12-18",
     categoria: "EVENTOS",
@@ -68,9 +77,9 @@ const NOTICIAS = [
     fecha: "2026-12-10",
     categoria: "EVENTOS",
     titulo: "THE GAME AWARDS 2026: GTA VI ES EL JUEGO DEL AÑO, Y TODO LO QUE SE ANUNCIÓ",
-    texto: "Grand Theft Auto VI ganó ocho de sus nueve nominaciones, incluidas Juego del Año, mejor dirección y mejor actuación, para Manni L. Perez como Lucía. La única que se le escapó fue dirección de arte, que se llevó The Legend of Zelda: Ocarina of Time. También ganaron Phantom Blade Zero (acción), The Blood of Dawnwalker (RPG), Marvel Tōkon (peleas), Star Wars: Galactic Racer (carreras), Orbitals (debut indie) y Big Walk, con dos premios.\n\nEntre los anuncios, Injustice 3 sale el 27 de abril, Back 4 Blood 2 el 27 de mayo y Armored Core Prisoner's Vigil y Judas en 2027. The Simpsons: Hit & Run vuelve en el verano boreal, y Spyro: A Realm Beyond y Lords of the Fallen II ya tienen día: 2 y 29 de abril.",
+    texto: "Grand Theft Auto VI ganó ocho de sus nueve nominaciones, incluidas Juego del Año, mejor dirección y mejor actuación, para Manni L. Perez como Lucía. La única que se le escapó fue dirección de arte, que se llevó The Legend of Zelda: Ocarina of Time. También ganaron Phantom Blade Zero (acción), The Blood of Dawnwalker (RPG), Marvel Tōkon (peleas), Star Wars: Galactic Racer (carreras), Orbitals (debut indie) y Big Walk, con dos premios.\n\nEntre los anuncios, The Duskbloods, lo nuevo de FromSoftware para Switch 2, sale el 18 de marzo, Clutch el 8 de marzo, Injustice 3 el 27 de abril, Back 4 Blood 2 el 27 de mayo y Armored Core Prisoner's Vigil y Judas en 2027. The Simpsons: Hit & Run vuelve en el verano boreal, y Spyro: A Realm Beyond y Lords of the Fallen II ya tienen día: 2 y 29 de abril.",
     fuente: "https://blog.playstation.com/2026/12/10/the-game-awards-2026-highlights-27-games-coming-to-playstation/",
-    juegos: ["grand-theft-auto-vi", "injustice-3", "back-4-blood-2", "armored-core-prisoners-vigil", "judas", "the-simpsons-hit-and-run", "spyro-a-realm-beyond", "lords-of-the-fallen-ii", "the-legend-of-zelda-ocarina-of-time-switch-2", "phantom-blade-zero", "the-blood-of-dawnwalker", "marvel-tokon-fighting-souls", "star-wars-galactic-racer", "orbitals", "big-walk"]
+    juegos: ["grand-theft-auto-vi", "the-duskbloods", "clutch", "injustice-3", "back-4-blood-2", "armored-core-prisoners-vigil", "judas", "the-simpsons-hit-and-run", "spyro-a-realm-beyond", "lords-of-the-fallen-ii", "the-legend-of-zelda-ocarina-of-time-switch-2", "phantom-blade-zero", "the-blood-of-dawnwalker", "marvel-tokon-fighting-souls", "star-wars-galactic-racer", "orbitals", "big-walk"]
   },
   {
     id: "ps-plus-catalogo-diciembre-2026",

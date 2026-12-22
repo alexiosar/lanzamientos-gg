@@ -2,50 +2,13 @@
  "sitio": "LANZAMIENTOS.LAT",
  "descripcion": "Calendario de lanzamientos de videojuegos en español para PS5, PS4, Xbox, Switch y Switch 2.",
  "url": "https://lanzamientos.lat",
- "generado": "2026-12-18T16:18:55+00:00",
+ "generado": "2026-12-22T13:37:00+00:00",
  "licencia": "Uso libre citando la fuente con un enlace a lanzamientos.lat",
  "contacto": "contacto@lanzamientos.lat",
- "desde": "2026-12-18",
- "hasta": "2027-01-17",
- "total": 14,
+ "desde": "2026-12-22",
+ "hasta": "2027-01-21",
+ "total": 29,
  "juegos": [
-  {
-   "id": "cast-n-chill",
-   "titulo": "CAST N CHILL",
-   "fecha": "2026-12-21",
-   "relanzamiento": "En PC desde junio de 2025 y en Switch y Switch 2 desde diciembre de 2025",
-   "plataformas": [
-    "PS5",
-    "XBOX"
-   ],
-   "genero": [
-    "CASUAL",
-    "SIMULACION",
-    "RELAX",
-    "INDIE"
-   ],
-   "desarrollador": "WOMBAT BRAWLER",
-   "descripcion": "Un juego de pesca tranquilo, en pixel art: se recorren lagos, ríos y el mar en compañía de un perro, se vende lo que se pesca y se mejoran cañas y reeles para ir por especies raras y legendarias. Tiene dieciséis lugares de pesca, cada uno con sus propios peces.",
-   "trailer": "https://youtube.com/embed/qclhXTnqWVw",
-   "metacritic": null,
-   "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3483740/library_600x900_2x.jpg",
-   "gamepass": false,
-   "psplus": false,
-   "alta": "2026-12-10",
-   "url": "https://lanzamientos.lat/juegos/cast-n-chill",
-   "noticias": [
-    {
-     "fecha": "2026-12-15",
-     "titulo": "TAMBIÉN LLEGA A PS5 EL 21 DE DICIEMBRE",
-     "texto": "Wombat Brawler confirmó en el PlayStation Blog que el juego de pesca sale el 21 de diciembre también en PS5, el mismo día que en Xbox. Se pesca en lagos y ríos de Canadá y Alaska, se venden las piezas para comprar mejor equipo y, juntando plata, se puede comprar y arreglar una cabaña propia."
-    },
-    {
-     "fecha": "2026-12-10",
-     "titulo": "LLEGA A XBOX EL 21 DE DICIEMBRE",
-     "texto": "La tienda de Xbox lo tiene para el 21 de diciembre. La PS Store ya lo lista, todavía sin fecha."
-    }
-   ]
-  },
   {
    "id": "warhounds",
    "titulo": "WARHOUNDS",
@@ -178,12 +141,39 @@
    "url": "https://lanzamientos.lat/juegos/everholm"
   },
   {
+   "id": "lucky-luke-the-lonesome-cowboy-collection",
+   "titulo": "LUCKY LUKE: THE LONESOME COWBOY COLLECTION",
+   "fecha": "2027-01-13",
+   "relanzamiento": "Los juegos originales son de 1997 a 2001",
+   "plataformas": [
+    "PS5",
+    "PS4",
+    "XBOX"
+   ],
+   "genero": [
+    "RETRO",
+    "PLATAFORMA",
+    "ACCION"
+   ],
+   "desarrollador": "GRAPHITE LAB",
+   "descripcion": "Seis juegos de Lucky Luke, el vaquero que dispara más rápido que su sombra, reunidos por Atari. Van de 1997 a 2001 e incluyen los de las consolas de 16 y 32 bits y los de las portátiles, como Desperado Train, Western Fever y Wanted!. Aparte trae la Frontera, un modo en primera persona con minijuegos de puntería, carteles de Se busca y objetos para coleccionar, que va desbloqueando material sobre los juegos y la historieta.",
+   "trailer": "https://youtube.com/embed/b2ARsVTaxmA",
+   "metacritic": null,
+   "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4934830/1a469717776a74195e874d72bfe1c9f7b1c8ac02/library_capsule_2x.jpg",
+   "gamepass": false,
+   "psplus": false,
+   "alta": "2026-12-22",
+   "url": "https://lanzamientos.lat/juegos/lucky-luke-the-lonesome-cowboy-collection"
+  },
+  {
    "id": "danganronpa-2x2",
    "titulo": "DANGANRONPA 2X2",
    "fecha": "2027-01-14",
    "plataformas": [
     "PS5",
-    "XBOX"
+    "XBOX",
+    "SWITCH2",
+    "SWITCH"
    ],
    "genero": [
     "NOVELA VISUAL",
@@ -201,6 +191,11 @@
    "alta": "2026-09-09",
    "url": "https://lanzamientos.lat/juegos/danganronpa-2x2",
    "noticias": [
+    {
+     "fecha": "2026-12-22",
+     "titulo": "TAMBIÉN EN SWITCH Y SWITCH 2 EL 14 DE ENERO",
+     "texto": "La eShop ya tiene las dos versiones, la de Switch y la de Switch 2, para el mismo día que PS5 y Xbox."
+    },
     {
      "fecha": "2026-12-10",
      "titulo": "LLEGA TAMBIÉN A XBOX",
@@ -301,6 +296,53 @@
      "texto": "Clear River Games mostró los nuevos arreglos de la música. La PS Store y la eShop lo tienen para el 14 de enero de 2027 en PS5, Switch 2 y Switch; en Xbox también sale, todavía sin día en la tienda."
     }
    ]
+  },
+  {
+   "id": "starvaders",
+   "titulo": "STARVADERS",
+   "fecha": "2027-01-14",
+   "relanzamiento": "En PC desde abril de 2025",
+   "plataformas": [
+    "SWITCH"
+   ],
+   "genero": [
+    "CARTAS",
+    "ROGUELIKE",
+    "ESTRATEGIA",
+    "INDIE"
+   ],
+   "desarrollador": "PENGONAUTS",
+   "descripcion": "Un roguelike que mezcla mazo de cartas y táctica en una cuadrícula, con la forma de un Space Invaders por turnos. Los invasores bajan fila por fila y hay que frenarlos con un meca que se maneja a fuerza de cartas. Hay tres mecas, uno que dispara, uno que pelea cuerpo a cuerpo y otro que hace hechizos e invoca, y cada uno tiene varios pilotos con habilidades propias. Si la jugada sale mal, unas fichas permiten volver el tiempo atrás.",
+   "trailer": "https://youtube.com/embed/hd_wWZvVCNI",
+   "metacritic": null,
+   "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2097570/library_600x900_2x.jpg",
+   "gamepass": false,
+   "psplus": false,
+   "alta": "2026-12-22",
+   "url": "https://lanzamientos.lat/juegos/starvaders"
+  },
+  {
+   "id": "sovereign-tower",
+   "titulo": "SOVEREIGN TOWER",
+   "fecha": "2027-01-14",
+   "relanzamiento": "En PC desde agosto de 2026",
+   "plataformas": [
+    "SWITCH"
+   ],
+   "genero": [
+    "RPG",
+    "SIMULACION",
+    "INDIE"
+   ],
+   "desarrollador": "WILD WITS GAMES",
+   "descripcion": "Un RPG de gestión en el que se gobierna desde una torre mágica y con una Mesa Redonda. A la mañana se atiende a los súbditos, con problemas que van de la jardinería a los exorcismos, y después se mandan caballeros a las misiones, cada uno con su ego y sus mañas. Las decisiones cambian la relación con mercaderes, místicos, eruditos, nobles y pueblo, y cuando algo sale mal se puede volver el tiempo atrás y probar otro destino.",
+   "trailer": "https://youtube.com/embed/LSl8rr5HW6s",
+   "metacritic": null,
+   "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4113940/7a0f402ecc3f2af5e1be623d6b0be4eaced604a9/library_capsule_2x.jpg",
+   "gamepass": false,
+   "psplus": false,
+   "alta": "2026-12-22",
+   "url": "https://lanzamientos.lat/juegos/sovereign-tower"
   },
   {
    "id": "tankrat",
@@ -416,6 +458,421 @@
      "fecha": "2026-12-10",
      "titulo": "SALE EL 15 DE ENERO EN PS5 Y XBOX",
      "texto": "La PS Store y Xbox ya lo tienen en preventa para el 15 de enero de 2027. En PC sigue en acceso anticipado desde agosto de 2025."
+    }
+   ]
+  },
+  {
+   "id": "curse-of-the-crimson-stag",
+   "titulo": "CURSE OF THE CRIMSON STAG",
+   "fecha": "2027-01-18",
+   "plataformas": [
+    "PS5",
+    "XBOX"
+   ],
+   "genero": [
+    "AVENTURA",
+    "HORROR",
+    "INDIE"
+   ],
+   "desarrollador": "ONE-O-ONE GAMES",
+   "descripcion": "Un thriller de misterio narrativo publicado por Daedalic. Brit, una adolescente harta de su pueblo, se suma al rodaje de un documental sobre el Whiteroot Hotel, un hotel de lujo abandonado en el noroeste de Estados Unidos. La leyenda local culpa a un espíritu vengativo, el Ciervo Carmesí, y el juego se mueve entre lo sobrenatural y una tragedia del pasado.",
+   "trailer": "https://youtube.com/embed/Gbfb7gtdX0s",
+   "metacritic": null,
+   "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4669670/93c5de0d8bf23ddd8f52ab82e4a2e8e5a6aee177/library_capsule_2x.jpg",
+   "gamepass": false,
+   "psplus": false,
+   "alta": "2026-12-10",
+   "url": "https://lanzamientos.lat/juegos/curse-of-the-crimson-stag",
+   "noticias": [
+    {
+     "fecha": "2026-12-17",
+     "titulo": "TAMBIÉN SALE EL 18 DE ENERO EN PS5",
+     "texto": "La PS Store ya lo tiene en preventa para el 18 de enero de 2027, el mismo día que en Xbox. La versión de Switch todavía no tiene día."
+    },
+    {
+     "fecha": "2026-12-10",
+     "titulo": "SALE EL 18 DE ENERO EN XBOX",
+     "texto": "La tienda de Xbox lo tiene para el 18 de enero de 2027. Está anunciado también para PS5 y Switch, que todavía no tienen día."
+    }
+   ]
+  },
+  {
+   "id": "nitro-kid",
+   "titulo": "NITRO KID",
+   "fecha": "2027-01-19",
+   "relanzamiento": "En PC desde octubre de 2022",
+   "duracion": "≈ 6,8 h (historia) · 53 h (completo)",
+   "plataformas": [
+    "PS5",
+    "XBOX",
+    "SWITCH"
+   ],
+   "genero": [
+    "ROGUELIKE",
+    "CARTAS",
+    "ESTRATEGIA",
+    "INDIE"
+   ],
+   "desarrollador": "WILDBOY STUDIOS",
+   "descripcion": "Un roguelike de construcción de mazos con toda la estética synthwave de los 80. Se elige un agente, se arma el mazo y se sube piso por piso la torre de INFINITY a fuerza de combos de cartas, con artes marciales y más de 30 temas synthwave compuestos para el juego.",
+   "trailer": "https://youtube.com/embed/zTII1_QSFgM",
+   "metacritic": null,
+   "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1709050/library_600x900_2x.jpg",
+   "gamepass": false,
+   "psplus": false,
+   "alta": "2026-12-08",
+   "url": "https://lanzamientos.lat/juegos/nitro-kid",
+   "noticias": [
+    {
+     "fecha": "2026-12-14",
+     "titulo": "EN SWITCH TAMBIÉN SALE EL 19 DE ENERO",
+     "texto": "La eShop ya lo lista para el 19 de enero de 2027, el mismo día que en PS5 y Xbox."
+    },
+    {
+     "fecha": "2026-12-07",
+     "titulo": "LLEGA A CONSOLAS EL 19 DE ENERO",
+     "texto": "tinyBuild confirmó la versión de consolas para el 19 de enero de 2027. Sale en PS5 y Xbox Series, y también en Switch, que todavía no figura en la eShop."
+    }
+   ]
+  },
+  {
+   "id": "storyteller-special-edition",
+   "titulo": "STORYTELLER: SPECIAL EDITION",
+   "fecha": "2027-01-20",
+   "relanzamiento": "Original de 2023",
+   "plataformas": [
+    "PS5"
+   ],
+   "genero": [
+    "PUZZLE",
+    "INDIE"
+   ],
+   "desarrollador": "DANIEL BENMERGUI",
+   "descripcion": "La edición especial del juego de acertijos del argentino Daniel Benmergui, premiado en el Independent Games Festival. Cada página pide armar una historia con un título dado —que alguien muera de amor, que una boda termine en tragedia— y para lograrlo se ubican escenas y personajes en las viñetas de un libro ilustrado: los personajes reaccionan a lo que pasa y la trama se va escribiendo sola. La edición especial suma historias nuevas.",
+   "trailer": "https://youtube.com/embed/TYyjIu6wuEw",
+   "metacritic": null,
+   "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1624540/library_600x900_2x.jpg",
+   "gamepass": false,
+   "psplus": false,
+   "alta": "2026-12-09",
+   "url": "https://lanzamientos.lat/juegos/storyteller-special-edition",
+   "noticias": [
+    {
+     "fecha": "2026-12-08",
+     "titulo": "LLEGA A CONSOLAS EL 20 DE ENERO",
+     "texto": "Annapurna Interactive anunció la edición especial para PS5, Xbox Series y Switch 2 el 20 de enero de 2027. La PS Store ya tiene la fecha; Xbox la lista sin día y en la eShop todavía no figura."
+    }
+   ]
+  },
+  {
+   "id": "whirlight-no-time-to-trip",
+   "titulo": "WHIRLIGHT - NO TIME TO TRIP",
+   "fecha": "2027-01-21",
+   "plataformas": [
+    "SWITCH",
+    "PS5",
+    "XBOX"
+   ],
+   "genero": [
+    "AVENTURA",
+    "CASUAL",
+    "INDIE"
+   ],
+   "desarrollador": "IMAGINARYLAB",
+   "descripcion": "Una aventura gráfica point and click en Verice Bay, protagonizada por Margaret, una artista, y Hector, un inventor. Un invento suyo los lleva a los límites del espacio y del tiempo para evitar un desastre.",
+   "trailer": "https://youtube.com/embed/_dekbtZxs9w",
+   "metacritic": null,
+   "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2706980/library_600x900.jpg",
+   "gamepass": false,
+   "psplus": false,
+   "alta": "2026-08-10",
+   "url": "https://lanzamientos.lat/juegos/whirlight-no-time-to-trip",
+   "noticias": [
+    {
+     "fecha": "2026-11-06",
+     "titulo": "EN AMÉRICA SE VA AL 21 DE ENERO DE 2027",
+     "texto": "La eShop de América, la que se usa en Latinoamérica, pasó la versión de Switch al 21 de enero de 2027. La europea todavía muestra el 12 de noviembre, la tienda de Xbox lo lista sin día y la PS Store no tiene fecha."
+    },
+    {
+     "fecha": "2026-10-15",
+     "titulo": "LAS VERSIONES DE CONSOLA SALEN EL 12 DE NOVIEMBRE",
+     "texto": "La eShop ya tiene la versión de Switch para el 12 de noviembre. La tienda de Xbox lo lista sin día y la PS Store todavía no lo tiene."
+    },
+    {
+     "fecha": "2026-09-24",
+     "titulo": "NO SALIÓ EN EL TERCER TRIMESTRE",
+     "texto": "En PC está desde mayo, pero las versiones de consola no llegaron en el tercer trimestre. La tienda de Xbox lo lista sin día."
+    }
+   ]
+  },
+  {
+   "id": "demon-tides",
+   "titulo": "DEMON TIDES",
+   "fecha": "2027-01-21",
+   "relanzamiento": "En PC desde febrero de 2026",
+   "duracion": "≈ 17 h (historia) · 22 h (completo)",
+   "plataformas": [
+    "PS5",
+    "SWITCH2",
+    "SWITCH"
+   ],
+   "genero": [
+    "PLATAFORMA",
+    "AVENTURA",
+    "MUNDO ABIERTO",
+    "INDIE"
+   ],
+   "desarrollador": "FABRAZ",
+   "descripcion": "Un plataformas 3D de mundo abierto de Fabraz, los de Demon Turf. Beebz y su tripulación navegan los mares de Ragnar's Rock y exploran cada isla y cada estructura con un repertorio de movimientos muy expresivo. Los talismanes que se consiguen en desafíos y cofres escondidos modifican las habilidades, hay ropa para cambiarle el estilo y se puede competir contra los fantasmas de otros jugadores en carreras contra reloj o dejar mensajes en las paredes para todo el mundo.",
+   "trailer": "https://youtube.com/embed/Anfo7kg0v5g",
+   "metacritic": 84,
+   "critica": "El puntaje y las reseñas son de la versión de PC de febrero. Lo ponen entre los mejores plataformas 3D del año: moverse es un placer, hay mucha variedad, muchas formas de equipar a Beebz y un mundo abierto que da ganas de recorrer, con una historia que acompaña. El reparo: es algo tosco e imperfecto en lo técnico.",
+   "metacriticSlug": "demon-tides",
+   "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2585890/4df11cd1814a84100da288520be0178dc9978fcf/library_600x900_2x.jpg",
+   "gamepass": false,
+   "psplus": false,
+   "alta": "2026-11-24",
+   "url": "https://lanzamientos.lat/juegos/demon-tides",
+   "noticias": [
+    {
+     "fecha": "2026-11-24",
+     "titulo": "LLEGA A CONSOLAS EL 21 DE ENERO DE 2027",
+     "texto": "PM Studios y Fabraz anunciaron las versiones de PS5, Switch 2 y Switch para el 21 de enero de 2027. En PC salió en febrero y tiene 84 en Metacritic."
+    }
+   ]
+  },
+  {
+   "id": "hark-the-ghoul",
+   "titulo": "HARK THE GHOUL",
+   "fecha": "2027-01-21",
+   "plataformas": [
+    "PS5",
+    "XBOX",
+    "SWITCH2",
+    "SWITCH"
+   ],
+   "genero": [
+    "RPG",
+    "ACCION",
+    "INDIE"
+   ],
+   "desarrollador": "DEEP DENIZENS",
+   "descripcion": "Un dungeon crawler en primera persona con la estética de los juegos de otra época. Despertás de un capullo bajo la luz de una estrella amenazante, en una ciudad enloquecida por la enfermedad del ámbar, y tenés que averiguar quién eras antes de renacer. El mundo está interconectado, lleno de atajos y secretos, y se recorre con libertad: el pozo de una mina, los agujeros del hombre rata, la niebla del Marjal sagrado. Hay espadas, látigos, pistolas, cañones, hechizos y patadas, y cada herramienta sirve también para moverse: el arpón atrapa enemigos y la lanza clavada en una pared hace de plataforma.",
+   "trailer": "https://youtube.com/embed/5Iz5O0RAOVg",
+   "metacritic": null,
+   "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3058660/library_600x900_2x.jpg",
+   "gamepass": false,
+   "psplus": false,
+   "alta": "2026-11-26",
+   "url": "https://lanzamientos.lat/juegos/hark-the-ghoul",
+   "noticias": [
+    {
+     "fecha": "2026-11-26",
+     "titulo": "SALE EL 21 DE ENERO DE 2027",
+     "texto": "Kwalee le puso fecha: sale el 21 de enero de 2027 en PS5, Xbox Series, Switch 2, Switch y PC."
+    }
+   ]
+  },
+  {
+   "id": "panzer-dragoon-zwei-remake",
+   "titulo": "PANZER DRAGOON ZWEI: REMAKE",
+   "fecha": "2027-01-21",
+   "relanzamiento": "Remake del original de Saturn (1996)",
+   "plataformas": [
+    "PS5",
+    "XBOX",
+    "SWITCH2"
+   ],
+   "genero": [
+    "SHOOTER",
+    "ACCION",
+    "RETRO"
+   ],
+   "desarrollador": "FOREVER ENTERTAINMENT",
+   "descripcion": "El remake del segundo Panzer Dragoon, el shooter sobre rieles de Sega Saturn. Es una precuela que transcurre veinte años antes del primero: Jean Jacque Lundi sale de viaje con Lagi, un dragón, entre combates y secretos de civilizaciones antiguas. Se dispara con el arma de Lundi y con los láseres de Lagi, que crece distinto según cómo se juega; los niveles tienen caminos que se bifurcan y hay un ataque Berserk para dar vuelta las peleas difíciles. La Caja de Pandora desbloquea opciones y variantes extra.",
+   "trailer": "https://youtube.com/embed/HMdg9Q3O2j0",
+   "metacritic": null,
+   "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3417530/a1ef87d2da99d2c14a1bab76f1dc6b1429a7d15b/library_capsule_2x.jpg",
+   "gamepass": false,
+   "psplus": false,
+   "alta": "2026-12-03",
+   "url": "https://lanzamientos.lat/juegos/panzer-dragoon-zwei-remake",
+   "noticias": [
+    {
+     "fecha": "2026-12-03",
+     "titulo": "SALE EL 21 DE ENERO DE 2027",
+     "texto": "Forever Entertainment le puso fecha: sale el 21 de enero de 2027 en PS5, Xbox Series, Switch 2 y PC. La PS Store ya tiene el día."
+    }
+   ]
+  },
+  {
+   "id": "temtem-swarm-switch",
+   "titulo": "TEMTEM: SWARM",
+   "fecha": "2027-01-21",
+   "relanzamiento": "En PC y PS5 desde abril de 2026 — esta fecha corresponde a la edición de Switch",
+   "plataformas": [
+    "SWITCH"
+   ],
+   "genero": [
+    "ROGUELIKE",
+    "COOP",
+    "ACCION"
+   ],
+   "desarrollador": "CREMA",
+   "descripcion": "La versión de Switch del survivors con las criaturas de Temtem. Se aguantan oleadas interminables de Temtem salvajes mientras se desbloquean habilidades y mejoras, se capturan y evolucionan criaturas propias y se arman combinaciones para vencer a jefes enormes como Gharunder, Yowlar y Nessla. Se puede jugar solo o en cooperativo de hasta tres, con amigos o con desconocidos.",
+   "trailer": "https://youtube.com/embed/HTJG447B4ak",
+   "metacritic": null,
+   "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2510960/library_600x900_2x.jpg",
+   "gamepass": false,
+   "psplus": false,
+   "alta": "2026-12-08",
+   "url": "https://lanzamientos.lat/juegos/temtem-swarm-switch"
+  },
+  {
+   "id": "talaka",
+   "titulo": "TALAKA",
+   "fecha": "2027-01-21",
+   "plataformas": [
+    "PS5",
+    "PS4",
+    "XBOX"
+   ],
+   "genero": [
+    "ROGUELIKE",
+    "ACCION",
+    "INDIE"
+   ],
+   "desarrollador": "POTATO KID",
+   "descripcion": "Un roguelite de acción rápida basado en la mitología afrobrasileña, en un mundo dibujado a mano en acuarela. Las leyendas y hasta los orishas se rebelan por miedo a caer en el olvido, y hay que abrirse paso a tajos y disparos entre mitos y bestias, con un combate fluido que premia moverse todo el tiempo.",
+   "trailer": "https://youtube.com/embed/IebosohgtDk",
+   "metacritic": null,
+   "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3815370/792ecb43f3a614bbff69798aeeb0d4016f142b2c/library_capsule_2x.jpg",
+   "gamepass": false,
+   "psplus": false,
+   "alta": "2026-12-09",
+   "url": "https://lanzamientos.lat/juegos/talaka",
+   "noticias": [
+    {
+     "fecha": "2026-12-08",
+     "titulo": "SALE EL 21 DE ENERO",
+     "texto": "La PS Store y la tienda de Xbox lo tienen para el 21 de enero de 2027. Lo publica Acclaim, y en PC sale un día antes."
+    }
+   ]
+  },
+  {
+   "id": "broken-sword-the-smoking-mirror-reforged",
+   "titulo": "BROKEN SWORD - LAS FUERZAS DEL MAL: REFORGED",
+   "fecha": "2027-01-21",
+   "relanzamiento": "El original, Broken Sword II: The Smoking Mirror, es de 1997 — esta es la versión renovada",
+   "plataformas": [
+    "PS5",
+    "XBOX",
+    "SWITCH"
+   ],
+   "genero": [
+    "AVENTURA",
+    "POINT AND CLICK",
+    "RETRO"
+   ],
+   "desarrollador": "REVOLUTION SOFTWARE",
+   "descripcion": "La versión renovada de Broken Sword II, la aventura gráfica de 1997. Mientras investiga una banda de narcotraficantes, la periodista Nico Collard encuentra una piedra de obsidiana tallada que la mete, junto a George Stobbart, en una conspiración maya de rituales, secuestros y magia negra. Mantiene la animación clásica del original, muy mejorada, como ya se hizo con el primero.",
+   "trailer": "https://youtube.com/embed/4DqZrrbTAjY",
+   "metacritic": null,
+   "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3335460/ebe44fac3c9ec4e18bb1a62071ad1580857ed56e/library_capsule_2x.jpg",
+   "gamepass": false,
+   "psplus": false,
+   "alta": "2026-12-10",
+   "url": "https://lanzamientos.lat/juegos/broken-sword-the-smoking-mirror-reforged",
+   "noticias": [
+    {
+     "fecha": "2026-12-03",
+     "titulo": "SALE EL 21 DE ENERO",
+     "texto": "Revolution Software le puso fecha: sale el 21 de enero de 2027 en PS5, Xbox Series y Switch, el mismo día en las tres tiendas."
+    }
+   ]
+  },
+  {
+   "id": "arizona-sunshine",
+   "titulo": "ARIZONA SUNSHINE",
+   "fecha": "2027-01-21",
+   "plataformas": [
+    "PS5",
+    "XBOX"
+   ],
+   "genero": [
+    "ACCION",
+    "COOP",
+    "HORROR"
+   ],
+   "desarrollador": "VERTIGO GAMES",
+   "descripcion": "La saga de zombis de Vertigo Games, que nació en realidad virtual, pasa a la tercera persona y se juega sin visor. Sunny, un sobreviviente con humor negro que pasó demasiado tiempo solo en el desierto, recorre una Arizona soleada e infestada junto a Buddy, su perro, a machetazos y escopetazos. Se juega solo o en cooperativo, en línea o en pantalla dividida.",
+   "trailer": "https://youtube.com/embed/3e2va6va6aM",
+   "metacritic": null,
+   "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4308420/9db366f795ed71105ccb6767dae9236d7a3b49bc/library_capsule_2x.jpg",
+   "gamepass": false,
+   "psplus": false,
+   "alta": "2026-12-10",
+   "url": "https://lanzamientos.lat/juegos/arizona-sunshine",
+   "noticias": [
+    {
+     "fecha": "2026-12-10",
+     "titulo": "SALE EL 21 DE ENERO, SIN VISOR",
+     "texto": "La PS Store y Xbox ya lo tienen en preventa para el 21 de enero de 2027. Es la primera entrega de la saga que no es de realidad virtual."
+    }
+   ]
+  },
+  {
+   "id": "solateria",
+   "titulo": "SOLATERIA",
+   "fecha": "2027-01-21",
+   "relanzamiento": "En PC desde marzo de 2026 y en Switch desde julio de 2026",
+   "plataformas": [
+    "XBOX"
+   ],
+   "genero": [
+    "ACCION",
+    "AVENTURA",
+    "PLATAFORMA",
+    "INDIE"
+   ],
+   "desarrollador": "STUDIO DOODAL",
+   "descripcion": "Un metroidvania dibujado a mano en el que todo gira alrededor del parry. Un guerrero de fuego chiquito y sin memoria sale a buscar al Rey desaparecido, la única esperanza de Solateria, la tierra del sol, arrasada por la Plaga de las Sombras. Hay que estudiar los movimientos de cada enemigo, desviar el golpe en el momento justo y enganchar el contraataque, sobre todo con los jefes.",
+   "trailer": "https://youtube.com/embed/jWBF5zpV6iE",
+   "metacritic": null,
+   "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2947280/cc7272cb62576eb01666f0e067fea00a2cdb347b/library_capsule_2x.jpg",
+   "gamepass": false,
+   "psplus": false,
+   "alta": "2026-12-22",
+   "url": "https://lanzamientos.lat/juegos/solateria"
+  },
+  {
+   "id": "calx",
+   "titulo": "CALX",
+   "fecha": "2027-01-21",
+   "plataformas": [
+    "PS5",
+    "XBOX"
+   ],
+   "genero": [
+    "ACCION",
+    "AVENTURA",
+    "PLATAFORMA",
+    "INDIE"
+   ],
+   "desarrollador": "TRUE COLORS",
+   "descripcion": "Una aventura de acción en 3D por Syro, un planeta de estructuras de cristal y tecnología antigua que quedó arrasado por el WARP. Se recorre con doble salto, impulsos en el aire, levitación y gancho, y el mundo está conectado: las habilidades nuevas abren caminos en lugares por los que ya se pasó. Alterna ratos de exploración tranquila, con ruinas para escanear y puzles, y combates por oleadas contra grupos de enemigos.",
+   "trailer": "https://youtube.com/embed/GkwYWGeBJRw",
+   "metacritic": null,
+   "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2022640/a1631bd642329eda85717887d6a8e34d5b58b9d9/library_capsule_2x.jpg",
+   "gamepass": false,
+   "psplus": false,
+   "alta": "2026-12-22",
+   "url": "https://lanzamientos.lat/juegos/calx",
+   "noticias": [
+    {
+     "fecha": "2026-11-26",
+     "titulo": "HAY DEMO EN PS5 Y XBOX",
+     "texto": "La demo dura alrededor de una hora: trae el tutorial completo y la primera parte del Cañón, la zona donde empieza la aventura."
     }
    ]
   }

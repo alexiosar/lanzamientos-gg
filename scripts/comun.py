@@ -201,7 +201,8 @@ CASO_PROPIO = {"IRACING": "iRacing", "PLAYSTATION": "PlayStation", "XBOX": "Xbox
                "BEAMNGDRIVE": "BeamNG.drive", "DUNECRAWL": "DuneCrawl",
                "GRIMKEEP": "GrimKeep", "CLOVERPIT": "CloverPit",
                "REFANTAZIO": "ReFantazio", "AEREA": "AereA", "GOLDENERTRAUM": "GoldenerTraum",
-               "HYPERYUKI": "HYPERyuki"}
+               "HYPERYUKI": "HYPERyuki",
+               "STARVADERS": "StarVaders", "CALX": "CALX"}
 # Cuando la palabra suelta es ambigua, la excepción va por título completo. "SIN" acá es
 # el nombre del juego de 1998, pero en español es una preposición: si estuviera en
 # CASO_PROPIO, cualquier título con "sin" saldría "SiN".
@@ -212,6 +213,8 @@ TITULO_EXACTO = {
     "KINGDOM HEARTS COLLECTION [I~III]": "Kingdom Hearts Collection [I~III]",
     "1000XRESIST": "1000xRESIST",
     "CAST N CHILL": "Cast n Chill",
+    "DANGANRONPA 2X2": "Danganronpa 2x2",
+    "WARRANTS: A READY OR NOT STORY": "Warrants: A Ready or Not Story",
     # "kun" es un honorífico japonés y va en minúscula; después de un guion no se
     # puede deducir, porque Yog-Sothoth sí lleva mayúscula.
     "TRUCK-KUN IS SUPPORTING ME FROM ANOTHER WORLD?!":

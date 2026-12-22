@@ -58,6 +58,21 @@ un día sin pedir es cupo perdido. Lo que se mide (si salen de "sin indexar" las
 cambia por pedir otras. **Pedidas el 11/11:** las once primeras (de PS Plus a Aeruta); quedan
 Silver Palace, Dark Heresy, Hard West 2 y Hozy.
 
+## 22/12
+
+Las ocho nuevas con fecha y dos que suman consola.
+
+- [ ] https://lanzamientos.lat/juegos/the-duskbloods (nueva, 18/3)
+- [ ] https://lanzamientos.lat/juegos/clutch (nueva, 8/3)
+- [ ] https://lanzamientos.lat/juegos/the-talos-principle-3 (nueva, 11/3)
+- [ ] https://lanzamientos.lat/juegos/lucky-luke-the-lonesome-cowboy-collection (nueva, 13/1)
+- [ ] https://lanzamientos.lat/juegos/starvaders (nueva, 14/1)
+- [ ] https://lanzamientos.lat/juegos/sovereign-tower (nueva, 14/1)
+- [ ] https://lanzamientos.lat/juegos/solateria (nueva, 21/1)
+- [ ] https://lanzamientos.lat/juegos/calx (nueva, 21/1)
+- [ ] https://lanzamientos.lat/juegos/danganronpa-2x2 (suma Switch y Switch 2, 14/1)
+- [ ] https://lanzamientos.lat/juegos/tropico-7 (suma Switch 2, 28/1)
+
 ## 18/12
 
 Viernes: las nuevas primero, después las que tuvieron novedades y las que nunca se pidieron.
