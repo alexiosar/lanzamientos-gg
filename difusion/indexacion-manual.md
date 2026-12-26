@@ -62,16 +62,16 @@ Silver Palace, Dark Heresy, Hard West 2 y Hozy.
 
 Las nuevas y las que salieron esta semana, más las del 18/12 que hayan quedado sin pedir.
 
-- [ ] https://lanzamientos.lat/juegos/resident-evil-requiem-anniversary-edition (nueva, 19/3)
-- [ ] https://lanzamientos.lat/juegos/demon-turf-switch-2 (nueva, salió el 22/12)
-- [ ] https://lanzamientos.lat/juegos/hubert (debuta con 65)
-- [ ] https://lanzamientos.lat/juegos/warhounds (salió el 23/12)
-- [ ] https://lanzamientos.lat/juegos/die-in-the-dungeon (salió el 24/12)
-- [ ] https://lanzamientos.lat/juegos/everholm (7/1)
-- [ ] https://lanzamientos.lat/juegos/ever-after-again-a-stories-adventure (28/1)
-- [ ] https://lanzamientos.lat/juegos/metro-2039 (4/2)
-- [ ] https://lanzamientos.lat/juegos/arcade-archives-2-gaiapolis (nueva, salió el 24/12)
-- [ ] https://lanzamientos.lat/juegos/007-first-light (anuncio de la secuela)
+- [x] https://lanzamientos.lat/juegos/resident-evil-requiem-anniversary-edition (nueva, 19/3) (26/12)
+- [x] https://lanzamientos.lat/juegos/demon-turf-switch-2 (nueva, salió el 22/12) (26/12)
+- [x] https://lanzamientos.lat/juegos/hubert (debuta con 65) (26/12)
+- [x] https://lanzamientos.lat/juegos/warhounds (salió el 23/12) (26/12)
+- [x] https://lanzamientos.lat/juegos/die-in-the-dungeon (salió el 24/12) (26/12)
+- [x] https://lanzamientos.lat/juegos/everholm (7/1) (26/12)
+- [x] https://lanzamientos.lat/juegos/ever-after-again-a-stories-adventure (28/1) (26/12)
+- [x] https://lanzamientos.lat/juegos/metro-2039 (4/2) (26/12)
+- [x] https://lanzamientos.lat/juegos/arcade-archives-2-gaiapolis (nueva, salió el 24/12) (26/12)
+- [x] https://lanzamientos.lat/juegos/007-first-light (anuncio de la secuela) (26/12)
 
 ## 22/12
 
@@ -91,14 +91,14 @@ Las ocho nuevas con fecha y dos que suman consola.
 ## 18/12
 
 Viernes: las nuevas primero, después las que tuvieron novedades y las que nunca se pidieron.
-**No se pidieron ese día** (lo confirmó el usuario el 22/12): van el 23/12.
+**No se pidieron ese día ni el 23/12.** Seis entraron el 26/12; las cuatro que quedan van el 28/12.
 
-- [ ] https://lanzamientos.lat/juegos/warhounds (nueva, 23/12)
-- [ ] https://lanzamientos.lat/juegos/die-in-the-dungeon (nueva, 24/12)
-- [ ] https://lanzamientos.lat/juegos/everholm (nueva, 7/1)
-- [ ] https://lanzamientos.lat/juegos/ever-after-again-a-stories-adventure (nueva, 28/1)
-- [ ] https://lanzamientos.lat/juegos/metro-2039 (4/2, nunca pedida)
-- [ ] https://lanzamientos.lat/juegos/007-first-light (anuncio de la secuela)
+- [x] https://lanzamientos.lat/juegos/warhounds (nueva, 23/12) (26/12)
+- [x] https://lanzamientos.lat/juegos/die-in-the-dungeon (nueva, 24/12) (26/12)
+- [x] https://lanzamientos.lat/juegos/everholm (nueva, 7/1) (26/12)
+- [x] https://lanzamientos.lat/juegos/ever-after-again-a-stories-adventure (nueva, 28/1) (26/12)
+- [x] https://lanzamientos.lat/juegos/metro-2039 (4/2, nunca pedida) (26/12)
+- [x] https://lanzamientos.lat/juegos/007-first-light (anuncio de la secuela) (26/12)
 - [ ] https://lanzamientos.lat/juegos/ace-combat-8-wings-of-theve (demo gratis)
 - [ ] https://lanzamientos.lat/juegos/exodus (7/4, nunca pedida)
 - [ ] https://lanzamientos.lat/juegos/the-apothecary-diaries-the-false-imperial-brother (18/3, nunca pedida)

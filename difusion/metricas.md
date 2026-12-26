@@ -332,6 +332,49 @@ impresiones por semana, con la posición entre 40 y 60.
 - **España da más impresiones que Latinoamérica** (8.439 contra 3.968 de México y 1.020 de
   Argentina) y el móvil rinde mejor que la computadora (posición 11,9 contra 24,1).
 
+### Lectura del 26/12/2026: menos impresiones, pero las búsquedas en castellano suben de puesto
+
+CSV de Rendimiento del 26/12, últimos 7 días contra los 7 anteriores (la semana llega a Navidad).
+
+- **Impresiones:** 187 contra 230 (-19%), sin clics. La baja es la portada en inglés: las 75
+  impresiones de "new video games coming out" y parecidas quedaron en 1. En la tabla de
+  consultas, sin esas búsquedas, son 151 contra 136 (+11%).
+- **Posición:** 54 contra 46 en total. Sin las búsquedas en inglés, **63 contra 71**.
+- **Las genéricas suben hace cuatro semanas**, aunque siguen en la página 6 a 8: "próximos
+  lanzamientos videojuegos" 77 → 72 → 72 → 62; "juegos lanzamientos" 85 → 80 → 78 → 72
+  (las dos primeras son del CSV del 10/12).
+- **Las fichas siguen casi mudas:** 7 fichas con 11 impresiones (10 fichas con 13 la semana
+  anterior). Antes del 24/09 eran el 70% del tráfico.
+- **De las pedidas a mano entre el 11 y el 22/12** aparecen Ridge Racer 2 (posición 2) y Stranger
+  Than Heaven (47,5); PBA Pro Bowling 2027 había salido la semana anterior (20). Silver Palace
+  repite en 1.
+- **Contra la vara de enero:** el volumen es menos de un quinto de las 1.000 por semana y la
+  posición está lejos de 30.
+- **Contexto de Google:** hubo un spam update el 8 y 9/12 y un core update que terminó el 18/12;
+  ninguno trajo una recuperación visible. El core update de enero está anunciado, sin fecha.
+
+### Tres meses, cobertura y Cloudflare al 26/12/2026: el sitio está plano
+
+- **Rendimiento, 25/09 al 24/12:** 3 clics. Por semana, entre 114 y 277 impresiones desde
+  octubre, sin tendencia: 225, 251, 248 y 191 en las últimas cuatro completas. Ninguna
+  actualización de Google de noviembre o diciembre se nota en la curva diaria.
+- **Indexadas: 320** (282 al 08/11), con 1.070 sin indexar. Es dato del 20/12.
+- **"Descubierta": 230. "Rastreada sin indexar": 317**, contra 261 al 13/12. De sus fichas, 208 son
+  de juegos que ya salieron y 8 de juegos por salir.
+- **Las 8 por salir son todas del pedido del 22/12:** Google las visitó ese mismo día y todavía
+  no las indexó. De las 32 pedidas entre el 11 y el 17/12 (sin contar las que ya estaban) no
+  hay ninguna en las dos listas. Volver a mirarlas en la próxima lectura: si siguen ahí, el
+  pedido a mano dejó de alcanzar.
+- **Fichas creadas desde el 24/09 con alguna impresión: 18 de 293.** Al 13/11 era 1 de 208.
+- **Cloudflare, 30 días:** 780 visitas y 850 páginas vistas (530 y 990 al 08/10). Suben las
+  visitas pero baja lo que se lee: 1,1 páginas por visita contra 1,9. Las 780 son de Chrome,
+  ChromeMobile y Edge, sin una sola de Safari pese a haber 250 de iOS: buena parte parece
+  automática aunque el filtro de bots esté puesto. No tomar las 780 como lectores.
+- **Referer:** directo 740, Bing 30, Google 10. Cloudflare redondea de a 10, así que es una
+  muestra chica, pero Bing trae más que Google.
+- **Enlaces externos: 22**, 18 de bsky.app. El resto: rx-sns.jp 2, github.com 1,
+  rgpublicidad.net 1.
+
 ### Lectura del 17/12/2026: la posición mejora por búsquedas en inglés, el volumen no se mueve
 
 CSV de Rendimiento del 17/12, últimos 7 días contra los 7 anteriores.
