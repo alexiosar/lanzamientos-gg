@@ -31,6 +31,7 @@ API = "https://api.indexnow.org/indexnow"
 LASTMOD = "datos/lastmod.json"
 ESPERA_MAX = 15 * 60  # segundos; el deploy de Cloudflare suele tardar menos de uno
 CADA = 20
+PAUSAS = (30, 60, 120)  # entre reintentos del envío
 
 
 def curl(*args, entrada=None):
@@ -106,8 +107,16 @@ def main():
 
     pedido = {"host": HOST, "key": CLAVE, "keyLocation": f"{DOMINIO}/{CLAVE}.txt",
               "urlList": [DOMINIO + r for r in rutas]}
-    codigo, cuerpo = curl("-X", "POST", API, "-H", "Content-Type: application/json; charset=utf-8",
-                          "--data-binary", "@-", entrada=json.dumps(pedido))
+    for pausa in (*PAUSAS, None):
+        codigo, cuerpo = curl("-X", "POST", API, "-H", "Content-Type: application/json; charset=utf-8",
+                              "--data-binary", "@-", entrada=json.dumps(pedido))
+        # Pasajeros: sin conexión, demasiados pedidos, error del servidor o clave que IndexNow
+        # todavía está verificando (pasó en el primer envío, el 26/12/2026).
+        pasajero = codigo in (0, 429) or codigo >= 500 or "SiteVerificationNotCompleted" in cuerpo
+        if codigo in (200, 202) or not pasajero or pausa is None:
+            break
+        print(f"IndexNow respondió {codigo}; se reintenta en {pausa} segundos.", flush=True)
+        time.sleep(pausa)
     if codigo not in (200, 202):
         raise SystemExit(f"ERROR: IndexNow respondió {codigo}: {cuerpo[:300]}")
     print(f"IndexNow recibió {len(rutas)} URLs (respuesta {codigo}).")
