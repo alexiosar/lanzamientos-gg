@@ -58,6 +58,21 @@ un día sin pedir es cupo perdido. Lo que se mide (si salen de "sin indexar" las
 cambia por pedir otras. **Pedidas el 11/11:** las once primeras (de PS Plus a Aeruta); quedan
 Silver Palace, Dark Heresy, Hard West 2 y Hozy.
 
+## 26/12
+
+Las nuevas y las que salieron esta semana, más las del 18/12 que hayan quedado sin pedir.
+
+- [ ] https://lanzamientos.lat/juegos/resident-evil-requiem-anniversary-edition (nueva, 19/3)
+- [ ] https://lanzamientos.lat/juegos/demon-turf-switch-2 (nueva, salió el 22/12)
+- [ ] https://lanzamientos.lat/juegos/hubert (debuta con 65)
+- [ ] https://lanzamientos.lat/juegos/warhounds (salió el 23/12)
+- [ ] https://lanzamientos.lat/juegos/die-in-the-dungeon (salió el 24/12)
+- [ ] https://lanzamientos.lat/juegos/everholm (7/1)
+- [ ] https://lanzamientos.lat/juegos/ever-after-again-a-stories-adventure (28/1)
+- [ ] https://lanzamientos.lat/juegos/metro-2039 (4/2)
+- [ ] https://lanzamientos.lat/juegos/arcade-archives-2-gaiapolis (nueva, salió el 24/12)
+- [ ] https://lanzamientos.lat/juegos/007-first-light (anuncio de la secuela)
+
 ## 22/12
 
 Las ocho nuevas con fecha y dos que suman consola.

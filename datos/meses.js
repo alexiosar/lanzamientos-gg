@@ -55,7 +55,7 @@ const MESES_INTRO = [
   },
   {
     mes: "2027-03",
-    intro: "Marzo de 2027 arranca fuerte: el 4 salen Wo Long 2: Wings of Ember, Trine 6: Together in Time y Eternal Anima, y el 5 Gundam Rogue Orbit. El 8 es el turno de Clutch, el juego de autos en mundo abierto del director de Forza Horizon 5, el 9 llega Grave Seasons, un simulador de granja con un asesino serial sobrenatural suelto en el pueblo, y el 11 salen The Talos Principle 3 y Road Kings. El 18 es la fecha grande de Switch 2: The Duskbloods, lo nuevo de FromSoftware."
+    intro: "Marzo de 2027 arranca fuerte: el 4 salen Wo Long 2: Wings of Ember, Trine 6: Together in Time y Eternal Anima, y el 5 Gundam Rogue Orbit. El 8 es el turno de Clutch, el juego de autos en mundo abierto del director de Forza Horizon 5, el 9 llega Grave Seasons, un simulador de granja con un asesino serial sobrenatural suelto en el pueblo, y el 11 salen The Talos Principle 3 y Road Kings. El 18 es la fecha grande de Switch 2: The Duskbloods, lo nuevo de FromSoftware. Un día después sale la Anniversary Edition de Resident Evil Requiem, con la historia nueva Ecos de Spencer."
   },
   {
     mes: "2027-04",

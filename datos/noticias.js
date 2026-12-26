@@ -55,6 +55,24 @@
 
 const NOTICIAS = [
   {
+    id: "inazuma-eleven-re-retrasado",
+    fecha: "2026-12-23",
+    categoria: "RETRASOS",
+    titulo: "INAZUMA ELEVEN RE NO SALE EN 2026 Y QUEDA SIN FECHA",
+    texto: "LEVEL-5 retrasó Inazuma Eleven RE, el remake del primer Inazuma Eleven, el juego de fútbol y rol que salió en Nintendo DS en 2008. Iba a llegar en 2026 a PS5, Switch 2, Switch y PC, y ahora no tiene ni año. El estudio dice que está revisando el diseño y las funciones para que quede mejor, y que va a avisar cuando haya una fecha nueva.\n\nEl mismo día pasó a 2027 la presentación de Holy Horror Mansion, otro de sus proyectos, que también estaba prevista para este año.",
+    fuente: "https://www.gematsu.com/2026/12/inazuma-eleven-re-delayed-to-unannounced-date",
+    imagen: "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/co8upm.jpg"
+  },
+  {
+    id: "silksong-steelslayer-2027",
+    fecha: "2026-12-22",
+    categoria: "ANUNCIOS",
+    titulo: "HOLLOW KNIGHT: SILKSONG VA A TENER OTRA EXPANSIÓN GRATIS EN 2027",
+    texto: "Team Cherry anunció Steelslayer, la segunda expansión de Silksong, once días después de que saliera Sea of Sorrow. Llega en 2027, todavía sin día, y también es gratis para todos los que tengan el juego. Un escuadrón de asesinos liderado por Sharpe baja a Pharloom a buscar a Hornet, con jefes nuevos, más herramientas y música de Christopher Larkin.\n\nSea of Sorrow, además, recibió un segundo parche en PC, que llega a consolas a principios de 2027.",
+    fuente: "https://www.gematsu.com/2026/12/hollow-knight-silksong-free-expansion-steelslayer-announced",
+    imagen: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/library_600x900_2x.jpg"
+  },
+  {
     id: "stalker-2-mods-ps5",
     fecha: "2026-12-21",
     categoria: "ANUNCIOS",

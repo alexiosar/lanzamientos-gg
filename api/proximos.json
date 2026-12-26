@@ -2,82 +2,13 @@
  "sitio": "LANZAMIENTOS.LAT",
  "descripcion": "Calendario de lanzamientos de videojuegos en español para PS5, PS4, Xbox, Switch y Switch 2.",
  "url": "https://lanzamientos.lat",
- "generado": "2026-12-22T13:37:00+00:00",
+ "generado": "2026-12-26T15:54:12+00:00",
  "licencia": "Uso libre citando la fuente con un enlace a lanzamientos.lat",
  "contacto": "contacto@lanzamientos.lat",
- "desde": "2026-12-22",
- "hasta": "2027-01-21",
- "total": 29,
+ "desde": "2026-12-26",
+ "hasta": "2027-01-25",
+ "total": 26,
  "juegos": [
-  {
-   "id": "warhounds",
-   "titulo": "WARHOUNDS",
-   "fecha": "2026-12-23",
-   "relanzamiento": "En PC desde agosto de 2026",
-   "plataformas": [
-    "XBOX"
-   ],
-   "genero": [
-    "ESTRATEGIA",
-    "POR TURNOS",
-    "RPG"
-   ],
-   "desarrollador": "THE FIRST STUDIOS",
-   "descripcion": "Táctica por turnos en la línea de XCOM y Jagged Alliance, con un grupo de mercenarios salido de una película de acción de las de antes. La campaña transcurre en una África de un futuro alternativo: hay coberturas que se destruyen, alturas que conviene ganar y clases como francotirador, granadero o ametrallador. Entre misiones se maneja la base, con reclutas, equipo, finanzas y heridos, y las facciones con las que uno se alía definen qué misiones aparecen.",
-   "trailer": "https://youtube.com/embed/-mUq1b8jNNs",
-   "metacritic": null,
-   "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3929470/5932af9f5a1bcd83eea5a55bb7d2b03a830ae5d3/library_capsule_2x.jpg",
-   "gamepass": false,
-   "psplus": false,
-   "alta": "2026-12-18",
-   "url": "https://lanzamientos.lat/juegos/warhounds"
-  },
-  {
-   "id": "die-in-the-dungeon",
-   "titulo": "DIE IN THE DUNGEON",
-   "fecha": "2026-12-24",
-   "relanzamiento": "En PC desde mayo de 2026 y en Switch desde septiembre de 2026",
-   "plataformas": [
-    "XBOX"
-   ],
-   "genero": [
-    "ROGUELIKE",
-    "ESTRATEGIA",
-    "POR TURNOS",
-    "INDIE"
-   ],
-   "desarrollador": "ATICO",
-   "descripcion": "Un roguelike por turnos en el que el mazo no es de cartas, sino de dados. Se elige una de cuatro ranas guerreras, cada una con sus dados iniciales y su manera de pelear, y en cada combate hay que acomodarlos en el tablero para que se potencien entre ellos. Los dados se arman cara por cara, y en el camino se juntan reliquias y pociones: hay 142 reliquias, 31 dados y 36 pociones.",
-   "trailer": "https://youtube.com/embed/pRB9g9whpFU",
-   "metacritic": null,
-   "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2026820/af8c837d69b916151962087c1db26b3d1f325f17/library_capsule_2x.jpg",
-   "gamepass": false,
-   "psplus": false,
-   "alta": "2026-12-18",
-   "url": "https://lanzamientos.lat/juegos/die-in-the-dungeon"
-  },
-  {
-   "id": "power-racing-bundle-4",
-   "titulo": "POWER RACING BUNDLE 4",
-   "fecha": "2026-12-25",
-   "plataformas": [
-    "SWITCH"
-   ],
-   "genero": [
-    "CARRERAS",
-    "DEPORTES",
-    "SIMULACION"
-   ],
-   "desarrollador": "SUPERPOWERUPGAMES",
-   "descripcion": "Cuatro juegos de carreras en un solo paquete, el cuarto de una serie que SuperPowerUpGames viene armando desde 2020. Es de los baratos de la eShop, sin pretensiones: sirve para tener algo rápido a mano.",
-   "trailer": null,
-   "metacritic": null,
-   "imagen": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_games/powerracingbundle4/1x1_PowerRacingBundle4_image500w.jpg",
-   "gamepass": false,
-   "psplus": false,
-   "alta": "2026-08-31",
-   "url": "https://lanzamientos.lat/juegos/power-racing-bundle-4"
-  },
   {
    "id": "armatus",
    "titulo": "ARMATUS",
