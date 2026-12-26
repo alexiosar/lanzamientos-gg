@@ -118,6 +118,9 @@ Sitio 100% estático: HTML, CSS y JavaScript puro, sin frameworks ni proceso de 
 ├── redes/portada.png           Portada de los perfiles (1500x500, generada)
 ├── difusion/                   Material de difusión (PR a directorios, textos). No es del sitio.
 ├── scripts/generar-sitemap.py  Regenera sitemap.xml a partir de juegos.js
+├── scripts/indexnow.py         Le avisa a Bing qué páginas cambiaron (corre solo en GitHub)
+├── .github/workflows/indexnow.yml  Lo que dispara indexnow.py después de cada push
+├── 268948e60a030fa62a9b7d59abd94aaa.txt  Clave de IndexNow. Es pública a propósito: no borrar
 ├── sitemap.xml                 Mapa del sitio para Google (generado, no editar a mano)
 ├── datos/lastmod.json          Huella y fecha de cambio de cada URL. **Commitearlo**: si se
 │                               pierde, todas las fechas del sitemap se resetean al día que
@@ -1449,6 +1452,20 @@ Cloudflare (Wrangler) con `wrangler.jsonc`: sube toda la carpeta como assets est
 un Worker chico que sólo atiende `/votos`. El `.assetsignore` deja afuera `worker/`; los
 demás archivos que no son del sitio (`scripts/`, `README.md`) se siguen subiendo, y excluirlos
 queda pendiente.
+
+### IndexNow: el aviso a Bing (desde el 26/12/2026)
+
+En cada push que cambia `datos/lastmod.json`, GitHub corre `scripts/indexnow.py`: compara la
+versión anterior con la nueva, espera a que Cloudflare publique y le manda a IndexNow sólo las
+URLs nuevas, cambiadas o sacadas del sitemap. La primera vez manda todas. No hay cupo diario
+como en Search Console ni nada que hacer a mano. **Google no usa IndexNow**: para Google sigue
+el pedido a mano.
+
+- `datos/lastmod.json` y el `.txt` de la clave **tienen que seguir publicados**: el script los
+  lee del sitio para saber si el deploy terminó. No sumarlos a `.assetsignore`.
+- Si falla, se ve en la pestaña *Actions* del repositorio, y *Re-run jobs* lo repite igual.
+- Que IndexNow acepte una URL no garantiza que Bing la indexe. El efecto se mira en Bing
+  Webmaster Tools y en el Referer de Cloudflare.
 
 ### "¿LO VAS A JUGAR?" (desde el 15/09/2026)
 

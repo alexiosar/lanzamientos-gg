@@ -1,0 +1,25 @@
+# Después de cada push que cambia páginas, le avisa a Bing cuáles son (ver scripts/indexnow.py).
+name: IndexNow
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - datos/lastmod.json
+      - 268948e60a030fa62a9b7d59abd94aaa.txt
+
+permissions:
+  contents: read
+
+jobs:
+  avisar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      - name: Avisar a Bing
+        env:
+          ANTES: ${{ github.event.before }}
+        run: |
+          git fetch --quiet --depth=1 origin "$ANTES"
+          python3 -u scripts/indexnow.py --desde "$ANTES"
