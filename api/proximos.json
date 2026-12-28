@@ -2,13 +2,76 @@
  "sitio": "LANZAMIENTOS.LAT",
  "descripcion": "Calendario de lanzamientos de videojuegos en español para PS5, PS4, Xbox, Switch y Switch 2.",
  "url": "https://lanzamientos.lat",
- "generado": "2026-12-26T15:54:12+00:00",
+ "generado": "2026-12-28T18:16:22+00:00",
  "licencia": "Uso libre citando la fuente con un enlace a lanzamientos.lat",
  "contacto": "contacto@lanzamientos.lat",
- "desde": "2026-12-26",
- "hasta": "2027-01-25",
- "total": 26,
+ "desde": "2026-12-28",
+ "hasta": "2027-01-27",
+ "total": 34,
  "juegos": [
+  {
+   "id": "blightstone",
+   "titulo": "BLIGHTSTONE",
+   "fecha": "2026-12-28",
+   "relanzamiento": "En PC desde octubre de 2026",
+   "plataformas": [
+    "PS5",
+    "PS4",
+    "XBOX",
+    "SWITCH"
+   ],
+   "genero": [
+    "ESTRATEGIA",
+    "ROGUELIKE",
+    "POR TURNOS"
+   ],
+   "desarrollador": "UNFINISHED PIXEL",
+   "descripcion": "Un roguelike táctico por turnos de fantasía oscura. Hay que escoltar y proteger el Cristal de Earthglass hasta la Grieta Infernal, el único lugar donde se puede destruir al demonio Korghul. No hay casillas: los personajes se mueven libremente por el escenario, se cubren en el pasto alto o lo prenden fuego, y juntan enemigos en el agua para electrocutarlos. El clima también cuenta, con niebla que tapa el campo y viento que desvía los tiros. Tiene textos en español.",
+   "trailer": "https://youtube.com/embed/qt5OlecYZYw",
+   "metacritic": null,
+   "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2832280/library_600x900_2x.jpg",
+   "gamepass": false,
+   "psplus": false,
+   "alta": "2026-12-28",
+   "url": "https://lanzamientos.lat/juegos/blightstone",
+   "noticias": [
+    {
+     "fecha": "2026-12-28",
+     "titulo": "YA ESTÁ EN CONSOLAS",
+     "texto": "Salió hoy en PS5, PS4, Xbox y Switch. En la eShop de Estados Unidos cuesta 19,99 dólares. En PC dejó el acceso anticipado el 16 de octubre, después de una reforma grande que lo hizo más directo y rejugable."
+    }
+   ]
+  },
+  {
+   "id": "the-awakener-battle-tendency",
+   "titulo": "THE AWAKENER: BATTLE TENDENCY",
+   "fecha": "2026-12-28",
+   "relanzamiento": "En PC desde mayo de 2026",
+   "plataformas": [
+    "PS5"
+   ],
+   "genero": [
+    "ACCION",
+    "RPG",
+    "HACK AND SLASH"
+   ],
+   "desarrollador": "TANER GAMES",
+   "descripcion": "Un hack and slash en tercera persona con botín al estilo Diablo. Los protagonistas entran al Reino del Espejo, un mundo deformado por los ecos del destino, y pelean contra hordas enormes y jefes hasta llegar al Rey de la Erosión. Cada personaje tiene su arma y su estilo, el equipo sale con atributos al azar y alcanza para armar combinaciones muy distintas. Se puede jugar de a dos en la misma consola, dura entre 20 y 50 horas y tiene textos en español.",
+   "trailer": "https://youtube.com/embed/qQxk26XTapQ",
+   "metacritic": null,
+   "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3742830/efb0b6e827f72b293069adc87841e4039de0a460/library_capsule_2x.jpg",
+   "gamepass": false,
+   "psplus": false,
+   "alta": "2026-12-28",
+   "url": "https://lanzamientos.lat/juegos/the-awakener-battle-tendency",
+   "noticias": [
+    {
+     "fecha": "2026-12-28",
+     "titulo": "SALIÓ EN PS5",
+     "texto": "Ya se puede comprar en la PlayStation Store. En PC salió en mayo y en octubre recibió la versión 2.0, que sumó dos personajes, compañeros reclutables y más opciones de equipo."
+    }
+   ]
+  },
   {
    "id": "armatus",
    "titulo": "ARMATUS",
@@ -70,6 +133,37 @@
    "psplus": false,
    "alta": "2026-12-18",
    "url": "https://lanzamientos.lat/juegos/everholm"
+  },
+  {
+   "id": "the-end-of-history",
+   "titulo": "THE END OF HISTORY",
+   "fecha": "2027-01-11",
+   "relanzamiento": "En PC, en acceso anticipado, desde diciembre de 2025",
+   "plataformas": [
+    "PS5",
+    "XBOX"
+   ],
+   "genero": [
+    "ESTRATEGIA",
+    "RPG",
+    "SIMULACION"
+   ],
+   "desarrollador": "TATAMIBEYA",
+   "descripcion": "Un RPG de estrategia medieval sin historia fija. Se empieza como un vagabundo sin nombre y se decide qué ser: soldado de un rey, señor de un feudo, jefe de bandidos o fundador de un reino propio. Los demás personajes persiguen sus propios objetivos con las mismas reglas, así que las guerras, las traiciones y las sucesiones pasan igual aunque uno no intervenga. Hay casamientos, hijos que siguen el linaje y tecnología que avanza de las espadas a los barcos voladores. Está en inglés, sin textos en español.",
+   "trailer": "https://youtube.com/embed/QUz6NZSgv_U",
+   "metacritic": null,
+   "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2953520/cb212f753b2759b915efbd9a28c375dae84adfbb/library_capsule_2x.jpg",
+   "gamepass": false,
+   "psplus": false,
+   "alta": "2026-12-28",
+   "url": "https://lanzamientos.lat/juegos/the-end-of-history",
+   "noticias": [
+    {
+     "fecha": "2026-12-28",
+     "titulo": "SALE EL 11 DE ENERO EN PS5 Y XBOX",
+     "texto": "La versión de consolas llega el mismo día en que el juego deja el acceso anticipado en PC, después de poco más de un año. Lo anunció WorldMap, la editora. La versión 1.0 suma control con joystick."
+    }
+   ]
   },
   {
    "id": "lucky-luke-the-lonesome-cowboy-collection",
@@ -274,6 +368,36 @@
    "psplus": false,
    "alta": "2026-12-22",
    "url": "https://lanzamientos.lat/juegos/sovereign-tower"
+  },
+  {
+   "id": "bounty-sisters",
+   "titulo": "BOUNTY SISTERS",
+   "fecha": "2027-01-14",
+   "relanzamiento": "En Japón desde diciembre de 2025",
+   "plataformas": [
+    "SWITCH"
+   ],
+   "genero": [
+    "SHOOTER",
+    "ARCADE",
+    "RETRO"
+   ],
+   "desarrollador": "PIXEL",
+   "descripcion": "Un matamarcianos vertical en tono de comedia. Tres hermanas cazarrecompensas persiguen a una banda de villanos, cada una con su nave, su arma principal y su secundaria. En medio de la partida se puede llamar a las otras hermanas para que ayuden, hay bombas para limpiar la pantalla y se juega solo o de a dos en la misma consola. En el equipo hay gente que trabajó en Gradius y TwinBee. Está en inglés y japonés, sin textos en español.",
+   "trailer": "https://youtube.com/embed/Qirh3tZjhoE",
+   "metacritic": null,
+   "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5262180/ac29b9ca4ba2b2b55cc364c33c3eead09e314211/library_capsule_2x.jpg",
+   "gamepass": false,
+   "psplus": false,
+   "alta": "2026-12-28",
+   "url": "https://lanzamientos.lat/juegos/bounty-sisters",
+   "noticias": [
+    {
+     "fecha": "2026-12-28",
+     "titulo": "LLEGA A OCCIDENTE EL 14 DE ENERO",
+     "texto": "Aksys Games lo edita en digital, a 29,99 dólares en la eShop, y en formato físico en su propia tienda. En Japón salió en diciembre de 2025 y ya tiene una secuela anunciada, Bounty Sisters 2, todavía sin fecha."
+    }
+   ]
   },
   {
    "id": "tankrat",
@@ -804,6 +928,141 @@
      "fecha": "2026-11-26",
      "titulo": "HAY DEMO EN PS5 Y XBOX",
      "texto": "La demo dura alrededor de una hora: trae el tutorial completo y la primera parte del Cañón, la zona donde empieza la aventura."
+    }
+   ]
+  },
+  {
+   "id": "forza-horizon-6-ps5",
+   "titulo": "FORZA HORIZON 6",
+   "fecha": "2027-01-26",
+   "relanzamiento": "En Xbox y PC desde mayo de 2026 — esta fecha corresponde a la edición de PS5",
+   "duracion": "≈ 27 h (historia) · 105 h (completo)",
+   "plataformas": [
+    "PS5"
+   ],
+   "genero": [
+    "CARRERAS",
+    "MUNDO ABIERTO"
+   ],
+   "desarrollador": "PLAYGROUND GAMES",
+   "descripcion": "La sexta entrega de la serie de carreras en mundo abierto de Playground Games, ambientada en Japón, con el mapa más grande de la saga y Tokio como la ciudad más grande que tuvo un Forza Horizon. Se arranca como turista en el Festival Horizon y se va convirtiendo en leyenda, con más de 550 autos reales, muchos clásicos japoneses, entre zonas rurales, suburbios, muelles y distritos industriales. Se construye una propiedad en el valle con garajes para exhibir la colección, hay concentraciones de autos con amigos y herramientas para crear eventos y construir en grupo.",
+   "trailer": "https://youtube.com/embed/QKo9Rnh8bkA",
+   "metacritic": null,
+   "imagen": "https://store-images.s-microsoft.com/image/apps.29856.13758467164481545.c998f207-34a5-4a78-8843-178e2acdf371.9472937a-30ec-4ce0-8cd4-62f282fd5d28?w=600&h=900&format=jpg",
+   "gamepass": false,
+   "psplus": false,
+   "alta": "2026-10-09",
+   "url": "https://lanzamientos.lat/juegos/forza-horizon-6-ps5",
+   "noticias": [
+    {
+     "fecha": "2026-12-10",
+     "titulo": "SU PRIMERA EXPANSIÓN LLEGA CON EL JUEGO",
+     "texto": "Racers Paradise lleva el juego a la isla de Okinawa, con carreras de eliminación y cuatro escenas de carreras que hay que ganar para desafiar a la Leyenda del Sur. En PS5 llega junto con el juego, el 26 de enero, o el 21 con el acceso anticipado, y suma gratis luces bajo el auto y pinturas que cambian de color."
+    },
+    {
+     "fecha": "2026-10-08",
+     "titulo": "LLEGA A PS5 EL 26 DE ENERO DE 2027",
+     "texto": "Xbox le puso fecha a la versión de PS5, que sale junto con la primera expansión del juego. En Xbox y PC está a la venta desde mayo."
+    }
+   ]
+  },
+  {
+   "id": "everything-is-crab",
+   "titulo": "EVERYTHING IS CRAB",
+   "fecha": "2027-01-26",
+   "relanzamiento": "En PC desde mayo de 2026",
+   "duracion": "≈ 6,3 h (historia) · 95 h (completo)",
+   "plataformas": [
+    "PS5",
+    "XBOX",
+    "SWITCH",
+    "SWITCH2"
+   ],
+   "genero": [
+    "ROGUELIKE",
+    "ESTRATEGIA",
+    "SIMULACION"
+   ],
+   "desarrollador": "ODD DREAMS DIGITAL",
+   "descripcion": "Un roguelite de evolución animal: una pequeña criatura caza, huye y carroñea en un ecosistema vivo, y elige entre más de 125 evoluciones y especializaciones para convertirse en algo cada vez más poderoso. Cada partida da una combinación distinta.",
+   "trailer": "https://youtube.com/embed/8kGWxt7FjKo",
+   "metacritic": null,
+   "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3526710/b3cc5f848110ad0f5d6500c94410a455485a378c/library_600x900_2x.jpg",
+   "gamepass": false,
+   "psplus": false,
+   "alta": "2026-10-28",
+   "url": "https://lanzamientos.lat/juegos/everything-is-crab",
+   "noticias": [
+    {
+     "fecha": "2026-10-29",
+     "titulo": "TAMBIÉN SALE EN PS5 Y XBOX EL 26 DE ENERO",
+     "texto": "Secret Mode confirmó que el 26 de enero de 2027 llega también a PS5 y Xbox Series, además de Switch y Switch 2. En celulares sale antes, el 24 de noviembre."
+    },
+    {
+     "fecha": "2026-10-28",
+     "titulo": "SALE EN SWITCH EL 26 DE ENERO",
+     "texto": "Se anunció en el Indie World de Nintendo: llega a Switch el 26 de enero de 2027, con la edición de Switch 2 el mismo día. Quien lo tenga en Switch pasa a la de Switch 2 gratis."
+    }
+   ]
+  },
+  {
+   "id": "voivod-the-nuclear-warrior",
+   "titulo": "VOIVOD: THE NUCLEAR WARRIOR",
+   "fecha": "2027-01-26",
+   "plataformas": [
+    "PS5",
+    "XBOX",
+    "SWITCH"
+   ],
+   "genero": [
+    "ACCION",
+    "AVENTURA",
+    "INDIE"
+   ],
+   "desarrollador": "CHAOSMONGER STUDIO",
+   "descripcion": "Un metroidvania postapocalíptico inspirado en el universo de Voivod, la banda canadiense de thrash metal. Sos el Voivod, un guerrero perdido en un páramo de pesadilla arrasado por la guerra nuclear, con un cuerpo que no deja de mutar y la cordura perdida. Guiado por Nothingface, tu conciencia sin cuerpo, tenés que recuperar los fragmentos de tu memoria repartidos por un mundo surrealista: se recorren paisajes devastados y fortalezas cibernéticas, y se pelea contra horrores biomecánicos sacados de la mitología de la banda.",
+   "trailer": "https://youtube.com/embed/-ZtiSXzAJX8",
+   "metacritic": null,
+   "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3589910/3b59e256672a1d9cdebc255c5f81c3abcba38c3b/library_capsule_2x.jpg",
+   "gamepass": false,
+   "psplus": false,
+   "alta": "2026-12-01",
+   "url": "https://lanzamientos.lat/juegos/voivod-the-nuclear-warrior",
+   "noticias": [
+    {
+     "fecha": "2026-12-01",
+     "titulo": "SALE EL 26 DE ENERO DE 2027",
+     "texto": "Chaosmonger Studio le puso fecha con un tráiler: sale el 26 de enero de 2027 en PS5, Xbox Series, Switch y PC. La eShop ya tiene el día."
+    }
+   ]
+  },
+  {
+   "id": "hollow-home",
+   "titulo": "HOLLOW HOME",
+   "fecha": "2027-01-27",
+   "plataformas": [
+    "XBOX"
+   ],
+   "genero": [
+    "RPG",
+    "AVENTURA",
+    "SUPERVIVENCIA",
+    "INDIE"
+   ],
+   "desarrollador": "TWIGAMES",
+   "descripcion": "Un RPG de supervivencia narrativo en una ciudad sitiada. Maksym tiene 14 años: una mañana se despierta, su país fue invadido y está solo. No hay combate. Cada día hay que decidir en qué gastarlo, entre diálogos y misiones que se ramifican, cuidando la entereza del chico, y no todas las decisiones se pueden deshacer. La ciudad cambia día a día: edificios bombardeados, calles cortadas, barrios que se cierran y caras conocidas que desaparecen. Se basa en hechos reales de la invasión de Ucrania de 2022, lo hace un equipo de Kiev que vive esa guerra y tiene varios finales.",
+   "trailer": "https://youtube.com/embed/7kJiuQcSQC0",
+   "metacritic": null,
+   "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2362070/library_600x900.jpg",
+   "gamepass": false,
+   "psplus": false,
+   "alta": "2026-10-14",
+   "url": "https://lanzamientos.lat/juegos/hollow-home",
+   "noticias": [
+    {
+     "fecha": "2026-10-14",
+     "titulo": "SALE EL 27 DE ENERO DE 2027",
+     "texto": "Crunchy Leaf Games le puso fecha en Xbox Series, Xbox One y PC. La tienda de Xbox ya tiene la ficha, todavía sin día."
     }
    ]
   }

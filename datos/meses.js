@@ -43,7 +43,7 @@ const MESES_INTRO = [
   },
   {
     mes: "2026-12",
-    intro: "Diciembre arranca cargado: el 3 coinciden Rayman Legends Retold, Dragon Quest Monsters: El Reino Marchito, la edición de Switch 2 de Xenoblade Chronicles 3 y SOMBRAS: Negative Frames, y el 4 Monster Hunter Wilds llega a Switch 2. El 10 es el día más fuerte del mes, con El profesor Layton y el Nuevo Mundo a vapor, Attack on Titan 3 y Stage Tour, el regreso de los juegos de guitarra de plástico de la mano de los creadores de Guitar Hero. Además, más de veinte juegos anunciados para fin de año todavía no tienen día."
+    intro: "Diciembre arranca cargado: el 3 coinciden Rayman Legends Retold, Dragon Quest Monsters: El Reino Marchito, la edición de Switch 2 de Xenoblade Chronicles 3 y SOMBRAS: Negative Frames, y el 4 Monster Hunter Wilds llega a Switch 2. El 10 es el día más fuerte del mes, con El profesor Layton y el Nuevo Mundo a vapor, Attack on Titan 3 y Stage Tour, el regreso de los juegos de guitarra de plástico de la mano de los creadores de Guitar Hero. El último estreno del año es el 28, con Blightstone, un roguelike táctico, en PS5, PS4, Xbox y Switch."
   },
   {
     mes: "2027-01",

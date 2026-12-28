@@ -115,7 +115,8 @@ const NOTICIAS = [
     categoria: "ANUNCIOS",
     titulo: "MARVEL'S IRON MAN SALE EN 2027 EN PS5, XBOX SERIES Y PC",
     texto: "Electronic Arts y Motive, el estudio del remake de Dead Space, presentaron oficialmente Marvel's Iron Man para PS5, Xbox Series y PC con un primer avance. El tráiler completo, que se mostró ese mismo día, confirmó que sale en 2027, todavía sin día, y EA anunció un Marvel's Iron Man Direct para el 20 de enero de 2027, en YouTube y Disney+.\n\nEl juego se había anunciado en 2022 como una aventura de acción en tercera persona para un jugador, y hasta ahora no se había visto nada.",
-    fuente: "https://www.gematsu.com/2026/12/marvels-iron-man-announced-for-ps5-xbox-series-and-pc"
+    fuente: "https://www.gematsu.com/2026/12/marvels-iron-man-announced-for-ps5-xbox-series-and-pc",
+    juegos: ["marvels-iron-man"]
   },
   {
     id: "game-pass-diciembre-2026-primera-tanda",
@@ -254,7 +255,7 @@ const NOTICIAS = [
     titulo: "INDIE WORLD: WITCHBROOK SALE EL 28 DE ENERO Y SLIME RANCHER 2 LLEGA A SWITCH 2",
     texto: "Nintendo hizo un Indie World con más de veinte juegos para Switch 2 y Switch. Witchbrook, el simulador de vida de brujas de Chucklefish, sale el 28 de enero de 2027 también en PS5 y Xbox Series. Slime Rancher 2 llega a Switch 2 en enero, y Sword of the Sea, a Switch 2 y Xbox Series el 29 de octubre.\n\nCon día: Raccoin, Lost and Found Co. y Tanuki: Pon's Summer el 10 de noviembre, Spirit Crossing el 16, Everything is Crab el 26 de enero, Petal Runner el 8 de marzo, My Arms Are Longer Now el 11 y Super Battle Golf el 25. Bao Bao's Cozy Cleaning Services salió ese mismo día. Se anunciaron además R.E.P.O., City of None, Tenjutsu y Dumpster Gang, entre otros.",
     fuente: "https://www.nintendo.com/us/whatsnew/new-indie-world-showcase-features-cozy-and-chaotic-fun-for-nintendo-switch-2-and-nintendo-switch/",
-    juegos: ["witchbrook", "slime-rancher-2-switch-2", "sword-of-the-sea", "raccoin-chaos-max-edition", "spirit-crossing", "everything-is-crab", "petal-runner", "my-arms-are-longer-now", "super-battle-golf-switch-2", "repo", "city-of-none", "dumpster-gang"]
+    juegos: ["witchbrook", "slime-rancher-2-switch-2", "sword-of-the-sea", "raccoin-chaos-max-edition", "spirit-crossing", "everything-is-crab", "petal-runner", "my-arms-are-longer-now", "super-battle-golf", "repo", "city-of-none", "dumpster-gang"]
   },
   {
     id: "ea-cierra-bioware-2026",

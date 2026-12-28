@@ -58,6 +58,21 @@ un día sin pedir es cupo perdido. Lo que se mide (si salen de "sin indexar" las
 cambia por pedir otras. **Pedidas el 11/11:** las once primeras (de PS Plus a Aeruta); quedan
 Silver Palace, Dark Heresy, Hard West 2 y Hozy.
 
+## 28/12
+
+Las cinco nuevas, Super Battle Golf con fecha y las cuatro que quedaban del 18/12.
+
+- [ ] https://lanzamientos.lat/juegos/marvels-iron-man (nueva, 2027)
+- [ ] https://lanzamientos.lat/juegos/blightstone (nueva, sale hoy)
+- [ ] https://lanzamientos.lat/juegos/the-end-of-history (nueva, 11/1)
+- [ ] https://lanzamientos.lat/juegos/bounty-sisters (nueva, 14/1)
+- [ ] https://lanzamientos.lat/juegos/super-battle-golf (suma Switch 2 y fecha, 25/3)
+- [ ] https://lanzamientos.lat/juegos/ace-combat-8-wings-of-theve (demo gratis, quedó del 18/12)
+- [ ] https://lanzamientos.lat/juegos/exodus (7/4, quedó del 18/12)
+- [ ] https://lanzamientos.lat/juegos/the-apothecary-diaries-the-false-imperial-brother (18/3, quedó del 18/12)
+- [ ] https://lanzamientos.lat/juegos/grave-seasons (9/3, quedó del 18/12)
+- [ ] https://lanzamientos.lat/juegos/the-awakener-battle-tendency (nueva, salió hoy)
+
 ## 26/12
 
 Las nuevas y las que salieron esta semana, más las del 18/12 que hayan quedado sin pedir.
