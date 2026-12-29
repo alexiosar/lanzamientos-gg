@@ -43,7 +43,7 @@ const MESES_INTRO = [
   },
   {
     mes: "2026-12",
-    intro: "Diciembre arranca cargado: el 3 coinciden Rayman Legends Retold, Dragon Quest Monsters: El Reino Marchito, la edición de Switch 2 de Xenoblade Chronicles 3 y SOMBRAS: Negative Frames, y el 4 Monster Hunter Wilds llega a Switch 2. El 10 es el día más fuerte del mes, con El profesor Layton y el Nuevo Mundo a vapor, Attack on Titan 3 y Stage Tour, el regreso de los juegos de guitarra de plástico de la mano de los creadores de Guitar Hero. El último estreno del año es el 28, con Blightstone, un roguelike táctico, en PS5, PS4, Xbox y Switch."
+    intro: "Diciembre arranca cargado: el 3 coinciden Rayman Legends Retold, Dragon Quest Monsters: El Reino Marchito, la edición de Switch 2 de Xenoblade Chronicles 3 y SOMBRAS: Negative Frames, y el 4 Monster Hunter Wilds llega a Switch 2. El 10 es el día más fuerte del mes, con El profesor Layton y el Nuevo Mundo a vapor, Attack on Titan 3 y Stage Tour, el regreso de los juegos de guitarra de plástico de la mano de los creadores de Guitar Hero. Los últimos estrenos del año son Blightstone, un roguelike táctico, el 28 en PS5, PS4, Xbox y Switch, y Ghost Keeper, el 29 en Xbox."
   },
   {
     mes: "2027-01",
@@ -51,7 +51,7 @@ const MESES_INTRO = [
   },
   {
     mes: "2027-02",
-    intro: "Febrero de 2027 es de los meses más fuertes del año. El 23 llega Fable a Xbox y PS5, y antes, el 4, salen Metro 2039 y Romancing SaGa 3: Destinies United, y el 12 Tomb Raider: Legacy of Atlantis. El 18 es el turno de Persona 4 Revival, y el 25 cierran la edición de Switch 2 de Hyrule Warriors: La era del cataclismo y Atelier Karia."
+    intro: "Febrero de 2027 es de los meses más fuertes del año. El 23 llega Fable a Xbox y PS5, y antes, el 4, salen Metro 2039 y Romancing SaGa 3: Destinies United, y el 12 Tomb Raider: Legacy of Atlantis. El 18 es el turno de Persona 4 Revival, y el 25 cierran Warhammer 40,000: Dark Heresy, que iba a salir en enero, la edición de Switch 2 de Hyrule Warriors: La era del cataclismo y Atelier Karia."
   },
   {
     mes: "2027-03",

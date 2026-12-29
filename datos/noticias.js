@@ -55,6 +55,15 @@
 
 const NOTICIAS = [
   {
+    id: "ea-play-game-pass-salidas-2027",
+    fecha: "2026-12-28",
+    categoria: "SUSCRIPCIONES",
+    titulo: "MADDEN NFL 25, COLLEGE FOOTBALL 25 Y SEA OF SOLITUDE SE VAN DE EA PLAY Y DE GAME PASS ULTIMATE",
+    texto: "Electronic Arts puso fecha a las primeras salidas de 2027 de EA Play. EA Sports College Football 25 se va el 14 de enero, en PS5 y Xbox Series; Sea of Solitude, el 15 de febrero, en PS4, Xbox One y PC; y Madden NFL 25, el 16 de marzo, en todas las plataformas.\n\nComo EA Play viene incluido en Game Pass Ultimate, ese mismo día dejan de estar también ahí.",
+    fuente: "https://www.ea.com/ea-play/terms/service-games-updates",
+    imagen: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1225590/library_600x900_2x.jpg"
+  },
+  {
     id: "inazuma-eleven-re-retrasado",
     fecha: "2026-12-23",
     categoria: "RETRASOS",

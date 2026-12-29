@@ -58,20 +58,33 @@ un día sin pedir es cupo perdido. Lo que se mide (si salen de "sin indexar" las
 cambia por pedir otras. **Pedidas el 11/11:** las once primeras (de PS Plus a Aeruta); quedan
 Silver Palace, Dark Heresy, Hard West 2 y Hozy.
 
+## 29/12
+
+Las cuatro nuevas, los dos debuts en Metacritic y las dos que cambiaron de fecha.
+
+- [ ] https://lanzamientos.lat/juegos/path-of-exile-2 (debuta con 89)
+- [ ] https://lanzamientos.lat/juegos/warhammer-40000-dark-heresy (se retrasó al 25/2)
+- [ ] https://lanzamientos.lat/juegos/slime-rancher-2-switch-2 (12/1, fecha confirmada)
+- [ ] https://lanzamientos.lat/juegos/ghost-keeper-xbox (nueva, salió hoy)
+- [ ] https://lanzamientos.lat/juegos/ghost-keeper (nueva, PS5 desde el 8/12)
+- [ ] https://lanzamientos.lat/juegos/rogue-flight-switch-2 (nueva, salió el 28/12)
+- [ ] https://lanzamientos.lat/juegos/caladrius-2-dark-element (nueva, 27/1)
+- [ ] https://lanzamientos.lat/juegos/spirit-crossing (debuta con 74)
+
 ## 28/12
 
-Las cinco nuevas, Super Battle Golf con fecha y las cuatro que quedaban del 18/12.
+Las cinco nuevas, Super Battle Golf con fecha y las cuatro que quedaban del 18/12. Pedidas las diez el 29/12.
 
-- [ ] https://lanzamientos.lat/juegos/marvels-iron-man (nueva, 2027)
-- [ ] https://lanzamientos.lat/juegos/blightstone (nueva, sale hoy)
-- [ ] https://lanzamientos.lat/juegos/the-end-of-history (nueva, 11/1)
-- [ ] https://lanzamientos.lat/juegos/bounty-sisters (nueva, 14/1)
-- [ ] https://lanzamientos.lat/juegos/super-battle-golf (suma Switch 2 y fecha, 25/3)
-- [ ] https://lanzamientos.lat/juegos/ace-combat-8-wings-of-theve (demo gratis, quedó del 18/12)
-- [ ] https://lanzamientos.lat/juegos/exodus (7/4, quedó del 18/12)
-- [ ] https://lanzamientos.lat/juegos/the-apothecary-diaries-the-false-imperial-brother (18/3, quedó del 18/12)
-- [ ] https://lanzamientos.lat/juegos/grave-seasons (9/3, quedó del 18/12)
-- [ ] https://lanzamientos.lat/juegos/the-awakener-battle-tendency (nueva, salió hoy)
+- [x] https://lanzamientos.lat/juegos/marvels-iron-man (nueva, 2027)
+- [x] https://lanzamientos.lat/juegos/blightstone (nueva, sale hoy)
+- [x] https://lanzamientos.lat/juegos/the-end-of-history (nueva, 11/1)
+- [x] https://lanzamientos.lat/juegos/bounty-sisters (nueva, 14/1)
+- [x] https://lanzamientos.lat/juegos/super-battle-golf (suma Switch 2 y fecha, 25/3)
+- [x] https://lanzamientos.lat/juegos/ace-combat-8-wings-of-theve (demo gratis, quedó del 18/12)
+- [x] https://lanzamientos.lat/juegos/exodus (7/4, quedó del 18/12)
+- [x] https://lanzamientos.lat/juegos/the-apothecary-diaries-the-false-imperial-brother (18/3, quedó del 18/12)
+- [x] https://lanzamientos.lat/juegos/grave-seasons (9/3, quedó del 18/12)
+- [x] https://lanzamientos.lat/juegos/the-awakener-battle-tendency (nueva, salió hoy)
 
 ## 26/12
 

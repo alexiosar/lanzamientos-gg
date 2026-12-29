@@ -6,7 +6,35 @@
     <atom:link href="https://lanzamientos.lat/rss.xml" rel="self" type="application/rss+xml"/>
     <description>Novedades del calendario de lanzamientos de videojuegos en español: debuts, puntajes, retrasos y anuncios para PS5, PS4, Xbox, Switch y Switch 2.</description>
     <language>es</language>
-    <lastBuildDate>Mon, 28 Dec 2026 18:16:22 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 15:56:08 +0000</lastBuildDate>
+    <item>
+      <title>SPIRIT CROSSING: DEBUTA CON 74 EN METACRITIC</title>
+      <link>https://lanzamientos.lat/juegos/spirit-crossing</link>
+      <guid isPermaLink="false">spirit-crossing-2026-12-29</guid>
+      <pubDate>Tue, 29 Dec 2026 12:00:00 +0000</pubDate>
+      <description>Tres de las cuatro reseñas son positivas, con notas de 76 y 80. La más baja es el 60 de Siliconera, que lo encontró tedioso por los límites diarios y los costos, y cree que puede mejorar con parches. — SPIRIT CROSSING para SWITCH / SWITCH 2.</description>
+    </item>
+    <item>
+      <title>WARHAMMER 40,000: DARK HERESY: SE RETRASA AL 25 DE FEBRERO</title>
+      <link>https://lanzamientos.lat/juegos/warhammer-40000-dark-heresy</link>
+      <guid isPermaLink="false">warhammer-40000-dark-heresy-2026-12-29</guid>
+      <pubDate>Tue, 29 Dec 2026 12:00:00 +0000</pubDate>
+      <description>Owlcat Games lo corrió cuatro semanas en PS5, Xbox Series y PC para tener más tiempo de pulir las mecánicas. El estudio también adelantó que trabaja para llevarlo a más público y que lo va a contar en otro anuncio. La versión de Switch 2 sigue para más adelante. — WARHAMMER 40,000: DARK HERESY para PS5 / XBOX.</description>
+    </item>
+    <item>
+      <title>PATH OF EXILE 2: DEBUTA CON 89 EN METACRITIC</title>
+      <link>https://lanzamientos.lat/juegos/path-of-exile-2</link>
+      <guid isPermaLink="false">path-of-exile-2-2026-12-29</guid>
+      <pubDate>Tue, 29 Dec 2026 12:00:00 +0000</pubDate>
+      <description>Las primeras siete reseñas de la versión 1.0 son todas positivas y van de 80 a 95. PC Gamer y Oyungezer le pusieron la nota más alta. El reparo que más se repite es lo mucho que cuesta entender la progresión al empezar. — PATH OF EXILE 2 para PS5 / XBOX.</description>
+    </item>
+    <item>
+      <title>GHOST KEEPER: YA ESTÁ EN XBOX</title>
+      <link>https://lanzamientos.lat/juegos/ghost-keeper-xbox</link>
+      <guid isPermaLink="false">ghost-keeper-xbox-2026-12-29</guid>
+      <pubDate>Tue, 29 Dec 2026 12:00:00 +0000</pubDate>
+      <description>Salió hoy en Xbox Series a 14,99 dólares, tres semanas después que en PS5. — GHOST KEEPER para XBOX.</description>
+    </item>
     <item>
       <title>BLOODRAYNE: DEFINITIVE COLLECTION: SIGUE EN RESERVA</title>
       <link>https://lanzamientos.lat/juegos/bloodrayne-definitive-collection</link>
@@ -71,6 +99,20 @@
       <description>El juego sigue en acceso anticipado en Xbox y en PC. La de PC sumó en noviembre una zona y jefes nuevos, y en diciembre textos en español. — VAPOR WORLD: OVER THE MIND para XBOX.</description>
     </item>
     <item>
+      <title>SLIME RANCHER 2: SALE EL 12 DE ENERO EN SWITCH 2</title>
+      <link>https://lanzamientos.lat/juegos/slime-rancher-2-switch-2</link>
+      <guid isPermaLink="false">slime-rancher-2-switch-2-2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 +0000</pubDate>
+      <description>Monomi Park confirmó el día. Es sólo digital y trae un juguete para el rancho que no está en las otras consolas, el Glo Glo Squiggle. — SLIME RANCHER 2 para SWITCH 2.</description>
+    </item>
+    <item>
+      <title>WARHOUNDS: UN PARCHE ARREGLA EL MAL ESTRENO EN XBOX</title>
+      <link>https://lanzamientos.lat/juegos/warhounds</link>
+      <guid isPermaLink="false">warhounds-2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 +0000</pubDate>
+      <description>La versión de Xbox salió con fallas de cámara y controles, errores gráficos y cierres, y el estudio pidió disculpas al día siguiente. La actualización corrige la cámara y los controles, y baja la instalación de unos 100 GB a 18 GB. Algunos jugadores todavía reportan cierres. — WARHOUNDS para XBOX.</description>
+    </item>
+    <item>
       <title>BLIGHTSTONE: YA ESTÁ EN CONSOLAS</title>
       <link>https://lanzamientos.lat/juegos/blightstone</link>
       <guid isPermaLink="false">blightstone-2026-12-28</guid>
@@ -97,6 +139,29 @@
       <guid isPermaLink="false">bounty-sisters-2026-12-28</guid>
       <pubDate>Mon, 28 Dec 2026 12:00:00 +0000</pubDate>
       <description>Aksys Games lo edita en digital, a 29,99 dólares en la eShop, y en formato físico en su propia tienda. En Japón salió en diciembre de 2025 y ya tiene una secuela anunciada, Bounty Sisters 2, todavía sin fecha. — BOUNTY SISTERS para SWITCH.</description>
+    </item>
+    <item>
+      <title>ROGUE FLIGHT: YA ESTÁ EN SWITCH 2</title>
+      <link>https://lanzamientos.lat/juegos/rogue-flight-switch-2</link>
+      <guid isPermaLink="false">rogue-flight-switch-2-2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 +0000</pubDate>
+      <description>Salió el 28 de diciembre en la eShop, a 19,99 dólares, como un juego aparte del de Switch. La tienda no detalla qué mejoras tiene. — ROGUE FLIGHT para SWITCH 2.</description>
+    </item>
+    <item>
+      <title>CALADRIUS 2: DARK ELEMENT: TIENE EDICIÓN FÍSICA PARA SWITCH</title>
+      <link>https://lanzamientos.lat/juegos/caladrius-2-dark-element</link>
+      <guid isPermaLink="false">caladrius-2-dark-element-2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 +0000</pubDate>
+      <description>Se abrió la reserva en caja para Switch, con una edición común y una de lujo que suma un exhibidor, un sticker para el Joy-Con y tarjetas de arte. — CALADRIUS 2: DARK ELEMENT para PS5 / SWITCH.</description>
+    </item>
+    <item>
+      <title>MADDEN NFL 25, COLLEGE FOOTBALL 25 Y SEA OF SOLITUDE SE VAN DE EA PLAY Y DE GAME PASS ULTIMATE</title>
+      <link>https://lanzamientos.lat/noticias</link>
+      <guid isPermaLink="false">ea-play-game-pass-salidas-2027</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 +0000</pubDate>
+      <description>Electronic Arts puso fecha a las primeras salidas de 2027 de EA Play. EA Sports College Football 25 se va el 14 de enero, en PS5 y Xbox Series; Sea of Solitude, el 15 de febrero, en PS4, Xbox One y PC; y Madden NFL 25, el 16 de marzo, en todas las plataformas.
+
+Como EA Play viene incluido en Game Pass Ultimate, ese mismo día dejan de estar también ahí.</description>
     </item>
     <item>
       <title>HUBERT: DEBUTA CON 65 EN METACRITIC</title>
@@ -229,69 +294,6 @@ Sea of Sorrow, además, recibió un segundo parche en PC, que llega a consolas a
       <description>GSC Game World abrió los mods de S.T.A.L.K.E.R. 2: Heart of Chornobyl en PS5. Se buscan y se instalan desde el menú del propio juego, con un solo botón, y ya están los más populares.
 
 Hay de todo tipo: balística más dura para que cada tiroteo cueste, catorce climas distintos, mutantes peores cuando cae la noche, misiones secundarias para elegir y cambios chicos, como poder cargar más peso. El estudio dice que van a seguir sumando.</description>
-    </item>
-    <item>
-      <title>ACE COMBAT 8: WINGS OF THEVE: YA HAY DEMO GRATIS</title>
-      <link>https://lanzamientos.lat/juegos/ace-combat-8-wings-of-theve</link>
-      <guid isPermaLink="false">ace-combat-8-wings-of-theve-2026-12-18</guid>
-      <pubDate>Fri, 18 Dec 2026 12:00:00 +0000</pubDate>
-      <description>Ya se puede descargar una demo gratuita en PS5, Xbox Series y PC. Trae el comienzo de la campaña, desde el prólogo hasta la misión 4, y lo avanzado se conserva al pasar al juego completo. El modo en línea no está incluido. — ACE COMBAT 8: WINGS OF THEVE para XBOX / PS5.</description>
-    </item>
-    <item>
-      <title>007 FIRST LIGHT: HABRÁ SECUELA</title>
-      <link>https://lanzamientos.lat/juegos/007-first-light</link>
-      <guid isPermaLink="false">007-first-light-2026-12-18</guid>
-      <pubDate>Fri, 18 Dec 2026 12:00:00 +0000</pubDate>
-      <description>IO Interactive confirmó que ya trabaja en una secuela de 007 First Light junto a Amazon MGM Studios. Todavía no hay fecha, historia ni elenco. El primero lleva más de cinco millones de copias vendidas y en Switch 2 sale el 18 de marzo. — 007 FIRST LIGHT para SWITCH 2.</description>
-    </item>
-    <item>
-      <title>DRAGON QUEST MONSTERS: EL REINO MARCHITO: ACTUALIZACIÓN GRATUITA A PRINCIPIOS DE ENERO</title>
-      <link>https://lanzamientos.lat/juegos/dragon-quest-monsters-the-withered-world</link>
-      <guid isPermaLink="false">dragon-quest-monsters-the-withered-world-2026-12-18</guid>
-      <pubDate>Fri, 18 Dec 2026 12:00:00 +0000</pubDate>
-      <description>Square Enix anunció una actualización gratuita para principios de enero de 2027, todavía sin día. Suma una mazmorra que cambia en cada visita, un desafío nuevo, funciones para la arena de combate y tres monstruos de rango alto. — DRAGON QUEST MONSTERS: EL REINO MARCHITO para SWITCH 2 / SWITCH / PS5 / XBOX.</description>
-    </item>
-    <item>
-      <title>SOMBRAS: NEGATIVE FRAMES: TAMBIÉN ESTÁ EN XBOX</title>
-      <link>https://lanzamientos.lat/juegos/sombras-negative-frames</link>
-      <guid isPermaLink="false">sombras-negative-frames-2026-12-18</guid>
-      <pubDate>Fri, 18 Dec 2026 12:00:00 +0000</pubDate>
-      <description>El juego de fotografía y terror de Maboroshi Artworks también se puede comprar en la tienda de Xbox, a 19,99 dólares. Es el segundo del estudio, después de Last Time I Saw You. — SOMBRAS: NEGATIVE FRAMES para SWITCH 2 / PS5 / XBOX.</description>
-    </item>
-    <item>
-      <title>FATE/EXTRA RECORD: YA HAY DEMO EN PS5</title>
-      <link>https://lanzamientos.lat/juegos/fate-extra-record</link>
-      <guid isPermaLink="false">fate-extra-record-2026-12-18</guid>
-      <pubDate>Fri, 18 Dec 2026 12:00:00 +0000</pubDate>
-      <description>La demo deja jugar la primera semana completa de la historia, con cualquiera de los dos protagonistas y con Saber, Archer o Caster, y la partida se puede seguir en el juego completo. De regalo trae el traje Moon Cancer, el que Hakuno Kishinami usa en Fate/Grand Order. El juego sale el 28 de enero. — FATE/EXTRA RECORD para PS5 / PS4 / SWITCH 2 / SWITCH.</description>
-    </item>
-    <item>
-      <title>GTA VI ARRASA EN LOS PREMIOS DEL PLAYSTATION BLOG</title>
-      <link>https://lanzamientos.lat/noticias</link>
-      <guid isPermaLink="false">ps-blog-juego-del-ano-2026</guid>
-      <pubDate>Fri, 18 Dec 2026 12:00:00 +0000</pubDate>
-      <description>Los lectores del PlayStation Blog votaron lo mejor de 2026 y Grand Theft Auto VI ganó nueve de las diecinueve categorías, entre ellas mejor juego de PS5, historia, dirección de arte, banda sonora y personaje nuevo, por Lucia Caminos. Rockstar, además, quedó como estudio del año. En juego de PS5 lo siguieron Resident Evil Requiem, Control Resonant y Ace Combat 8. Call of Duty: Modern Warfare 4 ganó en multijugador, Hades II en independiente y The Witcher 3: Wild Hunt — Remastered en relanzamiento. Lo más esperado de 2027 en adelante es The Witcher 4, seguido por God of War Laufey, Resident Evil Veronica y Final Fantasy VII Revelation.</description>
-    </item>
-    <item>
-      <title>THE LEGEND OF HEROES: TRAILS FROM ZERO: FALCOM ANUNCIA UN REMAKE COMPLETO</title>
-      <link>https://lanzamientos.lat/juegos/the-legend-of-heroes-trails-from-zero</link>
-      <guid isPermaLink="false">the-legend-of-heroes-trails-from-zero-2026-12-17</guid>
-      <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
-      <description>Falcom confirmó que prepara remakes completos de Trails from Zero y de Trails in the Sky the 3rd, como el que ya hizo con el primer Trails in the Sky. Lo de esta ficha es la reedición del original que salió en septiembre en PS5 y Switch 2. — THE LEGEND OF HEROES: TRAILS FROM ZERO para SWITCH 2 / PS5.</description>
-    </item>
-    <item>
-      <title>STRANGER THAN HEAVEN: YA HAY DEMO EN PS5 Y XBOX</title>
-      <link>https://lanzamientos.lat/juegos/stranger-than-heaven</link>
-      <guid isPermaLink="false">stranger-than-heaven-2026-12-17</guid>
-      <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
-      <description>Ya se puede descargar en PS5 y Xbox Series una demo gratuita con el prólogo, que transcurre en la ciudad de Kokura en 1915. La partida guardada se puede seguir en el juego completo, y hacerlo desbloquea un arma exclusiva, el Bamboo Bokuto. El juego sale el 15 de enero de 2027. — STRANGER THAN HEAVEN para PS5 / XBOX.</description>
-    </item>
-    <item>
-      <title>CURSE OF THE CRIMSON STAG: TAMBIÉN SALE EL 18 DE ENERO EN PS5</title>
-      <link>https://lanzamientos.lat/juegos/curse-of-the-crimson-stag</link>
-      <guid isPermaLink="false">curse-of-the-crimson-stag-2026-12-17</guid>
-      <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
-      <description>La PS Store ya lo tiene en preventa para el 18 de enero de 2027, el mismo día que en Xbox. La versión de Switch todavía no tiene día. — CURSE OF THE CRIMSON STAG para PS5 / XBOX.</description>
     </item>
   </channel>
 </rss>

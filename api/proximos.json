@@ -2,73 +2,40 @@
  "sitio": "LANZAMIENTOS.LAT",
  "descripcion": "Calendario de lanzamientos de videojuegos en español para PS5, PS4, Xbox, Switch y Switch 2.",
  "url": "https://lanzamientos.lat",
- "generado": "2026-12-28T18:16:22+00:00",
+ "generado": "2026-12-29T15:56:08+00:00",
  "licencia": "Uso libre citando la fuente con un enlace a lanzamientos.lat",
  "contacto": "contacto@lanzamientos.lat",
- "desde": "2026-12-28",
- "hasta": "2027-01-27",
- "total": 34,
+ "desde": "2026-12-29",
+ "hasta": "2027-01-28",
+ "total": 43,
  "juegos": [
   {
-   "id": "blightstone",
-   "titulo": "BLIGHTSTONE",
-   "fecha": "2026-12-28",
-   "relanzamiento": "En PC desde octubre de 2026",
+   "id": "ghost-keeper-xbox",
+   "titulo": "GHOST KEEPER",
+   "fecha": "2026-12-29",
+   "relanzamiento": "En PC desde julio de 2026 y en PS5 desde el 8 de diciembre — esta fecha corresponde a la versión de Xbox",
    "plataformas": [
-    "PS5",
-    "PS4",
-    "XBOX",
-    "SWITCH"
+    "XBOX"
    ],
    "genero": [
     "ESTRATEGIA",
-    "ROGUELIKE",
-    "POR TURNOS"
+    "CASUAL",
+    "INDIE"
    ],
-   "desarrollador": "UNFINISHED PIXEL",
-   "descripcion": "Un roguelike táctico por turnos de fantasía oscura. Hay que escoltar y proteger el Cristal de Earthglass hasta la Grieta Infernal, el único lugar donde se puede destruir al demonio Korghul. No hay casillas: los personajes se mueven libremente por el escenario, se cubren en el pasto alto o lo prenden fuego, y juntan enemigos en el agua para electrocutarlos. El clima también cuenta, con niebla que tapa el campo y viento que desvía los tiros. Tiene textos en español.",
-   "trailer": "https://youtube.com/embed/qt5OlecYZYw",
+   "desarrollador": "QUEST CRAFT",
+   "descripcion": "La versión de Xbox Series de este juego de estrategia victoriano y un poco macabro. El objetivo es espantar gente: se arma un equipo de criaturas, se lo despliega en escenarios como un pueblo o las cloacas y se combinan sus poderes para subir el miedo de los vivos sin que la Hermandad las atrape. Entre los secuaces hay desde fantasmas clásicos hasta Ratahell, un señor de las ratas que llena los pisos de roedores. Está traducido al español.",
+   "trailer": "https://youtube.com/embed/7CNcUojsd7c",
    "metacritic": null,
-   "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2832280/library_600x900_2x.jpg",
+   "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2708880/library_600x900_2x.jpg",
    "gamepass": false,
    "psplus": false,
-   "alta": "2026-12-28",
-   "url": "https://lanzamientos.lat/juegos/blightstone",
+   "alta": "2026-12-29",
+   "url": "https://lanzamientos.lat/juegos/ghost-keeper-xbox",
    "noticias": [
     {
-     "fecha": "2026-12-28",
-     "titulo": "YA ESTÁ EN CONSOLAS",
-     "texto": "Salió hoy en PS5, PS4, Xbox y Switch. En la eShop de Estados Unidos cuesta 19,99 dólares. En PC dejó el acceso anticipado el 16 de octubre, después de una reforma grande que lo hizo más directo y rejugable."
-    }
-   ]
-  },
-  {
-   "id": "the-awakener-battle-tendency",
-   "titulo": "THE AWAKENER: BATTLE TENDENCY",
-   "fecha": "2026-12-28",
-   "relanzamiento": "En PC desde mayo de 2026",
-   "plataformas": [
-    "PS5"
-   ],
-   "genero": [
-    "ACCION",
-    "RPG",
-    "HACK AND SLASH"
-   ],
-   "desarrollador": "TANER GAMES",
-   "descripcion": "Un hack and slash en tercera persona con botín al estilo Diablo. Los protagonistas entran al Reino del Espejo, un mundo deformado por los ecos del destino, y pelean contra hordas enormes y jefes hasta llegar al Rey de la Erosión. Cada personaje tiene su arma y su estilo, el equipo sale con atributos al azar y alcanza para armar combinaciones muy distintas. Se puede jugar de a dos en la misma consola, dura entre 20 y 50 horas y tiene textos en español.",
-   "trailer": "https://youtube.com/embed/qQxk26XTapQ",
-   "metacritic": null,
-   "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3742830/efb0b6e827f72b293069adc87841e4039de0a460/library_capsule_2x.jpg",
-   "gamepass": false,
-   "psplus": false,
-   "alta": "2026-12-28",
-   "url": "https://lanzamientos.lat/juegos/the-awakener-battle-tendency",
-   "noticias": [
-    {
-     "fecha": "2026-12-28",
-     "titulo": "SALIÓ EN PS5",
-     "texto": "Ya se puede comprar en la PlayStation Store. En PC salió en mayo y en octubre recibió la versión 2.0, que sumó dos personajes, compañeros reclutables y más opciones de equipo."
+     "fecha": "2026-12-29",
+     "titulo": "YA ESTÁ EN XBOX",
+     "texto": "Salió hoy en Xbox Series a 14,99 dólares, tres semanas después que en PS5."
     }
    ]
   },
@@ -162,6 +129,42 @@
      "fecha": "2026-12-28",
      "titulo": "SALE EL 11 DE ENERO EN PS5 Y XBOX",
      "texto": "La versión de consolas llega el mismo día en que el juego deja el acceso anticipado en PC, después de poco más de un año. Lo anunció WorldMap, la editora. La versión 1.0 suma control con joystick."
+    }
+   ]
+  },
+  {
+   "id": "slime-rancher-2-switch-2",
+   "titulo": "SLIME RANCHER 2",
+   "fecha": "2027-01-12",
+   "relanzamiento": "En PC y Xbox desde 2022 — esta es la edición de Switch 2",
+   "duracion": "≈ 21 h (historia) · 48 h (completo)",
+   "plataformas": [
+    "SWITCH2"
+   ],
+   "genero": [
+    "AVENTURA",
+    "SIMULACION",
+    "CASUAL"
+   ],
+   "desarrollador": "MONOMI PARK",
+   "descripcion": "La secuela de Slime Rancher: Beatrix LeBeau cruza el Mar de Slime hasta Rainbow Island, una isla llena de misterios antiguos y de slimes nuevos para atrapar y criar en su rancho.",
+   "trailer": "https://youtube.com/embed/fjrksrEn7-Y",
+   "metacritic": null,
+   "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1657630/library_600x900_2x.jpg",
+   "gamepass": false,
+   "psplus": false,
+   "alta": "2026-10-28",
+   "url": "https://lanzamientos.lat/juegos/slime-rancher-2-switch-2",
+   "noticias": [
+    {
+     "fecha": "2026-12-28",
+     "titulo": "SALE EL 12 DE ENERO EN SWITCH 2",
+     "texto": "Monomi Park confirmó el día. Es sólo digital y trae un juguete para el rancho que no está en las otras consolas, el Glo Glo Squiggle."
+    },
+    {
+     "fecha": "2026-10-28",
+     "titulo": "LLEGA A SWITCH 2 EN ENERO",
+     "texto": "Se anunció en el Indie World de Nintendo para enero de 2027, todavía sin día."
     }
    ]
   },
@@ -1065,6 +1068,291 @@
      "texto": "Crunchy Leaf Games le puso fecha en Xbox Series, Xbox One y PC. La tienda de Xbox ya tiene la ficha, todavía sin día."
     }
    ]
+  },
+  {
+   "id": "caladrius-2-dark-element",
+   "titulo": "CALADRIUS 2: DARK ELEMENT",
+   "fecha": "2027-01-27",
+   "plataformas": [
+    "PS5",
+    "SWITCH"
+   ],
+   "genero": [
+    "SHOOTER",
+    "ARCADE",
+    "ANIME"
+   ],
+   "desarrollador": "MOSS",
+   "descripcion": "La secuela de Caladrius, un matamarcianos en 2D de los que llenan la pantalla de balas, con ambientación gótica y protagonistas nuevas. Lo hace Moss, el estudio de Raiden. Cada personaje combina el disparo común con tres ataques elementales que se alternan según el enemigo, y vuelve el Shame Break, que les rompe la ropa a jefes y heroínas a medida que reciben daño. Se puede jugar de a dos en la misma consola. Está en inglés y japonés, sin textos en español.",
+   "trailer": "https://youtube.com/embed/Up1jzoRMuC8",
+   "metacritic": null,
+   "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5571930/7ec5f430f009d6f15b27c4af4ed2ddd8f1fcd6da/library_capsule_2x.jpg",
+   "gamepass": false,
+   "psplus": false,
+   "alta": "2026-12-29",
+   "url": "https://lanzamientos.lat/juegos/caladrius-2-dark-element",
+   "noticias": [
+    {
+     "fecha": "2026-12-28",
+     "titulo": "TIENE EDICIÓN FÍSICA PARA SWITCH",
+     "texto": "Se abrió la reserva en caja para Switch, con una edición común y una de lujo que suma un exhibidor, un sticker para el Joy-Con y tarjetas de arte."
+    },
+    {
+     "fecha": "2026-12-07",
+     "titulo": "SE CORRE AL 27 DE ENERO",
+     "texto": "Iba a salir el 10 de diciembre y H2 Interactive lo pasó al 27 de enero en PS5, Switch y PC. La PlayStation Store ya tiene el día."
+    }
+   ]
+  },
+  {
+   "id": "tropico-7",
+   "titulo": "TROPICO 7",
+   "fecha": "2027-01-28",
+   "plataformas": [
+    "PS5",
+    "XBOX",
+    "SWITCH2"
+   ],
+   "genero": [
+    "ESTRATEGIA",
+    "SIMULACION"
+   ],
+   "desarrollador": "GAMING MINDS STUDIOS",
+   "descripcion": "Vuelve El Presidente, el dictador con humor de la saga Tropico. Esta vez se construye una nación en un archipiélago y se la lleva a través de los siglos, y el terreno se modela a gusto: literalmente, se mueven montañas. Se planifican ciudades complejas, se atienden las necesidades de los tropicanos, se le dan órdenes precisas al ejército y se vigila a los rivales del consejo, sin descuidar la cuenta en el banco suizo. Penúltimo, como siempre, complica las cosas.",
+   "trailer": "https://youtube.com/embed/6KXyO3uaFRk",
+   "metacritic": null,
+   "imagen": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/coab61.jpg",
+   "gamepass": false,
+   "psplus": false,
+   "alta": "2026-09-17",
+   "url": "https://lanzamientos.lat/juegos/tropico-7",
+   "noticias": [
+    {
+     "fecha": "2026-12-22",
+     "titulo": "LA VERSIÓN DE SWITCH 2 SALE EL MISMO DÍA",
+     "texto": "La eShop lista la Special Edition de Switch 2 para el 28 de enero, junto con las de PS5 y Xbox."
+    }
+   ]
+  },
+  {
+   "id": "metroid-ravenous",
+   "titulo": "METROID RAVENOUS",
+   "fecha": "2027-01-28",
+   "plataformas": [
+    "SWITCH2"
+   ],
+   "genero": [
+    "ACCION",
+    "AVENTURA",
+    "PLATAFORMA"
+   ],
+   "desarrollador": "NINTENDO",
+   "descripcion": "Samus Aran vuelve en el primer Metroid pensado para Switch 2, anunciado en el Direct de septiembre de 2026 con fecha ya puesta. Nintendo mostró poco: un planeta nuevo, la exploración y el rastreo de siempre, y algo que devora lo que toca.",
+   "trailer": "https://youtube.com/embed/2fezEO5knDg",
+   "metacritic": null,
+   "imagen": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/cocvb8.jpg",
+   "gamepass": false,
+   "psplus": false,
+   "alta": "2026-09-09",
+   "url": "https://lanzamientos.lat/juegos/metroid-ravenous",
+   "noticias": [
+    {
+     "fecha": "2026-12-15",
+     "titulo": "NINTENDO DIRECT DEDICADO EL 7 DE ENERO",
+     "texto": "Nintendo va a transmitir un Direct dedicado a Metroid Ravenous el 7 de enero de 2027 a las 11 de la mañana de Buenos Aires, tres semanas antes de que salga el juego, el 28 de enero."
+    },
+    {
+     "fecha": "2026-09-09",
+     "titulo": "SALE EL 28 DE ENERO, CON EDICIÓN ESPECIAL Y AMIIBO",
+     "texto": "Nintendo lo anunció en el Direct del 9 de septiembre como el nuevo Metroid en 2D, el primero de ese estilo desde Metroid Dread, de 2021. Sale sólo en Switch 2, y el mismo día llegan una edición especial y una línea de amiibo. Nintendo no dijo qué estudio lo hace."
+    }
+   ]
+  },
+  {
+   "id": "until-dawn-2",
+   "titulo": "UNTIL DAWN 2",
+   "fecha": "2027-01-28",
+   "plataformas": [
+    "PS5"
+   ],
+   "genero": [
+    "HORROR",
+    "AVENTURA",
+    "NOVELA VISUAL"
+   ],
+   "desarrollador": "FIRESPRITE",
+   "descripcion": "La secuela del terror de decisiones de 2015, donde cada elección define quién llega vivo al final y quién no. Esta vez el grupo es Dead True, ocho youtubers que se hicieron conocidos fingiendo encuentros con fantasmas, y el destino es Akishima, una isla del Pacífico Sur abandonada desde que un resort de lujo cerró en circunstancias raras en los setenta.",
+   "trailer": "https://youtube.com/embed/uQQywJ1Hotk",
+   "metacritic": null,
+   "imagen": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/coctve.jpg",
+   "gamepass": false,
+   "psplus": false,
+   "alta": "2026-09-09",
+   "url": "https://lanzamientos.lat/juegos/until-dawn-2",
+   "noticias": [
+    {
+     "fecha": "2026-09-03",
+     "titulo": "SALE EL 28 DE ENERO, CON GUION COMPARTIDO CON LOS CREADORES DE DISPATCH",
+     "texto": "Sony le puso fecha en el State of Play de septiembre, tres meses después de anunciarla. La hace Firesprite, y la historia se escribió con AdHoc Studio, el estudio de Dispatch. Arranca en el sanatorio Blackwood del primer juego y vuelve Peter Stormare como el doctor Hill. La reserva abrió el 10 de septiembre, con una edición Digital Deluxe que suma trajes de neón para el grupo y un modo que repasa cada muerte posible."
+    }
+   ]
+  },
+  {
+   "id": "fate-extra-record",
+   "titulo": "FATE/EXTRA RECORD",
+   "fecha": "2027-01-28",
+   "plataformas": [
+    "PS5",
+    "PS4",
+    "SWITCH2",
+    "SWITCH"
+   ],
+   "genero": [
+    "RPG",
+    "ANIME",
+    "POR TURNOS"
+   ],
+   "desarrollador": "TYPE-MOON",
+   "descripcion": "La nueva versión de Fate/EXTRA, el RPG de PSP de 2010. En SE.RA.PH, un mundo digital escondido en la Luna, 128 parejas de Master y Servant pelean a muerte una Guerra del Santo Grial por un artefacto capaz de conceder cualquier deseo. Como Master, se exploran mazmorras para fortalecer al Servant y se investigan los Nombres Verdaderos de los rivales, porque saber quién es el enemigo es parte de la pelea. El combate es estratégico y cada cruce con otro Master puede cambiar el rumbo.",
+   "trailer": "https://youtube.com/embed/nr5-XGIkbg4",
+   "metacritic": null,
+   "imagen": "https://images.igdb.com/igdb/image/upload/t_cover_big_2x/coctkz.jpg",
+   "gamepass": false,
+   "psplus": false,
+   "alta": "2026-09-09",
+   "url": "https://lanzamientos.lat/juegos/fate-extra-record",
+   "noticias": [
+    {
+     "fecha": "2026-12-18",
+     "titulo": "YA HAY DEMO EN PS5",
+     "texto": "La demo deja jugar la primera semana completa de la historia, con cualquiera de los dos protagonistas y con Saber, Archer o Caster, y la partida se puede seguir en el juego completo. De regalo trae el traje Moon Cancer, el que Hakuno Kishinami usa en Fate/Grand Order. El juego sale el 28 de enero."
+    },
+    {
+     "fecha": "2026-12-08",
+     "titulo": "TAMBIÉN SALE EN SWITCH Y SWITCH 2",
+     "texto": "La eShop lo tiene para el 28 de enero en Switch y en Switch 2, el mismo día que en PS5 y PS4."
+    }
+   ]
+  },
+  {
+   "id": "witchbrook",
+   "titulo": "WITCHBROOK",
+   "fecha": "2027-01-28",
+   "plataformas": [
+    "PS5",
+    "XBOX",
+    "SWITCH",
+    "SWITCH2"
+   ],
+   "genero": [
+    "SIMULACION",
+    "RPG",
+    "COOP"
+   ],
+   "desarrollador": "CHUCKLEFISH",
+   "descripcion": "Un simulador de vida de brujas para hasta cuatro jugadores online. Se llega como la bruja más nueva de Mossport, un pueblo costero con mucho movimiento, y se cursa en un colegio de magia camino a la graduación: hacer amigos, enamorarse y descubrir un mundo lleno de misterios.",
+   "trailer": "https://youtube.com/embed/upnkhFNuD_w",
+   "metacritic": null,
+   "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1846700/7ff8df9d2f9dd858d43888de7662aaae58922688/library_capsule_2x.jpg",
+   "gamepass": false,
+   "psplus": false,
+   "alta": "2026-10-28",
+   "url": "https://lanzamientos.lat/juegos/witchbrook",
+   "noticias": [
+    {
+     "fecha": "2026-10-28",
+     "titulo": "SALE EL 28 DE ENERO DE 2027",
+     "texto": "Se anunció en el Indie World de Nintendo: llega el 28 de enero de 2027 a Switch 2, Switch, Xbox Series y PC. PlayStation publicó el tráiler de PS5 y la PS Store lo lista para el mismo día."
+    }
+   ]
+  },
+  {
+   "id": "nioh-3-xbox",
+   "titulo": "NIOH 3",
+   "fecha": "2027-01-28",
+   "relanzamiento": "En PS5 y PC desde febrero de 2026 — esta fecha corresponde a la versión de Xbox",
+   "duracion": "≈ 30 h (historia) · 64 h (completo)",
+   "plataformas": [
+    "XBOX"
+   ],
+   "genero": [
+    "ACCION",
+    "RPG",
+    "MUNDO ABIERTO"
+   ],
+   "desarrollador": "TEAM NINJA",
+   "descripcion": "La versión de Xbox Series del tercer Nioh, que llega como Complete Edition con la expansión Bloody Insurrection. Es un RPG de acción exigente de samuráis en una versión oscura del período Sengoku, plagada de bandidos y yokai. La gran novedad de la entrega es el campo abierto: en lugar de misiones sueltas, se explora un mundo amplio con aldeas tomadas por la oscuridad. En combate se cambia al instante entre el estilo samurái y el ninja.",
+   "trailer": "https://youtube.com/embed/CJf3dQ4ZQLY",
+   "metacritic": 86,
+   "critica": "El puntaje y las reseñas son de la versión de PS5 de febrero. Lo consideran la mejor entrega de la saga: el campo abierto da más libertad y fluidez, el combate con los dos estilos es de lo más satisfactorio del género y es la versión más ambiciosa y completa de Nioh. Los reparos: algunos jefes son injustos y los controles a veces se sienten torpes.",
+   "metacriticSlug": "nioh-3",
+   "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3681010/a6c07532fbcfa8c7aeecddc251aa4a6a7156323c/library_capsule_2x.jpg",
+   "gamepass": false,
+   "psplus": false,
+   "alta": "2026-11-24",
+   "url": "https://lanzamientos.lat/juegos/nioh-3-xbox",
+   "noticias": [
+    {
+     "fecha": "2026-11-24",
+     "titulo": "LLEGA A XBOX EL 28 DE ENERO DE 2027",
+     "texto": "Koei Tecmo anunció la versión de Xbox Series para el 28 de enero, el mismo día que sale la Complete Edition con la expansión Bloody Insurrection, que en PS5 y PC llega el 17 de diciembre. La tienda de Xbox ya la tiene."
+    }
+   ]
+  },
+  {
+   "id": "mirth-island",
+   "titulo": "MIRTH ISLAND",
+   "fecha": "2027-01-28",
+   "plataformas": [
+    "PS5",
+    "PS4",
+    "XBOX",
+    "SWITCH"
+   ],
+   "genero": [
+    "AVENTURA",
+    "MUSICA",
+    "RELAX"
+   ],
+   "desarrollador": "CLAY GAME STUDIO",
+   "descripcion": "Una aventura tranquila con juegos de ritmo, sobre la perseverancia y los pequeños actos de bondad. Dodo, un pato joven que no pudo cumplir su sueño de ser actor, vuelve a su isla y descubre que el teatro que lo inspiró de chico se viene abajo. Con sus amigas de la infancia, Vivi y Rita, se pone a reconstruirlo: ayudando a los isleños con sus problemas de todos los días se gana su apoyo y le devuelve la vida al pueblo, y de paso sana su propio corazón. Cada ayuda se resuelve con minijuegos rítmicos y música alegre.",
+   "trailer": "https://youtube.com/embed/M84S7KAIuDI",
+   "metacritic": null,
+   "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2410360/755793888af09fba9bbabd8cbe23c805ca0817f8/library_capsule_2x.jpg",
+   "gamepass": false,
+   "psplus": false,
+   "alta": "2026-12-03",
+   "url": "https://lanzamientos.lat/juegos/mirth-island",
+   "noticias": [
+    {
+     "fecha": "2026-12-03",
+     "titulo": "SALE EL 28 DE ENERO DE 2027",
+     "texto": "SOEDESCO le puso fecha con un tráiler en el canal de PlayStation: sale el 28 de enero de 2027 en PS5, PS4, Xbox Series, Switch y PC."
+    }
+   ]
+  },
+  {
+   "id": "ever-after-again-a-stories-adventure",
+   "titulo": "EVER AFTER AGAIN: A STORIES ADVENTURE",
+   "fecha": "2027-01-28",
+   "plataformas": [
+    "SWITCH2"
+   ],
+   "genero": [
+    "ACCION",
+    "RPG",
+    "AVENTURA",
+    "INDIE"
+   ],
+   "desarrollador": "SPEARHEAD GAMES",
+   "descripcion": "La secuela de Stories: The Path of Destinies. Pasaron diez años desde que Reynardo, el zorro que fue pirata del cielo, derrotó al emperador Isengrim y se quedó con Zenobia, y ahora una amenaza peor lo obliga a abrir otra vez el Libro de los Destinos. Es un RPG de acción entre islas flotantes y barcos voladores, en el que cada decisión abre un camino distinto: muchos terminan mal, y lo que se aprende en uno sirve para encontrar el que lleva a la victoria.",
+   "trailer": "https://youtube.com/embed/vgEu2ZroB6g",
+   "metacritic": null,
+   "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4185200/bff0e9c254b8017cc9aceaa09ba72c87fc405aff/library_capsule_2x.jpg",
+   "gamepass": false,
+   "psplus": false,
+   "alta": "2026-12-18",
+   "url": "https://lanzamientos.lat/juegos/ever-after-again-a-stories-adventure"
   }
  ]
 }
