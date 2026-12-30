@@ -2,40 +2,44 @@
  "sitio": "LANZAMIENTOS.LAT",
  "descripcion": "Calendario de lanzamientos de videojuegos en español para PS5, PS4, Xbox, Switch y Switch 2.",
  "url": "https://lanzamientos.lat",
- "generado": "2026-12-29T15:56:08+00:00",
+ "generado": "2026-12-30T18:17:48+00:00",
  "licencia": "Uso libre citando la fuente con un enlace a lanzamientos.lat",
  "contacto": "contacto@lanzamientos.lat",
- "desde": "2026-12-29",
- "hasta": "2027-01-28",
- "total": 43,
+ "desde": "2026-12-30",
+ "hasta": "2027-01-29",
+ "total": 44,
  "juegos": [
   {
-   "id": "ghost-keeper-xbox",
-   "titulo": "GHOST KEEPER",
-   "fecha": "2026-12-29",
-   "relanzamiento": "En PC desde julio de 2026 y en PS5 desde el 8 de diciembre — esta fecha corresponde a la versión de Xbox",
+   "id": "arcade-archives-2-kung-fu-taikun",
+   "titulo": "ARCADE ARCHIVES 2: KUNG-FU TAIKUN",
+   "fecha": "2026-12-31",
+   "relanzamiento": "Arcade de 1984",
    "plataformas": [
-    "XBOX"
+    "PS5",
+    "PS4",
+    "XBOX",
+    "SWITCH2",
+    "SWITCH"
    ],
    "genero": [
-    "ESTRATEGIA",
-    "CASUAL",
-    "INDIE"
+    "ARCADE",
+    "RETRO",
+    "ACCION"
    ],
-   "desarrollador": "QUEST CRAFT",
-   "descripcion": "La versión de Xbox Series de este juego de estrategia victoriano y un poco macabro. El objetivo es espantar gente: se arma un equipo de criaturas, se lo despliega en escenarios como un pueblo o las cloacas y se combinan sus poderes para subir el miedo de los vivos sin que la Hermandad las atrape. Entre los secuaces hay desde fantasmas clásicos hasta Ratahell, un señor de las ratas que llena los pisos de roedores. Está traducido al español.",
-   "trailer": "https://youtube.com/embed/7CNcUojsd7c",
+   "desarrollador": "HAMSTER",
+   "descripcion": "La reedición de un arcade de 1984 de Seibu Kaihatsu, el estudio que después haría Raiden. Chen, o Kimpo si juega una segunda persona, recorre cada nivel golpeando puertas para descubrir objetos y armar parejas; cuando están todas aparece un huevo de oro y se pasa de etapa. En el camino se puede llamar a una nube para subir de piso o convertirse en un caballo alado. Trae rebobinado, varias partidas guardadas y tablas de puntajes en línea, con menús en español.",
+   "trailer": "https://youtube.com/embed/1EZ4jcERuEQ",
    "metacritic": null,
-   "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2708880/library_600x900_2x.jpg",
+   "imagen": "https://store-images.s-microsoft.com/image/apps.8743.13759503049325467.3d361a42-a3e0-4c18-aff5-ceb12651f2c9.1daa012b-7e1e-4796-9446-198310c1fc1b?w=600&h=900&format=jpg",
    "gamepass": false,
    "psplus": false,
-   "alta": "2026-12-29",
-   "url": "https://lanzamientos.lat/juegos/ghost-keeper-xbox",
+   "alta": "2026-12-30",
+   "url": "https://lanzamientos.lat/juegos/arcade-archives-2-kung-fu-taikun",
    "noticias": [
     {
-     "fecha": "2026-12-29",
-     "titulo": "YA ESTÁ EN XBOX",
-     "texto": "Salió hoy en Xbox Series a 14,99 dólares, tres semanas después que en PS5."
+     "fecha": "2026-12-30",
+     "titulo": "SALE EL 31 DE DICIEMBRE",
+     "texto": "HAMSTER cierra el año con este juego de 1984. En PS5, Xbox Series y Switch 2 llega como Arcade Archives 2, con modo contrarreloj; en PS4 y Switch, como Arcade Archives."
     }
    ]
   },
@@ -129,6 +133,36 @@
      "fecha": "2026-12-28",
      "titulo": "SALE EL 11 DE ENERO EN PS5 Y XBOX",
      "texto": "La versión de consolas llega el mismo día en que el juego deja el acceso anticipado en PC, después de poco más de un año. Lo anunció WorldMap, la editora. La versión 1.0 suma control con joystick."
+    }
+   ]
+  },
+  {
+   "id": "palm-sugar-a-village-story",
+   "titulo": "PALM SUGAR: A VILLAGE STORY",
+   "fecha": "2027-01-11",
+   "relanzamiento": "En PC desde agosto de 2026",
+   "plataformas": [
+    "SWITCH"
+   ],
+   "genero": [
+    "RPG",
+    "AVENTURA",
+    "INDIE"
+   ],
+   "desarrollador": "MONO TUSK STUDIOS",
+   "descripcion": "Un RPG de acción en pixel art ambientado en un pueblo del sur de la India. Seenu, un muchacho rápido para contestar y torpe para el amor, quiere conquistar a la chica que le gusta y termina peleando contra el cartel de droga que tiene tomado el lugar. Se combate con lo que hay a mano, palos, hachas y una gomera, y se avanza hablando con los vecinos e intercambiando objetos. Tiene mucho humor, música típica de la región y textos en español.",
+   "trailer": "https://youtube.com/embed/D8jPF6PEG3s",
+   "metacritic": null,
+   "imagen": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2778220/ecf397f97ef1782121332b7e59fdd4a3523ef723/library_capsule_2x.jpg",
+   "gamepass": false,
+   "psplus": false,
+   "alta": "2026-12-30",
+   "url": "https://lanzamientos.lat/juegos/palm-sugar-a-village-story",
+   "noticias": [
+    {
+     "fecha": "2026-12-29",
+     "titulo": "LLEGA A SWITCH EL 11 DE ENERO",
+     "texto": "1312 Interactive y Mono Tusk Studios anunciaron la versión de Switch, cinco meses después del estreno en PC."
     }
    ]
   },

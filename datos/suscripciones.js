@@ -37,6 +37,53 @@
 const SUSCRIPCIONES = [
   {
     servicio: "psplus",
+    mes: "2027-01",
+    intro: "Los juegos mensuales de PS Plus de enero de 2027 son cuatro: Ghost of Yōtei Legends, Kena: Bridge of Spirits, Party Animals y Tails of Iron 2: Whiskers of Winter. Se reclaman desde el martes 5 de enero con cualquier plan. Hasta el lunes 4 siguen los de diciembre: Tony Hawk's Pro Skater 3+4, Dragon Ball Xenoverse 2 y Amnesia: The Bunker.",
+    tandas: [
+      {
+        nombre: "JUEGOS MENSUALES",
+        detalle: "Del martes 5 de enero al lunes 1 de febrero, con cualquier plan de PS Plus: Essential, Extra o Deluxe. El anuncio en español dice jueves 4 de febrero, pero el original en inglés dice lunes 1: conviene reclamarlos antes de ese día. Los de diciembre se pueden agregar hasta el lunes 4 de enero. Sony avisa que la lista puede cambiar según la región.",
+        anunciado: "2026-12-30",
+        fuente: "https://blog.latam.playstation.com/2026/12/30/juegos-mensuales-de-playstation-plus-para-enero-ghost-of-yotei-legends-kena-bridge-of-spirits-party-animals-tails-of-iron-2/",
+        juegos: [
+          {
+            titulo: "Ghost of Yōtei Legends",
+            id: null,
+            plataformas: ["PS5"],
+            entra: null,
+            texto: "El multijugador cooperativo de Ghost of Yōtei, que acá viene como juego aparte y sin la campaña. Hay misiones de historia de a dos, supervivencia de a cuatro y una incursión final contra el Dragón y Lord Saito, con cuatro clases: samurái, arquero, mercenario y shinobi.",
+            imagen: "https://cdn2.steamgriddb.com/grid/4b72d38f9245a973e84a625798521a67.png"
+          },
+          {
+            titulo: "Kena: Bridge of Spirits",
+            id: null,
+            plataformas: ["PS5", "PS4"],
+            entra: null,
+            texto: "Aventura de acción con aspecto de película animada: Kena, una guía espiritual, ayuda a los espíritus atrapados en una aldea abandonada con la ayuda de los Rot, unas criaturitas que se van sumando al equipo. La continuación, Scars of Kosmora, sale en 2027.",
+            imagen: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1954200/library_600x900_2x.jpg"
+          },
+          {
+            titulo: "Party Animals",
+            id: null,
+            plataformas: ["PS5"],
+            entra: null,
+            texto: "Peleas torpes y a los empujones entre cachorros, gatitos y otros bichos peludos, con física de muñeco de trapo. Se juega en equipos o todos contra todos, en la misma consola o en línea.",
+            imagen: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1260320/library_600x900_2x.jpg"
+          },
+          {
+            titulo: "Tails of Iron 2: Whiskers of Winter",
+            id: null,
+            plataformas: ["PS5", "PS4"],
+            entra: null,
+            texto: "Combate exigente en 2D con ratones guerreros: Arlo, heredero del Guardián de los Yermos, sale a derrotar a las Alas Oscuras en un norte nevado. Entre peleas se fabrican armas y se reconstruye el asentamiento.",
+            imagen: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2473480/library_600x900_2x.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    servicio: "psplus",
     mes: "2026-12",
     intro: "Los juegos mensuales de PS Plus de diciembre son Tony Hawk's Pro Skater 3+4, Dragon Ball Xenoverse 2 y Amnesia: The Bunker, para reclamar del martes 1 de diciembre al lunes 4 de enero con cualquier plan. El catálogo de Extra y Deluxe suma desde el martes 15 Astro Bot, Mass Effect Legendary Edition y Dynasty Warriors: Origins; The Alters ya entró el 9, y el 22 llegan LEGO Party!, Marvel Cosmic Invasion y Tales of the Shire. Deluxe agrega Ratchet & Clank y Tetris Forever.",
     tandas: [

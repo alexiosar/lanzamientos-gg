@@ -58,6 +58,21 @@ un día sin pedir es cupo perdido. Lo que se mide (si salen de "sin indexar" las
 cambia por pedir otras. **Pedidas el 11/11:** las once primeras (de PS Plus a Aeruta); quedan
 Silver Palace, Dark Heresy, Hard West 2 y Hozy.
 
+## 30/12
+
+PS Plus de enero primero, el mes que empieza, las nuevas y juegos grandes de enero y febrero que nunca se pidieron. Si quedaron de las ocho del 29/12, van después de las dos primeras.
+
+- [ ] https://lanzamientos.lat/ps-plus-enero-2027 (página nueva, la más buscada de estos días)
+- [ ] https://lanzamientos.lat/enero-2027 (el mes que empieza)
+- [ ] https://lanzamientos.lat/juegos/thank-you-for-your-application (nueva, 10/3)
+- [ ] https://lanzamientos.lat/juegos/palm-sugar-a-village-story (nueva, 11/1)
+- [ ] https://lanzamientos.lat/juegos/arcade-archives-2-kung-fu-taikun (nueva, 31/12)
+- [ ] https://lanzamientos.lat/juegos/fable (23/2, nunca pedida)
+- [ ] https://lanzamientos.lat/juegos/tomb-raider-legacy-of-atlantis (12/2, nunca pedida)
+- [ ] https://lanzamientos.lat/juegos/persona-4-revival (18/2, nunca pedida)
+- [ ] https://lanzamientos.lat/juegos/demon-tides (21/1, tiene 84)
+- [ ] https://lanzamientos.lat/juegos/nioh-3-xbox (28/1, tiene 86)
+
 ## 29/12
 
 Las cuatro nuevas, los dos debuts en Metacritic y las dos que cambiaron de fecha.

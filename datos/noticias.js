@@ -55,6 +55,16 @@
 
 const NOTICIAS = [
   {
+    id: "ps-plus-enero-2027",
+    fecha: "2026-12-30",
+    categoria: "SUSCRIPCIONES",
+    titulo: "PS PLUS DE ENERO: GHOST OF YŌTEI LEGENDS, KENA, PARTY ANIMALS Y TAILS OF IRON 2",
+    texto: "Sony anunció los juegos mensuales de enero, que esta vez son cuatro: Ghost of Yōtei Legends y Party Animals, en PS5, y Kena: Bridge of Spirits y Tails of Iron 2: Whiskers of Winter, en PS5 y PS4. Se reclaman del martes 5 de enero al lunes 1 de febrero con cualquier plan. Legends es el multijugador cooperativo de Ghost of Yōtei y no incluye la campaña.\n\nLos de diciembre —Tony Hawk's Pro Skater 3+4, Dragon Ball Xenoverse 2 y Amnesia: The Bunker— se pueden agregar hasta el lunes 4.",
+    fuente: "https://blog.latam.playstation.com/2026/12/30/juegos-mensuales-de-playstation-plus-para-enero-ghost-of-yotei-legends-kena-bridge-of-spirits-party-animals-tails-of-iron-2/",
+    imagen: "https://cdn2.steamgriddb.com/grid/4b72d38f9245a973e84a625798521a67.png",
+    pagina: "/ps-plus-enero-2027"
+  },
+  {
     id: "ea-play-game-pass-salidas-2027",
     fecha: "2026-12-28",
     categoria: "SUSCRIPCIONES",
